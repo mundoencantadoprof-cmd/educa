@@ -201,7 +201,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .cert .retrato .oval{position:absolute;inset:0;border-radius:50%/46%;background:radial-gradient(circle at 50% 35%,#fff,#E7F4FF);box-shadow:0 0 0 6px #F2C25C,0 0 0 10px #fff,0 0 0 12px #EE4F7B33,0 8px 16px rgba(27,42,94,.18);overflow:hidden}
 .cert .retrato .oval svg,.cert .retrato .oval img{position:absolute;left:6%;top:8%;width:88%;height:92%;object-fit:contain}
 .cert .retrato .plaquinha{position:absolute;left:50%;bottom:-20px;transform:translateX(-50%);white-space:nowrap;background:#EE4F7B;color:#fff;border-radius:999px;padding:4px 16px;font:800 15px "Baloo 2",sans-serif;box-shadow:0 3px 0 #C93762}
-.cert .lumi-cert{left:850px;top:236px;width:210px;height:290px;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(27,42,94,.18))}
+.cert .lumi-cert{left:850px;top:252px;width:210px;height:290px;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(27,42,94,.18))}
 .cert .assin{top:672px;width:230px;text-align:center}
 .cert .assin .val{height:40px;display:flex;align-items:flex-end;justify-content:center;font:800 20px "Baloo 2",sans-serif;color:#1B2A5E}
 .cert .assin .val.script{font:400 26px Pacifico,cursive;color:#1F5FA8}
@@ -306,8 +306,8 @@ return `<svg class="moldura" viewBox="0 0 1123 794" aria-hidden="true"><defs><li
 <rect x="16" y="16" width="1091" height="762" rx="26" fill="none" stroke="url(#cOuro${k})" stroke-width="10"/><rect x="30" y="30" width="1063" height="734" rx="18" fill="none" stroke="#C9A75A" stroke-width="1.6"/>
 <g opacity=".55" fill="none" stroke-width="7" stroke-linecap="round"><path d="M450.5 132a111 52 0 0 1 222 0" stroke="#EE4F7B"/><path d="M436.5 132a125 62 0 0 1 250 0" stroke="#F7A823"/><path d="M422.5 132a139 72 0 0 1 278 0" stroke="#3FA535"/><path d="M408.5 132a153 82 0 0 1 306 0" stroke="#2490D6"/><path d="M394.5 132a167 92 0 0 1 334 0" stroke="#8752C8"/></g>
 ${canto}<g transform="translate(1123 0) scale(-1 1)">${canto}</g><g transform="translate(0 794) scale(1 -1)">${canto}</g><g transform="translate(1123 794) scale(-1 -1)">${canto}</g></svg>`};
-const FAIXA_F=(k)=>`<svg class="faixa" viewBox="0 0 700 96" aria-hidden="true"><defs><linearGradient id="cFx${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A9BE0"/><stop offset="1" stop-color="#1F5FA8"/></linearGradient></defs>
-<path d="M20 30H96V84H20L42 57z" fill="#174A86"/><path d="M780 30H704V84H780L758 57z" fill="#174A86"/><path d="M96 84L124 72V20L96 30z" fill="#0F3A6E"/><path d="M704 84L676 72V20L704 30z" fill="#0F3A6E"/>
+const FAIXA_F=(k)=>`<svg class="faixa" viewBox="0 0 800 96" aria-hidden="true"><defs><linearGradient id="cFx${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A9BE0"/><stop offset="1" stop-color="#1F5FA8"/></linearGradient></defs>
+<path d="M44 30H96V84H44L64 57z" fill="#174A86"/><path d="M756 30H704V84H756L736 57z" fill="#174A86"/><path d="M96 84L124 72V20L96 30z" fill="#0F3A6E"/><path d="M704 84L676 72V20L704 30z" fill="#0F3A6E"/>
 <path d="M96 20Q400 4 704 20V72Q400 56 96 72z" fill="url(#cFx${k})" stroke="#0F3A6E" stroke-width="2"/><path d="M128 27Q400 12 672 27" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".6"/>
 <text x="400" y="55" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="29" fill="#fff" letter-spacing="1.2" textLength="500" lengthAdjust="spacingAndGlyphs">CERTIFICADO DE PARTICIPAÇÃO</text></svg>`;
 const SELO_OURO_F=(k)=>`<svg class="selo-ouro" viewBox="0 0 120 130" aria-hidden="true"><path d="M38 70l-14 54 18-8 10 14 10-46zM82 70l14 54-18-8-10 14-10-46z" fill="#EE4F7B" stroke="#A42650" stroke-width="1.6" stroke-linejoin="round"/>
