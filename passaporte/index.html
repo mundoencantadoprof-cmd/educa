@@ -260,6 +260,16 @@ body.aba-cert #guia{display:none}
 @media (max-width:560px){.titulo-cri,.titulo-cri+.dica{padding-right:72px}.cri-pose{width:68px;height:90px;top:-14px}.cri-festa{width:82px;height:96px;left:-8px;top:-74px}}
 .esc.fig{width:112px;height:112px;border-radius:24px}
 .cri svg{border-radius:18px;background:radial-gradient(circle at 50% 40%,#fff,#E7F4FF)}
+.paginas.uma::after{display:none}
+@media (min-width:821px){.editor{grid-template-columns:330px 1fr;gap:40px;align-items:center;min-height:540px;padding:0 10px}
+ .editor .opcoes h3{font-size:20px;margin-top:18px}
+ .editor .esc.fig{width:150px;height:150px}
+ .editor .esc:not(.fig){width:86px;height:86px}
+ .editor .esc .cor{width:58px;height:58px}
+ .editor .pronto{margin-top:26px}}
+@media (max-width:820px){#guia{left:50%!important;right:auto!important;margin-left:0!important}
+ #guia .lm-balao{position:absolute!important;left:calc(50% - min(160px, 50vw - 14px))!important;right:auto!important;top:auto!important;bottom:128%!important;width:min(320px, 100vw - 28px)!important;max-width:none!important;translate:none!important;transform-origin:50% 100%!important;text-align:center}
+ #guia .lm-balao::before{right:auto!important;left:calc(50% - 11px)!important;top:auto!important;bottom:-13px!important;transform:rotate(45deg)!important}}
 </style>
 </head>
 <body>
@@ -519,7 +529,7 @@ function telaPersonagem(r){
     linha('PERSONAGEM','figura',O.figura,v=>mini({figura:v,roupa:0}),v=>M.avatarFigura({figura:v}).nome,()=>{av.roupa=0;linhaRoupa()}),
     caixaRoupa,
     h('button',{type:'button',class:'grande pronto',onclick:()=>{M.salvarPerfil(r.nome,p=>{p.avatar=av});aba='mundos';render();dizer('Que lindo! Seu personagem ficou pronto.',true)}},h('span',{class:'k'},'PRONTO, FICOU LINDO!'))));
-  app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},h('div',{class:'paginas',style:'grid-template-columns:1fr'},h('div',{class:'dir'},h('section',{class:'secao'},h('h2',{class:'k'},'MEU PERSONAGEM'),h('p',{class:'dica'},'Escolha como você quer ser no Mundo Encantado.'),ed))))));
+  app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},h('div',{class:'paginas uma',style:'grid-template-columns:1fr'},h('div',{class:'dir'},h('section',{class:'secao'},h('h2',{class:'k'},'MEU PERSONAGEM'),h('p',{class:'dica'},'Escolha como você quer ser no Mundo Encantado.'),ed))))));
 }
 
 /* ---------- comemoração ---------- */
