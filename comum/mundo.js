@@ -121,9 +121,13 @@
      então ligar num mundo liga em todos. */
   function calmo() { var a = lerBcl('acc', null); if (a && typeof a.calmo === 'boolean') return a.calmo; try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } }
   function som() { return lerBcl('som', true) !== false; }
+  function ajuste(k, d) { var a = ler().ajustes || {}; return k in a ? a[k] : d; }
+  function baixo() { return !!ajuste('baixo', false); }
+  function volume() { var v = Number(ajuste('volume', 0.8)); return isNaN(v) ? 0.8 : Math.max(0, Math.min(1, v)); }
   function aplicar() {
     var h = document.documentElement; if (!h) return;
-    h.classList.toggle('me-calmo', calmo());
+    h.classList.toggle('me-calmo', calmo() || baixo());
+    h.classList.toggle('me-baixo', baixo());
     h.classList.toggle('me-sem-som', !som());
     h.setAttribute('data-nivel', nivel());
   }
@@ -133,9 +137,11 @@
   var vozPt = null;
   function acharVoz() { try { var vs = speechSynthesis.getVoices(); vozPt = vs.filter(function (v) { return /^pt(-|_)BR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null; } catch (e) {} }
   try { acharVoz(); speechSynthesis.onvoiceschanged = acharVoz; } catch (e) {}
-  function falar(texto) {
-    if (!som() || !texto) return;
-    try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(texto); u.lang = 'pt-BR'; if (vozPt) u.voice = vozPt; u.rate = lerBcl('vel', 0.95) || 0.95; u.pitch = 1.1; speechSynthesis.speak(u); } catch (e) {}
+  var ultimaFala = '';
+  function falar(texto, guardar) {
+    if (guardar !== false && texto) ultimaFala = texto;
+    if (!som() || !texto || volume() === 0) return;
+    try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(texto); u.lang = 'pt-BR'; if (vozPt) u.voice = vozPt; u.volume = volume(); u.rate = lerBcl('vel', 0.95) || 0.95; u.pitch = 1.1; speechSynthesis.speak(u); } catch (e) {}
   }
 
   /* ---------- o que os mundos chamam ---------- */
@@ -155,9 +161,16 @@
     },
     nivel: nivel,
     pre2: function () { return nivel() === 'pre2'; },
-    calmo: calmo,
+    calmo: function () { return calmo() || baixo(); },
     som: som,
+    volume: function () { return som() ? volume() : 0; },   // 0 a 1: multiplique o volume dos seus sons por isto
+    baixoEstimulo: baixo,                                     // true: sem música de fundo, sem brilhos, cores calmas
+    musica: function () { return som() && !baixo() && volume() > 0; },
     falar: falar,
+    /* Orientação narrada da atividade: fala e guarda para o botão "ouvir de novo". */
+    orientar: function (texto) { falar(texto); avisar('orientacao', texto); },
+    repetir: function () { falar(ultimaFala, false); },
+    calar: function () { try { speechSynthesis.cancel(); } catch (e) {} },
 
     /* +n estrelas no mundo atual (um acerto = 1 estrela). */
     estrela: function (n) { n = n || 1; return mexer(function (p) { mundoDo(p, atual).estrelas += n; }); },
@@ -235,6 +248,7 @@
       if ('calmo' in o) { var a = lerBcl('acc', {}) || {}; a.calmo = !!o.calmo; gravarBcl('acc', a); }
       if ('som' in o) gravarBcl('som', !!o.som);
       if ('nivel' in o) { var d = ler(), p = perfil(d); p.nivel = o.nivel; gravar(d); }
+      if ('volume' in o || 'baixo' in o) { var d2 = ler(); d2.ajustes = d2.ajustes || {}; if ('volume' in o) d2.ajustes.volume = Math.max(0, Math.min(1, Number(o.volume) || 0)); if ('baixo' in o) d2.ajustes.baixo = !!o.baixo; gravar(d2); }
       aplicar(); avisar('ajustes', o);
     },
     aplicar: aplicar

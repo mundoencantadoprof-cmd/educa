@@ -12,7 +12,8 @@ Regras: sem ranking, sem vidas, sem punição, sem competição. Só se ganha, n
 <script src="/comum/ajustes.js"></script>  <!-- engrenagem do adulto, opcional -->
 <script>
   Mundo.iniciar('numeros');      // id = nome da pasta (lista em Mundo.MUNDOS)
-  Mundo.botaoAjustes();          // Pré I/Pré II, menos movimento, som (com continha do adulto)
+  Mundo.botaoAjustes();          // engrenagem do adulto (com continha antes)
+  Mundo.botaoRepetir();          // "ouvir de novo"
 </script>
 ```
 
@@ -43,18 +44,50 @@ if (Mundo.pre2()) { /* mais quantidades, mais alternativas, comandos de 2 etapas
 // ou só no CSS: class="me-so-pre1" / class="me-so-pre2"; html[data-nivel="pre2"]
 ```
 
-## 4. Sensibilidade sensorial
+## 4. Som, voz e sensibilidade sensorial
+
+```js
+Mundo.botaoRepetir();                       // botão grande laranja "ouvir de novo" (canto de baixo)
+Mundo.orientar('Toque no peixinho azul.');  // narra a orientação e guarda para repetir
+Mundo.falar('Muito bem!');                  // fala sem guardar como orientação
+efeito.gain.value = 0.6 * Mundo.volume();   // todo som do mundo passa pelo volume (0 a 1; 0 = sem som)
+if (Mundo.musica()) tocarMusicaDeFundo();   // falso com som desligado ou baixa estimulação
+```
 
 - `Mundo.calmo()` true = menos movimento. O CSS comum já corta animações em `html.me-calmo`;
-  use `class="me-so-animado"` para enfeites que somem nesse modo. Não toque sons fortes nem pisque.
-- `Mundo.som()` false = sem som. Use `Mundo.falar('texto')` para a voz: já respeita o som.
-- Valem em todos os mundos e nas Letras (mesmas chaves `bcl:acc` e `bcl:som`).
+  use `class="me-so-animado"` para o que só existe animado.
+- `Mundo.baixoEstimulo()` true = baixa estimulação: sem música, sem brilhos, cores calmas.
+  Marque enfeites que piscam ou brilham com `class="me-enfeite"` (somem nesse modo).
+- A engrenagem do adulto (`Mundo.botaoAjustes()`) tem: turma, menos movimento, som, volume e baixa estimulação.
+- Valem em todos os mundos e nas Letras (menos movimento e som usam `bcl:acc` e `bcl:som`).
 
-## 5. Ouvir mudanças (mostrar comemoração de figurinha ou medalha)
+## 5. Regras que todo mundo segue
+
+- **Feito para quem ainda não lê.** Toda orientação é narrada (`Mundo.orientar`) e o botão
+  "ouvir de novo" fica sempre na tela. Texto para a criança em LETRAS MAIÚSCULAS, curto.
+- **Botões grandes:** área de toque de no mínimo 64 px (72 px para os principais), com espaço entre eles.
+- **Toque primeiro:** tudo funciona só com toques; nada depende de passar o mouse, de duplo clique
+  ou de gestos difíceis.
+- **Arrastar e soltar sempre tem alternativa:** tocar no objeto e depois tocar no lugar faz a mesma coisa.
+- **Sem punição:** errar não tira estrela, não faz barulho de "errado" forte, não tem vidas nem placar.
+  O mascote encoraja e, depois de dois erros, mostra uma dica (a resposta certa pisca devagar).
+- **Sem tempo obrigatório:** nenhum relógio, contagem regressiva ou atividade que acaba sozinha.
+- **Sem ranking e sem competição** entre crianças. Só estrelas, figurinhas e medalhas que se ganham.
+- **Pré I e Pré II:** cada atividade tem os dois níveis (seção 3).
+- **Pouco movimento ao mesmo tempo:** no máximo uma animação principal e duas ou três discretas;
+  nada pisca rápido. Respeite `Mundo.calmo()` e `Mundo.baixoEstimulo()`.
+- **Arte:** desenhos próprios, sem emojis como ilustração (ver guia-de-arte.md).
+
+## 6. Ouvir mudanças (mostrar comemoração de figurinha ou medalha)
 
 ```js
 addEventListener('mundo:mudou', e => { if (e.detail.tipo === 'medalha') mostrarMedalha(e.detail.dados); });
 ```
+
+## 7. Carimbo do mundo no passaporte
+
+Cada mundo pode pôr na sua pasta um `selo.svg` (carimbo redondo, fundo transparente). O passaporte
+mostra esse carimbo quando a criança visita o mundo. Sem o arquivo, aparece um carimbo provisório.
 
 ## Importante
 - A criança é a mesma das Letras (nome em `bcl:nome`). O progresso antigo das Letras (`bcl:prog*`)

@@ -17,7 +17,9 @@
       el('p', { texto: 'Valem para todos os mundos, neste aparelho.' }),
       grupo('Turma', [['Pré I (4 anos)', 'pre1'], ['Pré II (5 anos)', 'pre2']], Mundo.nivel(), function (v) { Mundo.ajustar({ nivel: v }); }),
       grupo('Menos movimento e brilho', [['Não', false], ['Sim', true]], Mundo.calmo(), function (v) { Mundo.ajustar({ calmo: v }); }),
-      grupo('Som e voz', [['Ligado', true], ['Desligado', false]], Mundo.som(), function (v) { Mundo.ajustar({ som: v }); if (!v) try { speechSynthesis.cancel(); } catch (e) {} })
+      grupo('Som e voz', [['Ligado', true], ['Desligado', false]], Mundo.som(), function (v) { Mundo.ajustar({ som: v }); if (!v) Mundo.calar(); }),
+      grupo('Volume', [['Baixo', 0.35], ['Médio', 0.65], ['Alto', 1]], [0.35, 0.65, 1].reduce(function (a, b) { var v = Mundo.volume() || 0.65; return Math.abs(b - v) < Math.abs(a - v) ? b : a; }), function (v) { Mundo.ajustar({ volume: v, som: true }); Mundo.falar('Assim está bom?', false); }),
+      grupo('Baixa estimulação (sem música, sem brilhos, cores calmas)', [['Não', false], ['Sim', true]], Mundo.baixoEstimulo(), function (v) { Mundo.ajustar({ baixo: v }); })
     );
     var ok = el('button', { type: 'button', class: 'me-fechar', texto: 'Pronto' }); ok.addEventListener('click', function () { fechar(f); }); p.append(ok);
   }
@@ -31,6 +33,13 @@
     ops.forEach(function (n) { var bt = el('button', { type: 'button', texto: String(n) }); bt.addEventListener('click', function () { if (n === certo) painel(f, p); else bt.style.visibility = 'hidden'; }); conta.append(bt); });
     p.append(el('h2', { texto: 'Chame um adulto' }), el('p', { texto: 'Quanto é ' + a + ' + ' + b + '?' }), conta);
     var x = el('button', { type: 'button', class: 'me-fechar', texto: 'Voltar' }); x.addEventListener('click', function () { fechar(f); }); p.append(x);
+  };
+  /* Botão grande "ouvir de novo": repete a última orientação narrada (Mundo.orientar). */
+  Mundo.botaoRepetir = function (onde) {
+    var b = el('button', { type: 'button', class: 'me-repetir-bt', 'aria-label': 'Ouvir de novo' });
+    b.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="currentColor"/><path d="M21 11q4 5 0 10M24.5 7.5q7.5 8.5 0 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
+    b.addEventListener('click', function () { Mundo.repetir(); b.classList.remove('me-bate'); void b.offsetWidth; b.classList.add('me-bate'); });
+    (onde || document.body).append(b); return b;
   };
   Mundo.botaoAjustes = function () {
     var b = el('button', { type: 'button', class: 'me-ajustes-bt', 'aria-label': 'Ajustes para o adulto' });
