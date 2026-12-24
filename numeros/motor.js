@@ -221,7 +221,7 @@ function renderMap(){const map=$('#map'),W=map.clientWidth;if(!W)return;mapW=W;
   $$('.nuvem',map).forEach(n=>n.addEventListener('click',()=>{sfx.whoosh();n.style.transition='transform 1.4s';n.style.transform=`translateX(${(Math.random()<.5?-1:1)*80}px)`;setTimeout(()=>n.style.transform='',1600)}));
   $$('.sol',map).forEach(n=>n.addEventListener('click',()=>{sfx.sino();speak('Bom dia, sol!');n.animate([{transform:n.getAttribute('transform')+' rotate(0deg)'},{transform:n.getAttribute('transform')+' rotate(360deg)'}],{duration:900})}));
   $$('.flor,.deco',map).forEach(n=>n.addEventListener('click',()=>{sfx.pop();n.animate([{opacity:1},{opacity:.3},{opacity:1}],{duration:500})}));
-  $$('.roda,.barraca,.circo,.castelo,.trem,.festa',map).forEach(n=>n.addEventListener('click',()=>{sfx.fim();speak(T.toqueMarco||'Que lindo!');n.classList.add('agito');setTimeout(()=>n.classList.remove('agito'),2000)}));
+  $$('.marco',map).forEach(n=>n.addEventListener('click',()=>{sfx.fim();speak(T.toqueMarco||'Que lindo!');n.classList.add('agito');setTimeout(()=>n.classList.remove('agito'),2000)}));
 }
 function renderHome(){loadProg();starsNow=0;$('#starN').textContent=S.total;
   $('#hello').innerHTML='';$('#hello').append(NOME?'Olá, ':'Olá!',NOME?el('b',{},tc(NOME)+'!'):'');
