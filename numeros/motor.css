@@ -322,3 +322,5 @@ button.alvoT.ok{background:var(--ok-soft)}
 }
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @keyframes flut{to{translate:0 -10px}}
+
+.massa{width:clamp(170px,min(40vw,34vh),270px);margin:0 auto}.massa svg{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.15))}

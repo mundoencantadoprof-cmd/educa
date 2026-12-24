@@ -83,28 +83,15 @@ K.dado=(i,p)=>{const max=p.max||6,n=rint(1,max);
   api.cur.hint=()=>jogou?$$('.tile',row).find(t=>t.textContent==String(n)):d;
   S().append(d,row)};
 
-/* 7. Traçar o número com o dedo */
-K.tracar=(i,p)=>{const nums=p.nums||[1,2,3],d=String(nums[i%nums.length]);
-  api.prompt(`Este é o número ${N(+d)}. Passe o dedo por cima dele e pinte todo o número.`);
-  const W=600,cv=el('canvas',{class:'paint',width:W,height:W,'aria-label':'Área para traçar o número '+d}),cx=cv.getContext('2d');
-  const guia=document.createElement('canvas');guia.width=guia.height=W;const gx=guia.getContext('2d');
-  const tinta=document.createElement('canvas');tinta.width=tinta.height=W;const tx=tinta.getContext('2d');
-  let cor='#EE4F7B',down=false,last=null,mask=null,tot=0,ganhou=false;
-  const font=`900 ${d.length>1?380:520}px Nunito, Arial Rounded MT Bold, Arial, sans-serif`;
-  function guiaDraw(){gx.clearRect(0,0,W,W);gx.font=font;gx.textAlign='center';gx.textBaseline='middle';gx.fillStyle='#000';gx.fillText(d,W/2,W/2+30);
-    const px=gx.getImageData(0,0,W,W).data;mask=new Uint8Array(W*W);tot=0;for(let k=0;k<W*W;k++)if(px[k*4+3]>128){mask[k]=1;tot++}draw()}
-  function draw(){cx.clearRect(0,0,W,W);cx.font=font;cx.textAlign='center';cx.textBaseline='middle';cx.fillStyle='#EEF1F8';cx.fillText(d,W/2,W/2+30);cx.lineWidth=10;cx.setLineDash([4,22]);cx.lineCap='round';cx.strokeStyle='#B5BFD8';cx.strokeText(d,W/2,W/2+30);cx.setLineDash([]);cx.drawImage(tinta,0,0)}
-  const pos=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*W/r.height]};
-  function line(a,b){tx.strokeStyle=cor;tx.lineWidth=58;tx.lineCap='round';tx.beginPath();tx.moveTo(a[0],a[1]);tx.lineTo(b[0],b[1]);tx.stroke();draw()}
-  function check(){if(ganhou||!mask)return;const px=tx.getImageData(0,0,W,W).data;let c=0;for(let k=0;k<W*W;k+=2)if(mask[k]&&px[k*4+3]>100)c++;const f=c*2/tot;if(f>.72){ganhou=true;sfx.fim();api.win(`Que lindo número ${N(+d)}! Agora desenhe o ${N(+d)} no ar com o dedo.`,cv)}}
-  cv.addEventListener('pointerdown',e=>{down=true;last=pos(e);cv.setPointerCapture(e.pointerId);line(last,[last[0]+.1,last[1]]);note(400+Math.random()*300,.08,.05)});
-  cv.addEventListener('pointermove',e=>{if(!down)return;const p2=pos(e);line(last,p2);last=p2});
-  const up=()=>{if(!down)return;down=false;check()};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
-  const cores=el('div',{class:'cores'});['#EE4F7B','#F7A823','#3FA535','#2490D6','#8752C8'].forEach((c,k)=>{const b=el('button',{class:'cor'+(k?'':' on'),type:'button',style:`background:${c}`,'aria-label':'cor'});b.onclick=()=>{cor=c;$$('.cor',cores).forEach(x=>x.classList.toggle('on',x===b));sfx.tap()};cores.append(b)});
-  const apaga=el('button',{class:'btn soft sm',type:'button',onclick:()=>{tx.clearRect(0,0,W,W);draw()}},'Apagar');
-  api.cur.hint=()=>cv;
-  S().append(cv,el('div',{class:'row'},cores,apaga));
-  (document.fonts&&document.fonts.load?document.fonts.load(font):Promise.resolve()).then(guiaDraw,guiaDraw)};
+/* 7. Número de massinha: reconhecer o numeral modelado (sem tracejado) e depois modelar de verdade */
+K.massinha=(i,p)=>{const nums=p.nums||[1,2,3],n=nums[i%nums.length],st=S(),c=HEX[COLS[(n+i+2)%6]];
+  api.prompt(`O Nino fez um número com massinha. Que número é? Toque no número igual.`);
+  const t=(fill,extra)=>`<text x="150" y="${n>9?226:236}" font-family="'Baloo 2',Nunito,Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="${n>9?190:250}" text-anchor="middle" ${extra}>${n}</text>`;
+  const fig=el('div',{class:'massa',role:'img','aria-label':'número feito de massinha'});
+  fig.innerHTML=`<svg viewBox="0 0 300 300"><defs><linearGradient id="mBrilho" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="8" y="14" width="284" height="278" rx="30" fill="#C49A62"/><rect x="8" y="8" width="284" height="274" rx="30" fill="#EBCB9B"/><path d="M40 60h220M40 120h220M40 180h220M40 240h220" stroke="#DDB883" stroke-width="3" opacity=".6"/>${t('',`fill="rgba(0,0,0,.18)" transform="translate(4 8)"`)}${t('',`fill="${c}" stroke="${DK(c,-.28)}" stroke-width="12" stroke-linejoin="round" paint-order="stroke"`)}${t('',`fill="url(#mBrilho)"`)}</svg>`;
+  const row=el('div',{class:'row'});let al;
+  opts(n,0,1,10).forEach(v=>{const b=numTile(v);if(v===n)al=b;b.onclick=()=>{if(v===n){b.classList.add('ok');api.win(`É o número ${N(n)}! Agora faça o ${N(n)} com massinha de verdade, fazendo cobrinhas.`,b)}else api.miss(b,`Esse é o ${N(v)}. Olhe de novo a forma do número de massinha.`)};row.append(b)});
+  api.cur.hint=()=>al;st.append(fig,row)};
 
 /* 8. Memória: número com quantidade, ou pares iguais */
 K.memoria=(i,p)=>{const np=per(p.pares,i,3),st=S();let cards=[];
