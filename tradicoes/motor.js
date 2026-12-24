@@ -9,7 +9,7 @@ const sortear=a=>a[Math.floor(Math.random()*a.length)];
 const espera=ms=>new Promise(r=>setTimeout(r,ms));
 const calmo=()=>window.Mundo?window.Mundo.calmo():matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* Arte final: ilustrações em img/<nome>.webp (Canva). Sem imagem, usa o desenho SVG. */
-const IMG=new Set(['bau','boi','boitata','boto','caracol','chuva','ciranda','cordel','galinha','gato','iara','lua','pente','tata']); /* as que faltam chegam do Canva e entram aqui */
+const IMG=new Set(['bau','saci','saci-alto','curupira','curupira-alto','boi','boitata','boto','caracol','chuva','ciranda','cordel','galinha','gato','iara','lua','pente','tata']); /* as que faltam chegam do Canva e entram aqui */
 const COR_GORRO={gorroVermelho:'',gorroVerde:'hue-rotate(115deg) saturate(.9)',gorroAzul:'hue-rotate(215deg) saturate(1.1)'};
 const imgDe=nome=>{const n=nome in COR_GORRO?'gorro':nome;return IMG.has(n)?'img/'+n+'.webp':null};
 function htmlDe(nome){const src=imgDe(nome);if(!src)return D[nome]||D.caixa;const f=COR_GORRO[nome];return `<img src="${src}" alt="" draggable="false" decoding="async"${f?` style="filter:${f}"`:''}>`}
@@ -277,7 +277,7 @@ J.ouvir=async(palco,cfg,api)=>{
 
 /* Quebra-cabeça (2x2 ou 3x3) */
 J.quebra=async(palco,cfg,api)=>{
-  const svg=D[cfg.figura],src=imgDe(cfg.figura);const n=cfg.lado||2,lado=120/n,total=n*n;let feitos=0,erros=0;
+  const svg=D[cfg.figura],alto=IMG.has(cfg.figura+'-alto'),src=alto?'img/'+cfg.figura+'-alto.webp':imgDe(cfg.figura);const n=cfg.lado||2,lado=120/n,total=n*n;let feitos=0,erros=0;
   const vb=Array.from({length:total},(_,k)=>[(k%n)*lado,Math.floor(k/n)*lado]);
   const pedaco=k=>src?`<div class="fatia" style="background-image:url(${src});background-size:${n*100}% ${n*100}%;background-position:${n>1?(k%n)/(n-1)*100:0}% ${n>1?Math.floor(k/n)/(n-1)*100:0}%"></div>`:svg.replace(/viewBox="[^"]*"/,`viewBox="${vb[k][0]} ${vb[k][1]} ${lado} ${lado}"`).replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ');
   const tam=n===2?'clamp(100px,17vw,160px)':'clamp(74px,12vw,112px)';
@@ -289,7 +289,7 @@ J.quebra=async(palco,cfg,api)=>{
     else{erros++;api.erro();api.dizer('Essa peça vai em outro lugar. Olhe o desenho clarinho!')}};
   embaralhar(vb.map((_,k)=>k)).forEach(k=>{const p=el('div',{class:'peca','data-k':k,role:'button',tabindex:'0','aria-label':'Peça','html':pedaco(k)});arrastar(p,()=>alvos,soltar);pecas.append(p)});
   alvos.forEach(a=>alvoDeToque(a,soltar));
-  palco.append(el('div',{class:'quebra'},tab,pecas));
+  palco.append(el('div',{class:'quebra',style:alto?'--ar:2/3':null},tab,pecas));
   api.dizer(cfg.fala||'Monte o quebra-cabeça! Leve cada peça para o seu lugar.');
 };
 

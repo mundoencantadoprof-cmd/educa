@@ -345,3 +345,5 @@ details.dica p{margin-top:6px;color:var(--muted)}
 .silhueta img{filter:brightness(0) opacity(.32)!important}
 .fatia{width:100%;height:100%;aspect-ratio:1;background-repeat:no-repeat}
 .tata img{filter:drop-shadow(0 6px 4px rgba(27,42,94,.18))}
+.quebra .alvo,.quebra .peca{aspect-ratio:var(--ar,1)!important;height:auto}
+.quebra .tabuleiro{justify-self:center;width:max-content;margin:0 auto}
