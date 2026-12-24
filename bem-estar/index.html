@@ -1010,7 +1010,8 @@ function cenario(k){let h='<span class="foto"></span>';
   if(k==='sono')for(let i=0;i<10;i++)h+=`<span class="star" style="left:${(i*37)%90+4}%;top:${(i*17)%30+4}%;animation-delay:${i%5*.4}s"></span>`;
   if(k==='agua'||k==='mexer')h+=`<span class="nuvem" style="left:8%;top:6%"></span><span class="nuvem" style="left:62%;top:3%;scale:.7;animation-delay:-6s"></span>`;
   if(k==='comer')h+=`<span class="folha" style="left:4%;top:8%"></span><span class="folha" style="right:6%;top:14%;animation-delay:-2s"></span>`;
-  return h+'<span class="veu"></span>';}
+  h+='<span class="veu"></span>';if(k==='sono')h+='<span class="dark"></span>';
+  return h;}
 
 /* peças */
 function peca(e,cls,label){const b=document.createElement('button');b.type='button';b.className='pc '+(cls||'');b.innerHTML=fig(e)+(label!==false&&nm(e)?`<span class="nm">${label||nm(e)}</span>`:'');b.dataset.e=e;return b;}
