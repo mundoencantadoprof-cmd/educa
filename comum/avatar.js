@@ -76,7 +76,7 @@
     if (e === 'oculos') s += '<g fill="#ffffff55" stroke="#8752C8" stroke-width="4"><path d="M66 78h30q2 16-14 18q-16-2-16-18z"/><path d="M104 78h30q0 16-16 18q-16-2-14-18z"/></g><path d="M96 82q4-3 8 0" stroke="#8752C8" stroke-width="4" fill="none"/>';
     if (e === 'capa') s += '<path d="M80 130q20 10 40 0" fill="none" stroke="#A8243A" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="136" r="5" fill="#FFD25A"/>';
     if (e === 'coroa') s += '<path d="M70 52L66 22L84 38L100 16L116 38L134 22L130 52Q100 44 70 52z" fill="#FFD25A" stroke="#D19A2E" stroke-width="2.5" stroke-linejoin="round"/><circle cx="100" cy="38" r="5" fill="#EE4F7B"/><circle cx="80" cy="44" r="3.5" fill="#2490D6"/><circle cx="120" cy="44" r="3.5" fill="#3FA535"/>';
-    var vb = opt.rosto ? '40 6 120 130' : '10 4 180 236';
+    var vb = opt.rosto ? '40 6 120 130' : opt.busto ? '14 4 172 172' : '10 4 180 236';
     return '<svg viewBox="' + vb + '" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + (opt.rotulo || 'Personagem') + '">' + s + '</svg>';
   };
 })();

@@ -149,10 +149,11 @@
     MAPAS: MAPAS, MUNDOS: MUNDOS, MEDALHAS: MEDALHAS,
     mundo: mundo,
 
-    /* Chame uma vez ao abrir o mundo. Conta a visita e aplica as opções de sensibilidade. */
-    iniciar: function (id) {
-      atual = id;
-      mexer(function (p) { var m = mundoDo(p, id); m.visitas++; m.vistoEm = Date.now(); });
+    /* Chame uma vez ao abrir o mundo. Conta a visita e aplica as opções de sensibilidade.
+       o.selo = endereço do carimbo do mundo para o passaporte (ex.: '/numeros/selo.svg'). */
+    iniciar: function (id, o) {
+      atual = id; o = o || {};
+      mexer(function (p) { var m = mundoDo(p, id); m.visitas++; m.vistoEm = Date.now(); if (o.selo) m.selo = o.selo; });
       aplicar(); return Mundo.crianca();
     },
     crianca: function () {

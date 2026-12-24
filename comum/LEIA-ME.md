@@ -86,8 +86,8 @@ addEventListener('mundo:mudou', e => { if (e.detail.tipo === 'medalha') mostrarM
 
 ## 7. Carimbo do mundo no passaporte
 
-Cada mundo pode pôr na sua pasta um `selo.svg` (carimbo redondo, fundo transparente). O passaporte
-mostra esse carimbo quando a criança visita o mundo. Sem o arquivo, aparece um carimbo provisório.
+Cada mundo pode ter um carimbo próprio (SVG ou WebP redondo, fundo transparente) e avisar:
+`Mundo.iniciar('numeros', { selo: '/numeros/selo.svg' })`. Sem isso, o passaporte desenha um carimbo com o nome do mundo.
 
 ## Importante
 - A criança é a mesma das Letras (nome em `bcl:nome`). O progresso antigo das Letras (`bcl:prog*`)

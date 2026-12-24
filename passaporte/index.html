@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Passaporte Encantado · Mundo Encantado</title>
+<meta name="description" content="O passaporte da criança no Mundo Encantado: personagem, mundos visitados, estrelas, figurinhas, medalhas e certificado. Tudo fica só neste aparelho.">
+<link rel="icon" href="/logo-mundo-encantado.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="/comum/mundo.css">
+<style>
+/* Meu Passaporte Encantado. Arte PROVISÓRIA: a arte final segue o guia de arte depois da validação do mapa. */
+:root{
+  --bg:#E6F7F8; --papel:#FFFBF1; --papel2:#FFF3DC; --ink:#1B2A5E; --muted:#55628A; --line:#E9D9B8;
+  --rosa:#EE4F7B; --laranja:#F7A823; --verde:#3FA535; --azul:#2490D6; --roxo:#8752C8; --turquesa:#16A3B0;
+  --capa:#1F5FA8; --capa2:#174A86; --ouro:#F2C25C;
+  --display:"Baloo 2",Nunito,system-ui,sans-serif; --texto:Nunito,system-ui,sans-serif; --script:Pacifico,cursive;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;padding-bottom:20px;background:radial-gradient(1200px 600px at 80% -10%,#FFF4D6 0,transparent 60%),linear-gradient(#A9DDFB,#E6F7F8 55%,#CFEFC4);color:var(--ink);font:700 18px/1.45 var(--texto)}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--laranja);outline-offset:3px}
+.k{text-transform:uppercase;letter-spacing:.03em}
+[hidden]{display:none!important}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1180px;margin:0 auto;padding:10px 14px}
+.voltar{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#fff;border-radius:999px;padding:6px 18px 6px 6px;min-height:64px;box-shadow:0 4px 0 rgba(27,42,94,.15);font:800 18px var(--display)}
+.voltar img{width:52px;height:52px;border-radius:14px}
+.topo .bts{display:flex;gap:10px}
+.rbt{width:64px;height:64px;border-radius:50%;border:0;background:#fff;color:var(--ink);box-shadow:0 4px 0 rgba(27,42,94,.15);display:grid;place-items:center;padding:0}
+.rbt svg{width:32px;height:32px}
+.rbt[aria-pressed="false"]{opacity:.55}
+
+/* livro do passaporte */
+.livro{max-width:1180px;margin:0 auto 40px;padding:0 12px}
+.capa{position:relative;background:linear-gradient(135deg,var(--capa),var(--capa2));border-radius:28px;padding:14px;box-shadow:0 10px 0 rgba(23,74,134,.35),0 20px 40px rgba(20,50,100,.25)}
+.capa::before{content:"";position:absolute;inset:8px;border:2px dashed rgba(242,194,92,.55);border-radius:22px;pointer-events:none}
+.paginas{position:relative;display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:0;background:var(--papel);border-radius:18px;overflow:hidden;min-height:620px}
+.paginas::after{content:"";position:absolute;top:0;bottom:0;left:340px;width:26px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(120,80,20,.12) 45%,rgba(120,80,20,.18) 50%,rgba(120,80,20,.12) 55%,transparent);pointer-events:none}
+.esq{background:linear-gradient(160deg,var(--papel),var(--papel2));padding:22px 20px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;border-right:1px solid var(--line)}
+.dir{padding:18px 22px 24px;min-width:0}
+.titulo-pass{font:800 15px var(--display);color:var(--capa);letter-spacing:.12em}
+.foto{position:relative;width:200px;height:240px;border:0;padding:0;background:#fff;border-radius:22px;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--ouro),0 8px 18px rgba(27,42,94,.18)}
+.foto svg{width:100%;height:100%}
+.foto .lapis{position:absolute;right:-10px;bottom:-10px;width:56px;height:56px;border-radius:50%;background:var(--laranja);display:grid;place-items:center;box-shadow:0 4px 0 #C9820F}
+.foto .lapis svg{width:28px;height:28px}
+.nome{font:800 34px/1.05 var(--display);margin:4px 0 0;word-break:break-word}
+.turma{display:inline-block;background:#E3F1FF;color:var(--capa);border-radius:999px;padding:2px 14px;font-weight:900;font-size:15px}
+.contas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
+.conta{background:#fff;border-radius:18px;padding:8px 4px;box-shadow:0 3px 0 rgba(27,42,94,.08)}
+.conta svg{width:38px;height:38px;display:block;margin:0 auto}
+.conta b{display:block;font:800 26px/1 var(--display)}
+.conta span{font-size:12px;color:var(--muted);font-weight:900}
+.grande{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:76px;border:0;border-radius:24px;background:linear-gradient(#56C04A,#3FA535);color:#fff;font:800 22px/1.1 var(--display);box-shadow:0 6px 0 #2B7A24,0 10px 18px rgba(30,90,30,.25);padding:10px 16px;text-decoration:none}
+.grande svg{width:40px;height:40px;flex:none}
+.grande small{display:block;font:800 14px var(--texto);opacity:.92}
+.trocar{border:0;background:none;color:var(--muted);text-decoration:underline;font-weight:800;min-height:48px}
+
+/* marcadores (abas) */
+.abas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.aba{display:flex;align-items:center;gap:8px;border:0;border-radius:18px 18px 18px 6px;background:#fff;min-height:64px;padding:6px 16px 6px 8px;font:800 16px var(--display);box-shadow:0 3px 0 rgba(27,42,94,.12);border-bottom:5px solid var(--c)}
+.aba svg{width:40px;height:40px;flex:none}
+.aba[aria-selected="true"]{background:var(--c);color:#fff;transform:translateY(-3px)}
+.secao h2{font:800 28px/1.1 var(--display);margin:4px 0 4px}
+.secao .dica{color:var(--muted);margin:0 0 14px;font-size:16px}
+
+/* mundos / carimbos */
+.mapa-bloco{margin:0 0 18px}
+.mapa-bloco h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:800 19px var(--display);color:var(--c)}
+.mapa-bloco h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
+.carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:10px}
+.carimbo{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;color:var(--ink);background:none;border:0;padding:6px 4px;min-height:150px;border-radius:18px}
+.carimbo .selo{width:104px;height:104px;display:block}
+.carimbo .rot{font-size:13px;font-weight:900;line-height:1.15}
+.carimbo.vazio .selo{opacity:.55}
+.carimbo.vazio .rot{color:var(--muted)}
+.carimbo.feito .selo{transform:rotate(-8deg)}
+.carimbo.novo .selo{animation:carimbar .7s cubic-bezier(.3,1.6,.5,1)}
+@keyframes carimbar{0%{transform:scale(1.8) rotate(-20deg);opacity:0}60%{transform:scale(.92) rotate(-6deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+
+/* álbum */
+.album-mundo{background:#fff;border-radius:20px;padding:12px 14px;margin:0 0 12px;box-shadow:0 3px 0 rgba(27,42,94,.08)}
+.album-mundo h3{margin:0 0 8px;font:800 18px var(--display);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.album-mundo h3 small{font:800 14px var(--texto);color:var(--muted)}
+.cromos{display:flex;flex-wrap:wrap;gap:8px}
+.cromo{width:64px;height:78px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(#FFF7E3,#FFE9B8);box-shadow:inset 0 0 0 3px #fff,0 2px 0 rgba(27,42,94,.12);font-size:34px;position:relative}
+.cromo img,.cromo svg{width:52px;height:52px;object-fit:contain}
+.cromo.falta{background:repeating-linear-gradient(45deg,#F4EEE2 0 8px,#EFE7D6 8px 16px);box-shadow:inset 0 0 0 3px #E3D7BD;color:#C9B892;font:800 26px var(--display)}
+.vazio-msg{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:16px;color:var(--muted)}
+.vazio-msg svg{width:96px;height:auto;flex:none}
+
+/* medalhas */
+.medalhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.medalha{background:#fff;border-radius:20px;padding:10px 8px 12px;text-align:center;box-shadow:0 3px 0 rgba(27,42,94,.08);border:0;font:inherit}
+.medalha svg{width:110px;height:130px;display:block;margin:0 auto}
+.medalha b{display:block;font:800 15px/1.2 var(--display)}
+.medalha small{display:block;color:var(--muted);font-size:13px;line-height:1.3;margin-top:4px}
+.medalha.ainda svg{filter:grayscale(1);opacity:.4}
+
+/* descobertas e favoritas */
+.diario{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.diario li{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:10px 14px;box-shadow:0 3px 0 rgba(27,42,94,.08)}
+.diario .bola{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--c,#E3F1FF);color:#fff;font:800 22px var(--display)}
+.diario .bola svg{width:30px;height:30px}
+.diario b{display:block}
+.diario small{color:var(--muted);font-weight:800}
+.diario a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:12px;width:100%;min-height:52px}
+
+/* editor de personagem */
+.editor{display:grid;grid-template-columns:240px 1fr;gap:18px;align-items:start}
+.editor .previa{position:sticky;top:10px;background:radial-gradient(circle at 50% 40%,#fff,#FFF0CF);border-radius:24px;padding:10px;box-shadow:0 0 0 4px var(--ouro)}
+.editor .previa svg{width:100%;height:auto}
+.opcoes h3{margin:12px 0 6px;font:800 17px var(--display)}
+.linha{display:flex;flex-wrap:wrap;gap:8px}
+.esc{width:72px;height:72px;border-radius:18px;border:4px solid transparent;background:#fff;padding:2px;box-shadow:0 3px 0 rgba(27,42,94,.1);display:grid;place-items:center}
+.esc svg{width:100%;height:100%}
+.esc[aria-pressed="true"]{border-color:var(--laranja);box-shadow:0 0 0 3px #fff inset,0 3px 0 rgba(27,42,94,.1)}
+.esc .cor{width:46px;height:46px;border-radius:50%;box-shadow:inset 0 -5px 0 rgba(0,0,0,.15)}
+.pronto{margin-top:16px}
+
+/* quem vai brincar */
+.quem{max-width:900px;margin:10px auto 40px;padding:0 12px;text-align:center}
+.quem h1{font:800 clamp(30px,5vw,46px)/1.1 var(--display);color:#fff;text-shadow:0 3px 0 #1B6FB0,0 6px 14px rgba(20,60,120,.3);margin:6px 0 16px}
+.criancas{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.cri{width:170px;border:0;background:var(--papel);border-radius:24px;padding:10px 10px 14px;box-shadow:0 6px 0 rgba(27,42,94,.15);display:flex;flex-direction:column;align-items:center;gap:6px}
+.cri svg{width:130px;height:150px}
+.cri b{font:800 22px/1.1 var(--display);word-break:break-word}
+.cri.nova{background:#fff;border:4px dashed #B5DFE4;box-shadow:none;justify-content:center;min-height:220px}
+.cri.nova .mais{width:90px;height:90px;border-radius:50%;background:var(--verde);color:#fff;font:800 60px/90px var(--display)}
+.form-nome{background:#fff;border-radius:24px;padding:18px;max-width:520px;margin:18px auto 0;box-shadow:0 6px 0 rgba(27,42,94,.12)}
+.form-nome label{display:block;font:800 20px var(--display);margin-bottom:8px}
+.form-nome input{width:100%;font:800 28px var(--display);padding:10px 14px;border-radius:16px;border:3px solid #B5DFE4;text-transform:uppercase;color:var(--ink)}
+.form-nome p{color:var(--muted);font-size:15px;margin:8px 0 12px}
+
+/* Lumi */
+.lumi{position:fixed;right:84px;bottom:6px;width:120px;z-index:800;pointer-events:none}
+.lumi svg{width:100%;height:auto;animation:flutua 2.6s ease-in-out infinite alternate}
+.lumi .asa-e,.lumi .asa-d{transform-box:fill-box;transform-origin:100% 50%;animation:bate .32s ease-in-out infinite alternate}
+@keyframes flutua{to{transform:translateY(-8px)}}
+@keyframes bate{to{transform:scaleX(.8)}}
+.lumi .a-up,.lumi .ey-joy{display:none}
+.lumi.feliz .a-up,.lumi.feliz .ey-joy{display:inline}.lumi.feliz .a-idle,.lumi.feliz .ey{display:none}
+.balao{position:fixed;right:200px;bottom:70px;max-width:min(360px,calc(100vw - 230px));background:#fff;border-radius:22px 22px 6px 22px;padding:12px 16px;font:800 17px/1.3 var(--texto);box-shadow:0 6px 18px rgba(27,42,94,.2);z-index:800;opacity:0;transform:translateY(8px);transition:.3s;pointer-events:none}
+.balao.mostra{opacity:1;transform:none}
+.barra-baixo{display:none}
+
+/* comemoração (medalha ou carimbo novo) */
+.festa{position:fixed;inset:0;z-index:960;display:grid;place-items:center;background:rgba(16,24,48,.55);padding:16px}
+.festa .cx{background:var(--papel);border-radius:28px;padding:20px 24px;text-align:center;max-width:380px;box-shadow:0 10px 0 rgba(27,42,94,.2)}
+.festa svg{width:160px;height:190px}
+.festa h2{font:800 28px/1.1 var(--display);margin:6px 0}
+
+/* certificado */
+.cert{background:#fff;border-radius:8px;padding:28px;position:relative;aspect-ratio:1.414;max-width:880px;margin:0 auto;box-shadow:0 6px 20px rgba(27,42,94,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.cert::before{content:"";position:absolute;inset:14px;border:6px solid var(--ouro);border-radius:14px;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 7px var(--rosa)}
+.cert .arco{position:absolute;left:-10%;right:-10%;top:-62%;height:100%;border-radius:50%;background:radial-gradient(closest-side,transparent 84%,#8752C8 84% 86%,#2490D6 86% 88%,#3FA535 88% 90%,#F7A823 90% 92%,#EE4F7B 92% 94%,transparent 94%);opacity:.5}
+.cert>*{position:relative}
+.cert .ct{font:400 clamp(22px,4vw,40px) var(--script);color:var(--capa);margin:0}
+.cert .cn{font:800 clamp(30px,6vw,60px)/1.05 var(--display);margin:6px 0;color:var(--rosa);word-break:break-word}
+.cert p{margin:4px 0;font-size:clamp(14px,1.8vw,19px);max-width:620px}
+.cert .av{width:clamp(80px,12vw,130px)}
+.cert .linha-c{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:8px 0;font-weight:900}
+.cert .data{margin-top:10px;color:var(--muted);font-size:14px}
+.cert-bts{display:flex;gap:10px;justify-content:center;margin:14px 0 0;flex-wrap:wrap}
+.cert-bts .grande{width:auto}
+
+@media (max-width:820px){
+  .paginas{grid-template-columns:1fr}
+  .paginas::after{display:none}
+  .esq{border-right:0;border-bottom:1px solid var(--line)}
+  .esq .topo-esq{display:flex;gap:14px;align-items:center;text-align:left;width:100%}
+  .foto{width:120px;height:144px;flex:none}
+  .nome{font-size:28px}
+  .editor{grid-template-columns:1fr}
+  .editor .previa{position:static;max-width:220px;margin:0 auto}
+  body{padding-bottom:110px}
+  .barra-baixo{display:block;position:fixed;left:0;right:0;bottom:0;height:94px;z-index:780;background:rgba(255,255,255,.94);box-shadow:0 -4px 14px rgba(27,42,94,.12);border-radius:24px 24px 0 0}
+  .lumi{width:70px;right:auto;left:50%;transform:translateX(-50%);bottom:6px}
+  .balao{right:12px;left:12px;bottom:92px;max-width:none;border-radius:22px}
+  .abas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .aba{flex-direction:column;justify-content:center;gap:2px;padding:8px 4px;border-radius:16px;font-size:13px;min-height:78px}
+}
+@media (max-width:420px){
+  .dir{padding:14px 12px 20px}
+  .aba{font-size:12px;letter-spacing:0}
+  .aba svg{width:34px;height:34px}
+  .carimbos{grid-template-columns:repeat(2,1fr)}
+  .medalhas{grid-template-columns:repeat(2,1fr)}
+  .voltar span{display:none}
+  .voltar{padding:6px}
+}
+@media print{
+  body{background:#fff}
+  body *{visibility:hidden}
+  .cert,.cert *{visibility:visible}
+  .cert{position:fixed;inset:0;margin:0;max-width:none;box-shadow:none;border-radius:0}
+  .me-ajustes-bt,.me-repetir-bt,.lumi,.balao{display:none}
+  @page{size:A4 landscape;margin:0}
+}
+@media (prefers-color-scheme: dark){:root{--papel:#FFFBF1}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="voltar" href="/" aria-label="Voltar para o mapa dos mundos"><img src="/logo-mundo-encantado.webp" alt="" width="52" height="52"><span class="k">MAPA</span></a>
+  <div class="bts">
+    <button class="rbt" id="somBt" type="button" aria-label="Som" aria-pressed="true"></button>
+  </div>
+</header>
+
+<main id="app"></main>
+<div class="barra-baixo" aria-hidden="true"></div>
+<div class="lumi" id="lumi" aria-hidden="true"></div>
+<div class="balao" id="balao" role="status" aria-live="polite"></div>
+
+<script src="/comum/mundo.js"></script>
+<script src="/comum/avatar.js"></script>
+<script src="/comum/ajustes.js"></script>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const h=(t,a={},...f)=>{const e=document.createElement(t);for(const k in a){const v=a[k];if(v==null||v===false)continue;if(k==='html')e.innerHTML=v;else if(k==='texto')e.textContent=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v)}for(const c of f.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(c))}return e};
+const svg=s=>{const d=document.createElement('span');d.style.display='contents';d.innerHTML=s;return d.firstElementChild};
+const M=window.Mundo;
+const UP=s=>String(s||'').toLocaleUpperCase('pt-BR');
+
+/* ---------- desenhos (provisórios, em SVG) ---------- */
+const ESTRELA=(c='#FFD25A',b='#E0A92A')=>`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4.5c1.2 0 2 .8 2.6 2l4.6 9.6 10.4 1.5c2.6.4 3.4 2.9 1.6 4.7l-7.6 7.4 1.8 10.4c.4 2.6-1.9 4.2-4.2 3L24 38.2l-9.2 4.9c-2.3 1.2-4.6-.4-4.2-3l1.8-10.4-7.6-7.4c-1.8-1.8-1-4.3 1.6-4.7l10.4-1.5 4.6-9.6c.6-1.2 1.4-2 2.6-2z" fill="${c}" stroke="${b}" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 17q4-2 6-7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".8"/></svg>`;
+const CROMO=`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="6" transform="rotate(-8 24 24)" fill="#8FD0F5" stroke="#2490D6" stroke-width="2.4"/><rect x="11" y="7" width="30" height="38" rx="6" transform="rotate(6 24 24)" fill="#FFF7E3" stroke="#EE4F7B" stroke-width="2.4"/><path d="M19 30q5-12 10 0q-5 4-10 0z" fill="#3FA535"/><circle cx="27" cy="18" r="4" fill="#F7A823"/></svg>`;
+const MEDALHA_IC=`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 3h8l4 14h-8zM34 3h-8l-4 14h8z" fill="#EE4F7B" stroke="#C93762" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="30" r="14" fill="#FFD25A" stroke="#D19A2E" stroke-width="2.6"/><circle cx="24" cy="30" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><path d="M24 24l1.9 3.8 4.2.6-3 3 .7 4.2-3.8-2-3.8 2 .7-4.2-3-3 4.2-.6z" fill="#fff"/></svg>`;
+const IC={
+  mundos:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 12l12-5 14 5 12-5v29l-12 5-14-5-12 5z" fill="#FFF3DC" stroke="#C98A4B" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 7v29M31 12v29" stroke="#C98A4B" stroke-width="2"/><path d="M9 28q6-8 12-2t14-6" fill="none" stroke="#EE4F7B" stroke-width="2.6" stroke-dasharray="3 3" stroke-linecap="round"/><path d="M35 14l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z" fill="#F7A823"/></svg>`,
+  album:CROMO, medalhas:MEDALHA_IC,
+  descobertas:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h14q2 0 2 2v30q-2-3-6-3H8z" fill="#E3F1FF" stroke="#2490D6" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 8H26q-2 0-2 2v30q2-3 6-3h10z" fill="#E3F1FF" stroke="#2490D6" stroke-width="2.4" stroke-linejoin="round"/><circle cx="33" cy="20" r="6" fill="#FFD25A" stroke="#E0A92A" stroke-width="2"/><path d="M33 13v-4M40 20h3M27 14l-2-2M39 14l2-2" stroke="#F7A823" stroke-width="2.2" stroke-linecap="round"/><path d="M12 16h8M12 22h8M12 28h6" stroke="#2490D6" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+  favoritas:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41C10 32 4 24 6 15c2-7 11-9 18-2 7-7 16-5 18 2 2 9-4 17-18 26z" fill="#EE4F7B" stroke="#C93762" stroke-width="2.6" stroke-linejoin="round"/><path d="M13 15q3-4 7-2" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/></svg>`,
+  certificado:`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="38" height="28" rx="4" fill="#FFFBF1" stroke="#8752C8" stroke-width="2.4"/><path d="M11 16h20M11 22h14" stroke="#8752C8" stroke-width="2.4" stroke-linecap="round"/><circle cx="34" cy="30" r="7" fill="#FFD25A" stroke="#D19A2E" stroke-width="2"/><path d="M30 35l-2 9 6-3 6 3-2-9" fill="#EE4F7B" stroke="#C93762" stroke-width="1.8" stroke-linejoin="round"/></svg>`,
+  continuar:`<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#fff" opacity=".25"/><path d="M18 13l16 11-16 11z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>`,
+  lapis:`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff"/><path d="M6 26l2-7 5 5z" fill="#FFE0B0"/></svg>`,
+  somOn:`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#1B2A5E"/><path d="M21 11q4 5 0 10M24.5 7.5q7.5 8.5 0 17" fill="none" stroke="#1B2A5E" stroke-width="2.6" stroke-linecap="round"/></svg>`,
+  somOff:`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#1B2A5E"/><path d="M21 12l8 8M29 12l-8 8" stroke="#1B2A5E" stroke-width="2.6" stroke-linecap="round"/></svg>`
+};
+/* medalha desenhada: fita, disco dourado com a cor do tema e um símbolo */
+const SIMB={
+  'explorador-letras':'<path d="M-13 12L0-15 13 12M-7.5 2h15" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>',
+  'amigo-numeros':'<path d="M-14-6l6-6v24M2-8q5-7 10-2t-10 16h12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',
+  'guardiao-natureza':'<path d="M-12 12C-14-6 0-14 14-14C14 2 4 14-12 12z" fill="#fff"/><path d="M-12 12Q-2 0 8-8" stroke="var(--mc)" stroke-width="3" fill="none" stroke-linecap="round"/>',
+  'pequeno-cientista':'<path d="M-5-15h10M-3-15v9l-10 18q-1 3 2 3h22q3 0 2-3L3-6v-9" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="-2" cy="7" r="2.6" fill="var(--mc)"/><circle cx="4" cy="2" r="1.8" fill="var(--mc)"/>',
+  'viajante-brasil':'<path d="M-6-15c8-2 14 2 16 8 4 1 6 6 2 9 0 7-6 13-12 14-2-6-8-6-10-12-5-2-6-8-2-11 0-4 2-7 6-8z" fill="#fff"/><circle cx="2" cy="-1" r="3.5" fill="var(--mc)"/>',
+  'mestre-gentileza':'<path d="M0 14C-11 7-16 1-14-6c2-6 9-7 14-2 5-5 12-4 14 2 2 7-3 13-14 20z" fill="#fff"/>',
+  'artista-encantado':'<path d="M-2-14C-14-14-16 0-12 8c3 6 10 7 12 2 1-3-2-5 1-7 3-2 9 1 11-4C14-8 8-14-2-14z" fill="#fff"/><circle cx="-7" cy="-4" r="2.6" fill="#EE4F7B"/><circle cx="0" cy="-8" r="2.6" fill="#2490D6"/><circle cx="7" cy="-5" r="2.6" fill="#3FA535"/>',
+  'explorador-mapas':'<circle r="13" fill="none" stroke="#fff" stroke-width="4"/><path d="M0-10l4 10-4 10-4-10z" fill="#fff"/><path d="M0-10l4 10h-8z" fill="#EE4F7B"/>',
+  'colecionador':'<path d="M0-15l4.4 9 9.9 1.4-7.2 7 1.7 9.9L0 7.6l-8.8 4.7 1.7-9.9-7.2-7 9.9-1.4z" fill="#fff"/>'
+};
+function medalhaSVG(m){const c=m.cor||'#F7A823';return `<svg viewBox="0 0 110 130" style="--mc:${c}" aria-hidden="true">
+<ellipse cx="55" cy="124" rx="30" ry="4" fill="#1B2A5E" opacity=".16"/>
+<path d="M34 4h20l10 44H44z" fill="${c}" stroke="#00000030" stroke-width="2" stroke-linejoin="round"/><path d="M76 4H56L46 48h20z" fill="${c}" stroke="#00000030" stroke-width="2" stroke-linejoin="round"/><path d="M40 4h6l9 40h-6z" fill="#fff" opacity=".35"/>
+<circle cx="55" cy="80" r="38" fill="#E0A92A"/><circle cx="55" cy="78" r="37" fill="#FFD25A"/>
+${Array.from({length:24},(_,i)=>{const a=i*15*Math.PI/180;return `<circle cx="${55+33*Math.cos(a)}" cy="${78+33*Math.sin(a)}" r="1.6" fill="#E0A92A"/>`}).join('')}
+<circle cx="55" cy="78" r="27" fill="${c}"/><path d="M33 70a24 24 0 0 1 30-18" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".4"/>
+<g transform="translate(55 79)">${SIMB[m.id]||SIMB.colecionador}</g></svg>`}
+/* carimbo provisório de um mundo (o mundo pode trocar pelo seu /pasta/selo.svg) */
+function seloSVG(m,cor,feito){const id='s'+m.id.replace(/\W/g,''),txt=UP(m.nome);return `<svg class="selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="${id}" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+<g fill="none" stroke="${feito?cor:'#B9AE95'}" stroke-width="${feito?3.5:2.5}" ${feito?'':'stroke-dasharray="6 5"'}><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="33"/></g>
+<text font-family="Nunito" font-weight="900" font-size="${txt.length>26?8:9.5}" fill="${feito?cor:'#B9AE95'}" letter-spacing=".5"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${txt.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</textPath></text>
+${feito?`<g transform="translate(60 60)"><path d="M0-22l6.5 13.2 14.6 2.1-10.6 10.3 2.5 14.5L0 11.3l-13 6.8 2.5-14.5L-21.1-6.7l14.6-2.1z" fill="${cor}"/></g>`:`<text x="60" y="68" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="24" fill="#C9BEA4">?</text>`}</svg>`}
+function figura(f){if(f.img)return h('img',{src:f.img,alt:f.nome||''});if(f.svg){const s=svg(f.svg);return s||h('span',{},f.emoji||'')}return h('span',{'aria-hidden':'true'},f.emoji||'⭐')}
+
+/* Lumi (o mesmo desenho do mapa; a arte nova entra quando o mapa for validado) */
+const LUMI=`<svg viewBox="-16 0 152 160" aria-hidden="true"><g class="asa-e"><g transform="translate(58 66) scale(1.4) translate(-58 -66)"><path d="M58 64C30 28 4 38 16 62C24 76 46 74 58 64z" fill="#CDEFFF" stroke="#7FCBEF" stroke-width="2.5"/><path d="M58 70C36 76 22 98 38 102C50 104 56 88 58 70z" fill="#E6D4FF" stroke="#B394F0" stroke-width="2.5"/><circle cx="30" cy="54" r="3" fill="#fff"/><circle cx="42" cy="90" r="2.4" fill="#fff"/></g></g><g transform="translate(120 0) scale(-1 1)"><g class="asa-d"><g transform="translate(58 66) scale(1.4) translate(-58 -66)"><path d="M58 64C30 28 4 38 16 62C24 76 46 74 58 64z" fill="#CDEFFF" stroke="#7FCBEF" stroke-width="2.5"/><path d="M58 70C36 76 22 98 38 102C50 104 56 88 58 70z" fill="#E6D4FF" stroke="#B394F0" stroke-width="2.5"/><circle cx="30" cy="54" r="3" fill="#fff"/><circle cx="42" cy="90" r="2.4" fill="#fff"/></g></g></g><path d="M34 56Q32 26 60 24Q88 26 86 56Q90 80 80 90L40 90Q30 80 34 56z" fill="#F2B33D"/><g stroke="#FFD9B8" stroke-width="6" stroke-linecap="round"><path d="M54 128v16"/><path d="M66 128v16"/></g><ellipse cx="52" cy="148" rx="7" ry="4.5" fill="#EE4F7B"/><ellipse cx="68" cy="148" rx="7" ry="4.5" fill="#EE4F7B"/><path d="M47 90h26l18 40q-31 9-62 0z" fill="#F28AB2"/><path d="M29 130q31 9 62 0l2 5q-33 10-66 0z" fill="#EE4F7B"/><rect x="47" y="80" width="26" height="16" rx="6" fill="#EE4F7B"/><g fill="#fff"><circle cx="50" cy="112" r="2"/><circle cx="64" cy="104" r="2"/><circle cx="72" cy="120" r="2"/><circle cx="42" cy="124" r="1.8"/><circle cx="58" cy="124" r="1.8"/></g><g fill="none" stroke="#F2C29C" stroke-width="6" stroke-linecap="round"><g class="a-idle"><g><path d="M49 86q-16-2-21-17"/><path d="M28 69l-6-16" stroke="#8A5A2B" stroke-width="3"/><path d="M22 41l2.6 5.4 6 .8-4.3 4.2 1 5.9-5.3-2.8-5.3 2.8 1-5.9-4.3-4.2 6-.8z" fill="#FFD25A" stroke="#F7A823" stroke-width="1.5"/></g><path d="M71 86q14 6 16 18"/></g><g class="a-up"><path d="M49 84q-18-12-17-32"/><path d="M71 84q18-12 17-32"/><path d="M32 52l-3-12" stroke="#8A5A2B" stroke-width="3"/><path d="M28 28l2.6 5.4 6 .8-4.3 4.2 1 5.9-5.3-2.8-5.3 2.8 1-5.9-4.3-4.2 6-.8z" fill="#FFD25A" stroke="#F7A823" stroke-width="1.5"/></g></g><circle cx="60" cy="56" r="21" fill="#FFD9B8"/><path d="M38 54Q38 30 60 30Q82 30 82 54Q74 40 62 44Q56 36 48 44Q42 46 38 54z" fill="#F7C04A"/><circle cx="60" cy="25" r="8" fill="#F2B33D"/><g><circle cx="46" cy="36" r="3.6" fill="#EE4F7B"/><circle cx="54" cy="32" r="3.6" fill="#FFFFFF"/><circle cx="66" cy="32" r="3.6" fill="#A576E0"/><circle cx="74" cy="36" r="3.6" fill="#EE4F7B"/></g><g class="ey"><circle cx="52" cy="58" r="5" fill="#1F2A44"/><circle cx="68" cy="58" r="5" fill="#1F2A44"/><circle cx="53.6" cy="56.4" r="1.8" fill="#fff"/><circle cx="69.6" cy="56.4" r="1.8" fill="#fff"/></g><g class="ey-joy" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"><path d="M47 60q5-7 10 0"/><path d="M63 60q5-7 10 0"/></g><path d="M53 66q7 7 14 0" fill="none" stroke="#C2185B" stroke-width="3.5" stroke-linecap="round"/><circle cx="45" cy="65" r="3.8" fill="#F7A1C0"/><circle cx="75" cy="65" r="3.8" fill="#F7A1C0"/></svg>`;
+const lumi=$('#lumi'),balao=$('#balao');lumi.innerHTML=LUMI;
+let tBal=0;
+function dizer(txt,feliz){M.orientar(txt);balao.textContent=UP(txt);balao.classList.add('mostra');lumi.classList.toggle('feliz',!!feliz);clearTimeout(tBal);tBal=setTimeout(()=>{balao.classList.remove('mostra');lumi.classList.remove('feliz')},6500)}
+
+/* som */
+const somBt=$('#somBt');
+function pintaSom(){const on=M.som();somBt.setAttribute('aria-pressed',String(on));somBt.innerHTML=on?IC.somOn:IC.somOff}
+somBt.addEventListener('click',()=>{M.ajustar({som:!M.som()});if(!M.som())M.calar();pintaSom()});pintaSom();
+M.botaoAjustes();M.botaoRepetir();
+
+/* ---------- estado ---------- */
+let aba=(location.hash||'').replace('#','')||'mundos';
+const ABAS=[['mundos','MUNDOS','#2490D6'],['album','ÁLBUM','#EE4F7B'],['medalhas','MEDALHAS','#F7A823'],['descobertas','DESCOBERTAS','#16A3B0'],['favoritas','FAVORITAS','#C93762'],['certificado','CERTIFICADO','#8752C8']];
+const app=$('#app');
+const corMapa=id=>(M.MAPAS.find(m=>m.id===id)||{}).cor||'#2490D6';
+const dataBR=t=>new Date(t).toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'});
+
+let primeira=true;
+function render(){
+  if(!primeira)scrollTo(0,0);primeira=false;
+  const r=M.resumo();
+  if(!r.nome){return telaQuem()}
+  if(aba==='personagem')return telaPersonagem(r);
+  telaPassaporte(r);
+  r.novasMedalhas.forEach((m,i)=>setTimeout(()=>comemorar(m),400+i*300));
+}
+
+/* ---------- QUEM VAI BRINCAR? ---------- */
+function telaQuem(){
+  const nomes=M.criancas(),d=M._ler();
+  app.replaceChildren(h('section',{class:'quem'},
+    h('h1',{class:'k'},'QUEM VAI BRINCAR?'),
+    h('div',{class:'criancas'},
+      nomes.map(n=>{const p=d.criancas[n];return h('button',{type:'button',class:'cri',onclick:()=>{M.escolherCrianca(n);aba='mundos';render();dizer('Oi, '+n+'! Este é o seu passaporte.',true)}},svg(M.avatarSVG(p&&p.avatar)),h('b',{},UP(n)))}),
+      h('button',{type:'button',class:'cri nova',onclick:()=>{$('#formNome').hidden=false;$('#campoNome').focus();dizer('Chame um adulto para escrever o seu nome.')}},h('span',{class:'mais','aria-hidden':'true'},'+'),h('b',{class:'k'},'NOVA CRIANÇA'))
+    ),
+    h('form',{class:'form-nome',id:'formNome',hidden:true,onsubmit:e=>{e.preventDefault();const v=$('#campoNome').value.trim().replace(/\s+/g,' ');if(!v)return;const nome=v.charAt(0).toLocaleUpperCase('pt-BR')+v.slice(1);M.escolherCrianca(nome);aba='personagem';render();dizer('Oi, '+nome+'! Vamos criar o seu personagem?',true)}},
+      h('label',{for:'campoNome'},'Para o adulto: primeiro nome da criança'),
+      h('input',{id:'campoNome',autocomplete:'off',maxlength:'20',required:true}),
+      h('p',{},'É o mesmo nome usado no Brincando com as Letras. Fica só neste aparelho.'),
+      h('button',{type:'submit',class:'grande'},h('span',{class:'k'},'PRONTO')))
+  ));
+  if(!nomes.length)setTimeout(()=>{$('#formNome').hidden=false},50);
+  dizer(nomes.length?'Quem vai brincar? Toque no seu nome.':'Olá! Eu sou a fadinha Lumi. Chame um adulto para escrever o seu nome.');
+}
+
+/* ---------- PASSAPORTE ---------- */
+function telaPassaporte(r){
+  const p=r.perfil,med=Object.keys(p.medalhas).length,nivel=p.nivel||M.nivel();
+  const cont=continuar(r);
+  const esq=h('div',{class:'esq'},
+    h('div',{class:'titulo-pass k'},'MEU PASSAPORTE ENCANTADO'),
+    h('div',{class:'topo-esq'},
+      h('button',{type:'button',class:'foto','aria-label':'Mudar o meu personagem',onclick:()=>{aba='personagem';render();dizer('Vamos mudar o seu personagem! Toque nas cores e nos enfeites.')}},svg(M.avatarSVG(p.avatar,{rotulo:'Personagem de '+r.nome})),h('span',{class:'lapis','aria-hidden':'true',html:IC.lapis})),
+      h('div',{},h('h1',{class:'nome'},UP(r.nome)),h('span',{class:'turma'},nivel==='pre2'?'PRÉ II':'PRÉ I'))),
+    h('div',{class:'contas'},
+      h('div',{class:'conta'},svg(ESTRELA()),h('b',{},String(r.estrelas)),h('span',{class:'k'},'ESTRELAS')),
+      h('div',{class:'conta'},svg(CROMO),h('b',{},String(r.figurinhas)),h('span',{class:'k'},'FIGURINHAS')),
+      h('div',{class:'conta'},svg(MEDALHA_IC),h('b',{},String(med)),h('span',{class:'k'},'MEDALHAS'))),
+    h('a',{class:'grande',href:cont.url,onclick:()=>M.falar(cont.fala)},svg(IC.continuar),h('span',{},h('span',{class:'k'},cont.rot),cont.sub?h('small',{class:'k'},UP(cont.sub)):null)),
+    h('button',{type:'button',class:'trocar',onclick:()=>{telaQuem()}},'Trocar de criança')
+  );
+  const dir=h('div',{class:'dir'},
+    h('div',{class:'abas',role:'tablist','aria-label':'Páginas do passaporte'},ABAS.map(([id,rot,c])=>h('button',{type:'button',class:'aba',role:'tab','aria-selected':String(aba===id),style:'--c:'+c,onclick:()=>{aba=id;history.replaceState(null,'','#'+id);render();falarAba(id,r)}},svg(IC[id]),h('span',{},rot)))),
+    h('section',{class:'secao',role:'tabpanel'},secao(r))
+  );
+  app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},h('div',{class:'paginas'},esq,dir))));
+}
+function continuar(r){
+  const u=r.ultima;
+  if(u&&u.url){const m=M.mundo(u.mundo);return{url:u.url,rot:'CONTINUAR DE ONDE PAREI',sub:u.titulo||(m&&m.nome)||'',fala:'Vamos continuar!'}}
+  const t=r.letras.filter(x=>x.feitas>0&&x.feitas<x.total).sort((a,b)=>b.feitas-a.feitas)[0];
+  if(t)return{url:t.url,rot:'CONTINUAR DE ONDE PAREI',sub:t.nome,fala:'Vamos continuar a trilha '+t.nome+'!'};
+  return{url:'/letras/trilha.html',rot:'COMEÇAR A AVENTURA',sub:'Trilha do Meu Nome',fala:'Vamos começar pela Trilha do Meu Nome!'};
+}
+function falarAba(id,r){
+  const f={mundos:'Aqui ficam os carimbos dos mundos que você visitou.',album:'Este é o seu álbum de figurinhas.',medalhas:'Estas são as suas medalhas. As outras você ainda vai ganhar brincando.',descobertas:'Aqui estão as coisas que você descobriu.',favoritas:'Aqui ficam as brincadeiras que você mais gosta.',certificado:'Este é o seu certificado. Peça a um adulto para imprimir.'}[id];
+  dizer(f);
+}
+function secao(r){return ({mundos:secMundos,album:secAlbum,medalhas:secMedalhas,descobertas:secDescobertas,favoritas:secFavoritas,certificado:secCertificado}[aba]||secMundos)(r)}
+
+function visitou(r,id){if(id==='letras')return r.letras.some(t=>t.feitas>0)||!!(r.perfil.mundos.letras&&r.perfil.mundos.letras.visitas);const m=r.perfil.mundos[id];return !!(m&&m.visitas)}
+const vistos=new Set(JSON.parse(sessionStorage.getItem('me:selos-vistos')||'[]'));
+function secMundos(r){
+  const frag=[h('h2',{class:'k'},'MUNDOS VISITADOS'),h('p',{class:'dica'},'Cada mundo visitado ganha um carimbo. Toque num carimbo para ir até o mundo.')];
+  M.MAPAS.forEach(mp=>{
+    const mundos=M.MUNDOS.filter(m=>m.mapa===mp.id);
+    frag.push(h('div',{class:'mapa-bloco',style:'--c:'+mp.cor},h('h3',{class:'k'},UP(mp.nome)),h('div',{class:'carimbos'},mundos.map(m=>{
+      const f=visitou(r,m.id),novo=f&&!vistos.has(m.id);if(f)vistos.add(m.id);
+      const el=h(f?'a':'button',{class:'carimbo '+(f?'feito':'vazio')+(novo?' novo':''),href:f?m.url:null,type:f?null:'button','aria-label':m.nome+(f?', visitado':', ainda não visitado'),onclick:f?null:()=>dizer(m.nome+'. Você ainda vai visitar esse mundo!')});
+      el.append(svg(seloSVG(m,mp.cor,f)),h('span',{class:'rot'},UP(m.nome)));
+      const pm=r.perfil.mundos[m.id];if(f&&pm&&pm.selo){const n=h('img',{class:'selo',src:pm.selo,alt:''});el.querySelector('.selo').replaceWith(n)}
+      return el;}))));
+  });
+  sessionStorage.setItem('me:selos-vistos',JSON.stringify([...vistos]));
+  return frag;
+}
+function secAlbum(r){
+  const frag=[h('h2',{class:'k'},'MEU ÁLBUM DE FIGURINHAS'),h('p',{class:'dica'},'Termine uma brincadeira para ganhar uma figurinha nova.')];
+  let alguma=false;
+  r.letras.forEach(t=>{if(!t.feitas)return;alguma=true;frag.push(h('div',{class:'album-mundo'},h('h3',{},h('span',{class:'k'},'LETRAS · '+UP(t.nome)),h('small',{},t.feitas+' de '+t.total)),h('div',{class:'cromos'},t.figurinhas.map(f=>h('span',{class:'cromo'},figura(f))),Array.from({length:t.total-t.feitas},()=>h('span',{class:'cromo falta','aria-hidden':'true'},'?')))))});
+  M.MUNDOS.forEach(m=>{const pm=r.perfil.mundos[m.id];if(!pm)return;const fs=Object.values(pm.figurinhas||{});if(!fs.length)return;alguma=true;
+    frag.push(h('div',{class:'album-mundo'},h('h3',{},h('span',{class:'k'},UP(m.nome)),h('small',{},fs.length+(fs.length>1?' figurinhas':' figurinha'))),h('div',{class:'cromos'},fs.map(f=>h('span',{class:'cromo',title:f.nome||''},figura(f))))))});
+  if(!alguma)frag.push(vazio('Seu álbum está esperando a primeira figurinha!'));
+  return frag;
+}
+function secMedalhas(r){
+  const p=r.perfil;
+  return [h('h2',{class:'k'},'MINHAS MEDALHAS'),h('p',{class:'dica'},'As medalhas chegam sozinhas, brincando. Toque numa medalha para ouvir como ganhar.'),
+    h('div',{class:'medalhas'},M.MEDALHAS.map(m=>{const tem=!!p.medalhas[m.id];return h('button',{type:'button',class:'medalha'+(tem?'':' ainda'),onclick:()=>dizer(tem?'Medalha '+m.nome+'! Você ganhou brincando.':m.nome+'. '+m.como,tem)},svg(medalhaSVG(m)),h('b',{class:'k'},UP(m.nome)),h('small',{},tem?'Ganhou em '+dataBR(p.medalhas[m.id]):m.como))}))];
+}
+function secDescobertas(r){
+  const ds=r.perfil.descobertas||[];
+  return [h('h2',{class:'k'},'MINHAS DESCOBERTAS'),h('p',{class:'dica'},'O que você aprendeu brincando. Toque para ouvir.'),
+    ds.length?h('ul',{class:'diario'},ds.map(d=>{const m=M.mundo(d.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa),onclick:()=>M.falar(d.texto)},h('span',{class:'bola',html:IC.descobertas}),h('span',{},h('b',{},UP(d.texto)),h('small',{},m.nome+' · '+dataBR(d.em))))})):vazio('Ainda não tem descobertas. Brinque nos mundos e elas aparecem aqui!')];
+}
+function secFavoritas(r){
+  const fs=r.perfil.favoritas||[];
+  return [h('h2',{class:'k'},'MINHAS FAVORITAS'),h('p',{class:'dica'},'Nas brincadeiras, toque no coração para guardar aqui.'),
+    fs.length?h('ul',{class:'diario'},fs.map(f=>{const m=M.mundo(f.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa)},h('a',{href:f.url},h('span',{class:'bola',html:IC.favoritas}),h('span',{},h('b',{},UP(f.titulo)),h('small',{},m.nome))))})):vazio('Você ainda não guardou favoritas. Procure o coração nas brincadeiras!')];
+}
+function secCertificado(r){
+  const p=r.perfil,mundos=M.MUNDOS.filter(m=>visitou(r,m.id)).length,med=Object.keys(p.medalhas).length;
+  const c=h('div',{class:'cert',id:'cert'},h('div',{class:'arco'}),
+    h('p',{class:'ct'},'Certificado de Participação'),
+    h('div',{class:'av',html:M.avatarSVG(p.avatar)}),
+    h('div',{class:'cn'},UP(r.nome)),
+    h('p',{},'participou das aventuras do Mundo Encantado, explorou, brincou e aprendeu com a fadinha Lumi.'),
+    h('div',{class:'linha-c'},h('span',{},mundos+(mundos===1?' mundo visitado':' mundos visitados')),h('span',{},r.estrelas+' estrelas'),h('span',{},r.figurinhas+' figurinhas'),h('span',{},med+(med===1?' medalha':' medalhas'))),
+    h('p',{class:'data'},'Coleção Mundo Encantado · '+dataBR(Date.now())));
+  return [h('h2',{class:'k'},'MEU CERTIFICADO'),h('p',{class:'dica'},'Peça a um adulto para imprimir ou guardar em PDF.'),c,
+    h('div',{class:'cert-bts'},h('button',{type:'button',class:'grande',onclick:()=>window.print()},h('span',{class:'k'},'IMPRIMIR')))];
+}
+function vazio(txt){return h('div',{class:'vazio-msg'},svg(LUMI),h('span',{},txt))}
+
+/* ---------- MEU PERSONAGEM ---------- */
+function telaPersonagem(r){
+  const O=M.AVATAR_OPCOES,N=M.AVATAR_NOMES;let av=Object.assign(M.avatarPadrao(),r.perfil.avatar||{});
+  const prev=h('div',{class:'previa'});const pinta=()=>{prev.innerHTML=M.avatarSVG(av,{rotulo:'Seu personagem'})};pinta();
+  const linha=(titulo,chave,valores,desenho,fala)=>h('div',{},h('h3',{class:'k'},titulo),h('div',{class:'linha',role:'group','aria-label':titulo},valores.map(v=>{const b=h('button',{type:'button',class:'esc','aria-pressed':String(av[chave]===v),'aria-label':fala(v)},desenho(v));b.addEventListener('click',()=>{av[chave]=v;pinta();b.parentNode.querySelectorAll('.esc').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');M.falar(fala(v))});return b})));
+  const mini=(o)=>svg(M.avatarSVG(Object.assign({},av,o),{rosto:true}));
+  const ed=h('div',{class:'editor'},prev,h('div',{class:'opcoes'},
+    linha('COR DA PELE','pele',O.pele.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+O.pele[i][0]}),()=>'Esta cor'),
+    linha('CABELO','cabelo',O.cabelo,v=>mini({cabelo:v,enfeite:'nada'}),v=>N.cabelo[v]),
+    linha('COR DO CABELO','corCabelo',O.corCabelo.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+O.corCabelo[i][0]}),()=>'Esta cor'),
+    linha('OLHOS','olhos',O.olhos,v=>mini({olhos:v,enfeite:'nada'}),v=>N.olhos[v]),
+    linha('ROUPA','roupa',O.roupa.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+O.roupa[i][0]}),()=>'Esta roupa'),
+    linha('ENFEITE','enfeite',O.enfeite,v=>svg(M.avatarSVG(Object.assign({},av,{enfeite:v}),{busto:true})),v=>N.enfeite[v]),
+    h('button',{type:'button',class:'grande pronto',onclick:()=>{M.salvarPerfil(r.nome,p=>{p.avatar=av});aba='mundos';render();dizer('Que lindo! Seu personagem ficou pronto.',true)}},h('span',{class:'k'},'PRONTO, FICOU LINDO!'))));
+  app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},h('div',{class:'paginas',style:'grid-template-columns:1fr'},h('div',{class:'dir'},h('section',{class:'secao'},h('h2',{class:'k'},'MEU PERSONAGEM'),h('p',{class:'dica'},'Escolha como você quer ser no Mundo Encantado.'),ed))))));
+}
+
+/* ---------- comemoração ---------- */
+function comemorar(m){
+  if(document.querySelector('.festa'))return;
+  const f=h('div',{class:'festa',onclick:()=>f.remove()},h('div',{class:'cx',role:'dialog','aria-label':'Medalha nova'},svg(medalhaSVG(m)),h('h2',{class:'k'},'MEDALHA NOVA!'),h('p',{class:'k'},UP(m.nome)),h('button',{type:'button',class:'grande'},h('span',{class:'k'},'OBA!'))));
+  document.body.append(f);dizer('Você ganhou a medalha '+m.nome+'!',true);
+}
+addEventListener('mundo:mudou',e=>{if(e.detail.tipo==='fora'||e.detail.tipo==='ajustes'){pintaSom();if(e.detail.tipo==='fora')render()}});
+addEventListener('hashchange',()=>{const t=location.hash.replace('#','');if(t&&t!==aba){aba=t;render()}});
+render();
+})();
+</script>
+</body>
+</html>
