@@ -9,7 +9,7 @@ const sortear=a=>a[Math.floor(Math.random()*a.length)];
 const espera=ms=>new Promise(r=>setTimeout(r,ms));
 const calmo=()=>window.Mundo?window.Mundo.calmo():matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* Arte final: ilustrações em img/<nome>.webp (Canva). Sem imagem, usa o desenho SVG. */
-const IMG=new Set(['bau','caixa','ovo','arvore','fogueira','agua','biscoito','vitoriaregia','gorro','abacaxi','mula','saci','saci-alto','curupira','curupira-alto','boi','boitata','boto','caracol','chuva','ciranda','cordel','galinha','gato','iara','lua','pente','tata']); /* as que faltam chegam do Canva e entram aqui */
+const IMG=new Set(['bau','prato','coroa','bauaberto','oca','caixa','ovo','arvore','fogueira','agua','biscoito','vitoriaregia','gorro','abacaxi','mula','saci','saci-alto','curupira','curupira-alto','boi','boitata','boto','caracol','chuva','ciranda','cordel','galinha','gato','iara','lua','pente','tata']); /* as que faltam chegam do Canva e entram aqui */
 const COR_GORRO={gorroVermelho:'',gorroVerde:'hue-rotate(115deg) saturate(.9)',gorroAzul:'hue-rotate(215deg) saturate(1.1)'};
 const imgDe=nome=>{const n=nome in COR_GORRO?'gorro':nome;return IMG.has(n)?'img/'+n+'.webp':null};
 function htmlDe(nome){const src=imgDe(nome);if(!src)return D[nome]||D.caixa;const f=COR_GORRO[nome];return `<img src="${src}" alt="" draggable="false" decoding="async"${f?` style="filter:${f}"`:''}>`}

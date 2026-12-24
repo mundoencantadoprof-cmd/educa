@@ -46,27 +46,19 @@ function desenharMapa(){
   mapa.style.setProperty('--ar',`${W}/${H}`);mapa.style.setProperty('--pw',L.pw);
   let s=`<defs><linearGradient id="gC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C7BE0"/><stop offset=".5" stop-color="#F6C9E4"/><stop offset="1" stop-color="#FFE9C9"/></linearGradient><linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9BD96F"/><stop offset="1" stop-color="#6DBB4A"/></linearGradient></defs>`;
   const ceu=alto?110:120;
-  s+=`<rect width="${W}" height="${H}" fill="url(#gC)"/>`;
-  for(let k=0;k<26;k++){const x=(k*173)%W,y=(k*61)%(ceu-20);s+=`<circle cx="${x}" cy="${y+8}" r="${1+(k%3)}" fill="#fff" opacity=".7" class="me-so-animado" style="animation:brilhar ${2+k%3}s ${k%5*.4}s infinite"/>`}
-  s+=`<path d="M0 ${ceu+20} Q${W*.25} ${ceu-50} ${W*.5} ${ceu+10} T${W} ${ceu} V${H} H0z" fill="#86CC5C"/>`;
-  s+=`<rect y="${ceu+30}" width="${W}" height="${H-ceu-30}" fill="url(#gG)"/>`;
-  // rio com ponte
   const ry=alto?H*.52:H*.47;
-  s+=`<path d="M0 ${ry} C${W*.3} ${ry-40} ${W*.6} ${ry+50} ${W} ${ry-10}" stroke="#4DB0EC" stroke-width="${alto?60:54}" fill="none"/><path d="M0 ${ry} C${W*.3} ${ry-40} ${W*.6} ${ry+50} ${W} ${ry-10}" stroke="#A6E0FB" stroke-width="${alto?40:36}" fill="none"/>`;
-  // bandeirinhas no céu
-  const cores=['#EE4F7B','#F7A823','#3FA535','#2490D6','#FFE27A','#8752C8'];
-  const by=alto?40:44;s+=`<path d="M0 ${by} Q${W/2} ${by+50} ${W} ${by}" stroke="#1B2A5E" stroke-width="2" fill="none" opacity=".6"/>`;
-  const nb=alto?9:18;for(let i=0;i<nb;i++){const t=(i+.5)/nb,x=t*W,y=(1-t)*(1-t)*by+2*(1-t)*t*(by+50)+t*t*by;s+=`<path d="M${x-12} ${y}l12 24 12-24z" fill="${cores[i%6]}" stroke="#1B2A5E" stroke-width="1.4" stroke-linejoin="round"/>`}
+  // fundo ilustrado da vila (Canva); o caminho das paradas vem por cima
+  s+=`<image href="img/${alto?'vila-alta':'vila-larga'}.webp" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice"/>`;
+  s+=`<rect width="${W}" height="${H}" fill="#fff" opacity=".12"/>`;
+  for(let k=0;k<18;k++){const x=(k*173)%W,y=(k*61)%(ceu-20);s+=`<circle cx="${x}" cy="${y+8}" r="${1+(k%3)}" fill="#fff" opacity=".8" class="me-so-animado" style="animation:brilhar ${2+k%3}s ${k%5*.4}s infinite"/>`}
   // caminho com pegadas
   const cam=curva(L.pts);
   s+=`<path d="${cam}" stroke="#3D8B2E" stroke-opacity=".18" stroke-width="${alto?50:56}" fill="none" stroke-linecap="round" transform="translate(0 6)"/><path d="${cam}" stroke="#D29A45" stroke-width="${alto?44:48}" fill="none" stroke-linecap="round"/><path d="${cam}" stroke="#F8DFA0" stroke-width="${alto?34:38}" fill="none" stroke-linecap="round"/><path d="${cam}" stroke="#C9905F" stroke-width="5" fill="none" stroke-dasharray="3 26" stroke-linecap="round" opacity=".8"/>`;
-  // flores
-  for(let k=0;k<(alto?20:16);k++){const x=alto?(k%2?372:28):(30+k*63)%W,y=alto?ceu+80+k*70:(k%2?H-30:ceu+60+(k%3)*12);const c=['#EE4F7B','#FFE27A','#fff','#A576E0'][k%4];s+=`<g transform="translate(${x} ${y})"><path d="M0 0v12" stroke="#3D8B2E" stroke-width="3"/>${[0,72,144,216,288].map(a=>`<circle cx="${(Math.cos(a*Math.PI/180)*5).toFixed(1)}" cy="${(Math.sin(a*Math.PI/180)*5).toFixed(1)}" r="4.4" fill="${c}"/>`).join('')}<circle r="3.4" fill="#F7A823"/></g>`}
   cena.setAttribute('viewBox',`0 0 ${W} ${H}`);cena.innerHTML=s;
   // enfeites que reagem ao toque
   mapa.querySelectorAll('.enfeite,.parada').forEach(x=>x.remove());
-  const enfeites=alto?[['lua',330,70,14,'Boa noite, Lua!'],['arvore',30,250,18,'A árvore do balanço!'],['oca',340,520,16,'Uma casinha de palha!'],['vitoriaregia',60,ry-10,16,'Uma vitória-régia no rio!'],['boto',300,ry+40,16,'O Boto pulou no rio!'],['arvore',360,1260,16,'Quantas árvores!']]
-    :[['lua',930,60,6,'Boa noite, Lua!'],['arvore',40,300,9,'A árvore do balanço!'],['oca',960,300,7,'Uma casinha de palha!'],['vitoriaregia',360,ry-12,7,'Uma vitória-régia no rio!'],['boto',660,ry+18,8,'O Boto pulou no rio!'],['arvore',980,560,7,'Quantas árvores!'],['saci',640,600,6,'Hi, hi, hi! O Saci estava escondido!']];
+  const enfeites=alto?[['lua',330,70,14,'Boa noite, Lua!'],['boto',372,795,12,'O Boto pulou no rio!'],['saci',350,1260,14,'Hi, hi, hi! O Saci estava escondido!'],['mula',60,1480,18,'Toc, toc, toc! A Mula sem Cabeça passou galopando!']]
+    :[['lua',940,60,6,'Boa noite, Lua!'],['vitoriaregia',360,ry+20,7,'Uma vitória-régia no rio!'],['boto',660,ry+40,8,'O Boto pulou no rio!'],['saci',640,600,6,'Hi, hi, hi! O Saci estava escondido!'],['mula',960,560,8,'Toc, toc, toc! A Mula sem Cabeça passou galopando!']];
   enfeites.forEach(([n,x,y,w,f])=>{const b=el('button',{class:'enfeite',type:'button','aria-label':f},fig(n));b.style.left=(x/W*100)+'%';b.style.top=(y/H*100)+'%';b.style.width=w+'%';b.onclick=()=>{b.classList.remove('pula');void b.offsetWidth;b.classList.add('pula');plim([700,900]);falar(f)};mapa.append(b)});
   // paradas
   const prox=ATIVIDADES.findIndex(a=>!estrelasDe(ID,chave(a)));
