@@ -5,7 +5,7 @@
 (function(){
 'use strict';
 const N={
-  saci:['o','Saci'],curupira:['o','Curupira'],iara:['a','Iara'],boto:['o','Boto'],boitata:['o','Boitatá'],lua:['a','Lua'],
+  saci:['o','Saci'],curupira:['o','Curupira'],iara:['a','Iara'],boto:['o','Boto'],boitata:['o','Boitatá'],mula:['a','Mula sem Cabeça'],lua:['a','Lua'],
   boi:['o','boi-bumbá'],cordel:['o','cordel'],ciranda:['a','ciranda']
 };
 const nome=k=>N[k][0]+' '+N[k][1], rot=k=>N[k][1];
@@ -32,7 +32,8 @@ const ATIVIDADES=[
      ['curupira','Curupira','O Curupira tem cabelo cor de fogo e os pés virados para trás. Ele protege a mata.'],
      ['boi','Boi-bumbá','O bumba-meu-boi é uma festa com dança, música e um boi todo bordado.'],
      ['cordel','Cordel','O cordel é um livrinho de versos. Antigamente ficava pendurado num barbante, na feira.'],
-     ['ciranda','Ciranda','A ciranda é uma dança de roda. Todo mundo dá as mãos!']]}
+     ['ciranda','Ciranda','A ciranda é uma dança de roda. Todo mundo dá as mãos!'],
+     ['mula','Mula sem Cabeça','A Mula sem Cabeça tem fogo no lugar da cabeça! Ela galopa pelos campos, toc, toc, toc, e some no escuro.']]}
   ]},
 /* 2 */ {id:'saci',titulo:'O causo do Saci',fig:'saci',lugar:'O redemoinho',
   objetivo:'Escutar uma história do folclore, lembrar detalhes e recontar.',
@@ -57,9 +58,9 @@ const ATIVIDADES=[
   sala:'Monte um painel com os personagens das lendas. Brinque de "quem sou eu?": uma criança descreve um personagem e a turma adivinha.',
   inclusao:'No Pré I o nome aparece embaixo da figura e só há duas opções.',
   niveis:[
-   {tipo:'escolher',itens:['saci','iara','curupira'],opcoes:2,rodadas:3,nomes:mapa(['saci','iara','curupira'],nome),rotulos:mapa(['saci','iara','curupira'],rot)},
-   {tipo:'escolher',itens:['saci','iara','curupira','boto','boitata'],opcoes:3,rodadas:5,nomes:mapa(['saci','iara','curupira','boto','boitata'],nome),rotulos:mapa(['saci','iara','curupira','boto','boitata'],rot),
-    dicas:{saci:'Quem tem uma perna só e um gorro vermelho?',curupira:'Quem tem os pés virados para trás?',iara:'Quem é a moça dos rios, metade peixe?',boto:'Quem é o golfinho cor-de-rosa dos rios da Amazônia?',boitata:'Quem é a cobra de fogo que protege os campos?'}}
+   {tipo:'escolher',itens:['saci','iara','curupira','mula'],opcoes:2,rodadas:3,nomes:mapa(['saci','iara','curupira','mula'],nome),rotulos:mapa(['saci','iara','curupira','mula'],rot)},
+   {tipo:'escolher',itens:['saci','iara','curupira','boto','boitata','mula'],opcoes:3,rodadas:5,nomes:mapa(['saci','iara','curupira','boto','boitata','mula'],nome),rotulos:mapa(['saci','iara','curupira','boto','boitata','mula'],rot),
+    dicas:{saci:'Quem tem uma perna só e um gorro vermelho?',curupira:'Quem tem os pés virados para trás?',iara:'Quem é a moça dos rios, metade peixe?',boto:'Quem é o golfinho cor-de-rosa dos rios da Amazônia?',boitata:'Quem é a cobra de fogo que protege os campos?',mula:'Quem tem fogo no lugar da cabeça e galopa pelos campos?'}}
   ]},
 /* 4 */ {id:'parlendas',titulo:'Parlendas do quintal',fig:'prato',lugar:'O quintal',
   objetivo:'Brincar com o ritmo e a rima das parlendas, completando versos e ordenando a sequência.',
@@ -103,7 +104,7 @@ const ATIVIDADES=[
   inclusao:'Quem tiver dificuldade para arrastar pode tocar na figura e depois na sombra.',
   niveis:[
    {tipo:'sombra',fala:'Arraste cada personagem até a sua sombra!',itens:[['saci','O Saci!'],['iara','A Iara!'],['boi','O boi-bumbá!']]},
-   {tipo:'sombra',fala:'Arraste cada personagem até a sombra igual. Olhe bem os detalhes!',itens:[['saci','O Saci!'],['curupira','O Curupira!'],['iara','A Iara!'],['boto','O Boto!'],['boitata','O Boitatá!']]}
+   {tipo:'sombra',fala:'Arraste cada personagem até a sombra igual. Olhe bem os detalhes!',itens:[['saci','O Saci!'],['curupira','O Curupira!'],['iara','A Iara!'],['boto','O Boto!'],['boitata','O Boitatá!'],['mula','A Mula sem Cabeça!']]}
   ]},
 /* 7 */ {id:'memoria',titulo:'Memória do folclore',fig:'boitata',lugar:'A ponte',
   objetivo:'Exercitar a memória visual e nomear personagens e símbolos do folclore.',
