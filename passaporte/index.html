@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&family=Pacifico&display=swap">
 <link rel="stylesheet" href="/comum/mundo.css">
+<link rel="stylesheet" href="/comum/lumi/lumi.css">
 <style>
 /* Meu Passaporte Encantado. Arte PROVISÓRIA: a arte final segue o guia de arte depois da validação do mapa. */
 :root{
@@ -20,7 +21,7 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{min-height:100vh;padding-bottom:20px;background:radial-gradient(1200px 600px at 80% -10%,#FFF4D6 0,transparent 60%),linear-gradient(#A9DDFB,#E6F7F8 55%,#CFEFC4);color:var(--ink);font:700 18px/1.45 var(--texto)}
+body{min-height:100vh;padding-bottom:20px;background:linear-gradient(rgba(255,255,255,.18),rgba(255,255,255,.38)),url(img/fundo-largo.webp) center top/cover fixed,#A9DDFB;color:var(--ink);font:700 18px/1.45 var(--texto)}
 button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:4px solid var(--laranja);outline-offset:3px}
 .k{text-transform:uppercase;letter-spacing:.03em}
@@ -37,7 +38,12 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 
 /* livro do passaporte */
 .livro{max-width:1180px;margin:0 auto 40px;padding:0 12px}
-.capa{position:relative;background:linear-gradient(135deg,var(--capa),var(--capa2));border-radius:28px;padding:14px;box-shadow:0 10px 0 rgba(23,74,134,.35),0 20px 40px rgba(20,50,100,.25)}
+.capa{position:relative;background:radial-gradient(120% 90% at 85% 0%,#3A7FCC 0,transparent 55%),repeating-radial-gradient(circle at 30% 40%,rgba(255,255,255,.025) 0 2px,transparent 2px 5px),linear-gradient(135deg,var(--capa),var(--capa2));border-radius:28px;padding:14px;box-shadow:0 10px 0 rgba(23,74,134,.35),0 20px 40px rgba(20,50,100,.25)}
+.capa .canto{position:absolute;width:64px;height:64px;z-index:2;pointer-events:none}
+.capa .canto.c1{left:-4px;top:-4px}.capa .canto.c2{right:-4px;top:-4px;transform:scaleX(-1)}.capa .canto.c3{left:-4px;bottom:-4px;transform:scaleY(-1)}.capa .canto.c4{right:-4px;bottom:-4px;transform:scale(-1)}
+.capa .fita{position:absolute;right:26px;top:-6px;width:34px;height:120px;z-index:3;pointer-events:none;filter:drop-shadow(0 3px 2px rgba(0,0,0,.25))}
+@media (max-width:820px){.capa .fita{right:40px;height:90px;width:28px}}
+@media (max-width:560px){.capa .fita{display:none}}
 .capa::before{content:"";position:absolute;inset:8px;border:2px dashed rgba(242,194,92,.55);border-radius:22px;pointer-events:none}
 .paginas{position:relative;display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:0;background:var(--papel);border-radius:18px;overflow:hidden;min-height:620px}
 .paginas::after{content:"";position:absolute;top:0;bottom:0;left:340px;width:26px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(120,80,20,.12) 45%,rgba(120,80,20,.18) 50%,rgba(120,80,20,.12) 55%,transparent);pointer-events:none}
@@ -52,7 +58,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .turma{display:inline-block;background:#E3F1FF;color:var(--capa);border-radius:999px;padding:2px 14px;font-weight:900;font-size:15px}
 .contas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
 .conta{background:#fff;border-radius:18px;padding:8px 4px;box-shadow:0 3px 0 rgba(27,42,94,.08)}
-.conta svg{width:38px;height:38px;display:block;margin:0 auto}
+.conta svg,.conta img{width:46px;height:40px;display:block;margin:0 auto;object-fit:contain}
 .conta b{display:block;font:800 26px/1 var(--display)}
 .conta span{font-size:12px;color:var(--muted);font-weight:900}
 .grande{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:76px;border:0;border-radius:24px;background:linear-gradient(#56C04A,#3FA535);color:#fff;font:800 22px/1.1 var(--display);box-shadow:0 6px 0 #2B7A24,0 10px 18px rgba(30,90,30,.25);padding:10px 16px;text-decoration:none}
@@ -63,7 +69,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 /* marcadores (abas) */
 .abas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
 .aba{display:flex;align-items:center;gap:8px;border:0;border-radius:18px 18px 18px 6px;background:#fff;min-height:64px;padding:6px 16px 6px 8px;font:800 16px var(--display);box-shadow:0 3px 0 rgba(27,42,94,.12);border-bottom:5px solid var(--c)}
-.aba svg{width:40px;height:40px;flex:none}
+.aba svg,.aba img{width:48px;height:42px;flex:none;object-fit:contain;filter:drop-shadow(0 2px 1px rgba(27,42,94,.18))}
 .aba[aria-selected="true"]{background:var(--c);color:#fff;transform:translateY(-3px)}
 .secao h2{font:800 28px/1.1 var(--display);margin:4px 0 4px}
 .secao .dica{color:var(--muted);margin:0 0 14px;font-size:16px}
@@ -75,11 +81,22 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:10px}
 .carimbo{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;color:var(--ink);background:none;border:0;padding:6px 4px;min-height:150px;border-radius:18px}
 .carimbo .selo{width:104px;height:104px;display:block}
+.carimbo .postal{position:relative;width:108px;height:124px;display:block;filter:drop-shadow(0 3px 3px rgba(27,42,94,.22))}
+.carimbo .postal>svg{position:absolute;inset:0;width:100%;height:100%}
+.carimbo .postal .arte{position:absolute;inset:9px}
+.carimbo .postal .arte svg{width:100%;height:100%}
+.carimbo .postal .arte{border-radius:3px;background:linear-gradient(160deg,#fff 0,color-mix(in srgb,var(--c) 22%,#fff) 100%);display:grid;place-items:center;overflow:hidden;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 45%,#fff)}
+.carimbo .postal img{width:92%;height:92%;object-fit:contain}
+.carimbo .marca-tinta{position:absolute;right:-12px;bottom:34px;width:76px;height:76px;transform:rotate(-14deg);opacity:.95;mix-blend-mode:multiply;pointer-events:none}
+.carimbo.vazio .postal{filter:none;opacity:.6}
+.carimbo.vazio .postal img{filter:grayscale(1) brightness(1.6);opacity:.35}
+.carimbo.novo .marca-tinta{animation:carimbar .7s cubic-bezier(.3,1.6,.5,1)}
 .carimbo .rot{font-size:13px;font-weight:900;line-height:1.15}
 .carimbo.vazio .selo{opacity:.55}
 .carimbo.vazio .rot{color:var(--muted)}
-.carimbo.feito .selo{transform:rotate(-8deg)}
-.carimbo.novo .selo{animation:carimbar .7s cubic-bezier(.3,1.6,.5,1)}
+.carimbo.feito .postal{transform:rotate(-3deg)}
+.carimbo:nth-child(even).feito .postal{transform:rotate(2.5deg)}
+
 @keyframes carimbar{0%{transform:scale(1.8) rotate(-20deg);opacity:0}60%{transform:scale(.92) rotate(-6deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
 
 /* álbum */
@@ -96,10 +113,12 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 /* medalhas */
 .medalhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .medalha{background:#fff;border-radius:20px;padding:10px 8px 12px;text-align:center;box-shadow:0 3px 0 rgba(27,42,94,.08);border:0;font:inherit}
-.medalha svg{width:110px;height:130px;display:block;margin:0 auto}
+.medalha img{width:auto;height:150px;max-width:100%;display:block;margin:0 auto 4px;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(27,42,94,.18));transition:transform .3s}
+.medalha:active img{transform:scale(1.06) rotate(-3deg)}
 .medalha b{display:block;font:800 15px/1.2 var(--display)}
 .medalha small{display:block;color:var(--muted);font-size:13px;line-height:1.3;margin-top:4px}
-.medalha.ainda svg{filter:grayscale(1);opacity:.4}
+.medalha.ainda img{filter:grayscale(1) brightness(1.15);opacity:.32}
+.medalha.ainda{background:#FBF7EE}
 
 /* descobertas e favoritas */
 .diario{list-style:none;margin:0;padding:0;display:grid;gap:10px}
@@ -138,6 +157,12 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 
 /* Lumi */
 .lumi{position:fixed;right:84px;bottom:6px;width:120px;z-index:800;pointer-events:none}
+#guia{position:fixed;right:70px;bottom:0;z-index:800;--lm-largura:150px;--lm-fonte:17px;--lm-balao-largura:340px}
+@media (max-width:820px){#guia{right:auto;left:50%;margin-left:-45px;bottom:-6px;--lm-largura:90px;--lm-fonte:15px;--lm-balao-largura:300px}}
+.vazio-msg img{width:110px;flex:none}
+.cert .lumi-cert{position:absolute;left:4%;bottom:5%;width:11%;max-width:100px}
+.cert .meds{display:flex;gap:6px;justify-content:center;margin:6px 0}
+.cert .meds img{height:clamp(34px,6vw,56px)}
 .lumi svg{width:100%;height:auto;animation:flutua 2.6s ease-in-out infinite alternate}
 .lumi .asa-e,.lumi .asa-d{transform-box:fill-box;transform-origin:100% 50%;animation:bate .32s ease-in-out infinite alternate}
 @keyframes flutua{to{transform:translateY(-8px)}}
@@ -151,7 +176,9 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 /* comemoração (medalha ou carimbo novo) */
 .festa{position:fixed;inset:0;z-index:960;display:grid;place-items:center;background:rgba(16,24,48,.55);padding:16px}
 .festa .cx{background:var(--papel);border-radius:28px;padding:20px 24px;text-align:center;max-width:380px;box-shadow:0 10px 0 rgba(27,42,94,.2)}
-.festa svg{width:160px;height:190px}
+.festa img.med{height:220px;width:auto;filter:drop-shadow(0 10px 10px rgba(27,42,94,.25));animation:ganhou 1.1s cubic-bezier(.3,1.5,.5,1)}
+@keyframes ganhou{0%{transform:scale(.2) rotate(-30deg);opacity:0}70%{transform:scale(1.08) rotate(4deg);opacity:1}100%{transform:none}}
+.festa .lumi-festa{width:120px;position:absolute;margin:-60px 0 0 170px}
 .festa h2{font:800 28px/1.1 var(--display);margin:6px 0}
 
 /* certificado */
@@ -169,6 +196,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .cert-bts .grande{width:auto}
 
 @media (max-width:820px){
+  body{background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.4)),url(img/fundo-alto.webp) center top/cover fixed,#A9DDFB}
   .paginas{grid-template-columns:1fr}
   .paginas::after{display:none}
   .esq{border-right:0;border-bottom:1px solid var(--line)}
@@ -187,7 +215,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 @media (max-width:420px){
   .dir{padding:14px 12px 20px}
   .aba{font-size:12px;letter-spacing:0}
-  .aba svg{width:34px;height:34px}
+  .aba svg,.aba img{width:40px;height:34px}
   .carimbos{grid-template-columns:repeat(2,1fr)}
   .medalhas{grid-template-columns:repeat(2,1fr)}
   .voltar span{display:none}
@@ -215,11 +243,13 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 <main id="app"></main>
 <div class="barra-baixo" aria-hidden="true"></div>
 <div class="lumi" id="lumi" aria-hidden="true"></div>
+<div id="guia"></div>
 <div class="balao" id="balao" role="status" aria-live="polite"></div>
 
 <script src="/comum/mundo.js"></script>
 <script src="/comum/avatar.js"></script>
 <script src="/comum/ajustes.js"></script>
+<script src="/comum/lumi/lumi.js"></script>
 <script>
 (function(){
 'use strict';
@@ -231,50 +261,38 @@ const UP=s=>String(s||'').toLocaleUpperCase('pt-BR');
 
 /* ---------- desenhos (provisórios, em SVG) ---------- */
 const ESTRELA=(c='#FFD25A',b='#E0A92A')=>`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4.5c1.2 0 2 .8 2.6 2l4.6 9.6 10.4 1.5c2.6.4 3.4 2.9 1.6 4.7l-7.6 7.4 1.8 10.4c.4 2.6-1.9 4.2-4.2 3L24 38.2l-9.2 4.9c-2.3 1.2-4.6-.4-4.2-3l1.8-10.4-7.6-7.4c-1.8-1.8-1-4.3 1.6-4.7l10.4-1.5 4.6-9.6c.6-1.2 1.4-2 2.6-2z" fill="${c}" stroke="${b}" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 17q4-2 6-7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".8"/></svg>`;
-const CROMO=`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="6" transform="rotate(-8 24 24)" fill="#8FD0F5" stroke="#2490D6" stroke-width="2.4"/><rect x="11" y="7" width="30" height="38" rx="6" transform="rotate(6 24 24)" fill="#FFF7E3" stroke="#EE4F7B" stroke-width="2.4"/><path d="M19 30q5-12 10 0q-5 4-10 0z" fill="#3FA535"/><circle cx="27" cy="18" r="4" fill="#F7A823"/></svg>`;
-const MEDALHA_IC=`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 3h8l4 14h-8zM34 3h-8l-4 14h8z" fill="#EE4F7B" stroke="#C93762" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="30" r="14" fill="#FFD25A" stroke="#D19A2E" stroke-width="2.6"/><circle cx="24" cy="30" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><path d="M24 24l1.9 3.8 4.2.6-3 3 .7 4.2-3.8-2-3.8 2 .7-4.2-3-3 4.2-.6z" fill="#fff"/></svg>`;
+const IMG=id=>h('img',{src:'img/aba-'+id+'.webp',alt:'',width:'48',height:'42'});
 const IC={
-  mundos:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 12l12-5 14 5 12-5v29l-12 5-14-5-12 5z" fill="#FFF3DC" stroke="#C98A4B" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 7v29M31 12v29" stroke="#C98A4B" stroke-width="2"/><path d="M9 28q6-8 12-2t14-6" fill="none" stroke="#EE4F7B" stroke-width="2.6" stroke-dasharray="3 3" stroke-linecap="round"/><path d="M35 14l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z" fill="#F7A823"/></svg>`,
-  album:CROMO, medalhas:MEDALHA_IC,
-  descobertas:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h14q2 0 2 2v30q-2-3-6-3H8z" fill="#E3F1FF" stroke="#2490D6" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 8H26q-2 0-2 2v30q2-3 6-3h10z" fill="#E3F1FF" stroke="#2490D6" stroke-width="2.4" stroke-linejoin="round"/><circle cx="33" cy="20" r="6" fill="#FFD25A" stroke="#E0A92A" stroke-width="2"/><path d="M33 13v-4M40 20h3M27 14l-2-2M39 14l2-2" stroke="#F7A823" stroke-width="2.2" stroke-linecap="round"/><path d="M12 16h8M12 22h8M12 28h6" stroke="#2490D6" stroke-width="2.2" stroke-linecap="round"/></svg>`,
-  favoritas:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41C10 32 4 24 6 15c2-7 11-9 18-2 7-7 16-5 18 2 2 9-4 17-18 26z" fill="#EE4F7B" stroke="#C93762" stroke-width="2.6" stroke-linejoin="round"/><path d="M13 15q3-4 7-2" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/></svg>`,
-  certificado:`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="38" height="28" rx="4" fill="#FFFBF1" stroke="#8752C8" stroke-width="2.4"/><path d="M11 16h20M11 22h14" stroke="#8752C8" stroke-width="2.4" stroke-linecap="round"/><circle cx="34" cy="30" r="7" fill="#FFD25A" stroke="#D19A2E" stroke-width="2"/><path d="M30 35l-2 9 6-3 6 3-2-9" fill="#EE4F7B" stroke="#C93762" stroke-width="1.8" stroke-linejoin="round"/></svg>`,
   continuar:`<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#fff" opacity=".25"/><path d="M18 13l16 11-16 11z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>`,
   lapis:`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff"/><path d="M6 26l2-7 5 5z" fill="#FFE0B0"/></svg>`,
   somOn:`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#1B2A5E"/><path d="M21 11q4 5 0 10M24.5 7.5q7.5 8.5 0 17" fill="none" stroke="#1B2A5E" stroke-width="2.6" stroke-linecap="round"/></svg>`,
   somOff:`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#1B2A5E"/><path d="M21 12l8 8M29 12l-8 8" stroke="#1B2A5E" stroke-width="2.6" stroke-linecap="round"/></svg>`
 };
-/* medalha desenhada: fita, disco dourado com a cor do tema e um símbolo */
-const SIMB={
-  'explorador-letras':'<path d="M-13 12L0-15 13 12M-7.5 2h15" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>',
-  'amigo-numeros':'<path d="M-14-6l6-6v24M2-8q5-7 10-2t-10 16h12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',
-  'guardiao-natureza':'<path d="M-12 12C-14-6 0-14 14-14C14 2 4 14-12 12z" fill="#fff"/><path d="M-12 12Q-2 0 8-8" stroke="var(--mc)" stroke-width="3" fill="none" stroke-linecap="round"/>',
-  'pequeno-cientista':'<path d="M-5-15h10M-3-15v9l-10 18q-1 3 2 3h22q3 0 2-3L3-6v-9" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="-2" cy="7" r="2.6" fill="var(--mc)"/><circle cx="4" cy="2" r="1.8" fill="var(--mc)"/>',
-  'viajante-brasil':'<path d="M-6-15c8-2 14 2 16 8 4 1 6 6 2 9 0 7-6 13-12 14-2-6-8-6-10-12-5-2-6-8-2-11 0-4 2-7 6-8z" fill="#fff"/><circle cx="2" cy="-1" r="3.5" fill="var(--mc)"/>',
-  'mestre-gentileza':'<path d="M0 14C-11 7-16 1-14-6c2-6 9-7 14-2 5-5 12-4 14 2 2 7-3 13-14 20z" fill="#fff"/>',
-  'artista-encantado':'<path d="M-2-14C-14-14-16 0-12 8c3 6 10 7 12 2 1-3-2-5 1-7 3-2 9 1 11-4C14-8 8-14-2-14z" fill="#fff"/><circle cx="-7" cy="-4" r="2.6" fill="#EE4F7B"/><circle cx="0" cy="-8" r="2.6" fill="#2490D6"/><circle cx="7" cy="-5" r="2.6" fill="#3FA535"/>',
-  'explorador-mapas':'<circle r="13" fill="none" stroke="#fff" stroke-width="4"/><path d="M0-10l4 10-4 10-4-10z" fill="#fff"/><path d="M0-10l4 10h-8z" fill="#EE4F7B"/>',
-  'colecionador':'<path d="M0-15l4.4 9 9.9 1.4-7.2 7 1.7 9.9L0 7.6l-8.8 4.7 1.7-9.9-7.2-7 9.9-1.4z" fill="#fff"/>'
-};
-function medalhaSVG(m){const c=m.cor||'#F7A823';return `<svg viewBox="0 0 110 130" style="--mc:${c}" aria-hidden="true">
-<ellipse cx="55" cy="124" rx="30" ry="4" fill="#1B2A5E" opacity=".16"/>
-<path d="M34 4h20l10 44H44z" fill="${c}" stroke="#00000030" stroke-width="2" stroke-linejoin="round"/><path d="M76 4H56L46 48h20z" fill="${c}" stroke="#00000030" stroke-width="2" stroke-linejoin="round"/><path d="M40 4h6l9 40h-6z" fill="#fff" opacity=".35"/>
-<circle cx="55" cy="80" r="38" fill="#E0A92A"/><circle cx="55" cy="78" r="37" fill="#FFD25A"/>
-${Array.from({length:24},(_,i)=>{const a=i*15*Math.PI/180;return `<circle cx="${55+33*Math.cos(a)}" cy="${78+33*Math.sin(a)}" r="1.6" fill="#E0A92A"/>`}).join('')}
-<circle cx="55" cy="78" r="27" fill="${c}"/><path d="M33 70a24 24 0 0 1 30-18" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".4"/>
-<g transform="translate(55 79)">${SIMB[m.id]||SIMB.colecionador}</g></svg>`}
-/* carimbo provisório de um mundo (o mundo pode trocar pelo seu /pasta/selo.svg) */
-function seloSVG(m,cor,feito){const id='s'+m.id.replace(/\W/g,''),txt=UP(m.nome);return `<svg class="selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="${id}" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
-<g fill="none" stroke="${feito?cor:'#B9AE95'}" stroke-width="${feito?3.5:2.5}" ${feito?'':'stroke-dasharray="6 5"'}><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="33"/></g>
-<text font-family="Nunito" font-weight="900" font-size="${txt.length>26?8:9.5}" fill="${feito?cor:'#B9AE95'}" letter-spacing=".5"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${txt.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</textPath></text>
-${feito?`<g transform="translate(60 60)"><path d="M0-22l6.5 13.2 14.6 2.1-10.6 10.3 2.5 14.5L0 11.3l-13 6.8 2.5-14.5L-21.1-6.7l14.6-2.1z" fill="${cor}"/></g>`:`<text x="60" y="68" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="24" fill="#C9BEA4">?</text>`}</svg>`}
+/* moldura de selo postal com picotes */
+const PERF=(()=>{const W=108,H=124,r=4.2,st=12;let d='M0 0';const lado=(x0,y0,x1,y1)=>{const n=Math.round(Math.hypot(x1-x0,y1-y0)/st),dx=(x1-x0)/n,dy=(y1-y0)/n;let p='';for(let i=0;i<n;i++){const ax=x0+dx*(i+.5)-dx/st*r,ay=y0+dy*(i+.5)-dy/st*r,bx=x0+dx*(i+.5)+dx/st*r,by=y0+dy*(i+.5)+dy/st*r;p+=`L${ax.toFixed(1)} ${ay.toFixed(1)}A${r} ${r} 0 0 0 ${bx.toFixed(1)} ${by.toFixed(1)}`}return p+`L${x1} ${y1}`};
+d+=lado(0,0,W,0)+lado(W,0,W,H)+lado(W,H,0,H)+lado(0,H,0,0)+'z';return `<svg viewBox="0 0 108 124" aria-hidden="true"><path d="${d}" fill="#FFFDF7" stroke="#E6DCC6" stroke-width="1"/><rect x="7" y="7" width="94" height="110" rx="3" fill="none" stroke="#E9DFC8" stroke-width="1"/></svg>`})();
+/* paisagem pequena para os mundos que ainda não têm ilustração própria */
+function cenaSelo(cor,feito){return `<svg viewBox="0 0 90 106" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cs${cor.slice(1)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE6FB"/><stop offset="1" stop-color="#FFF6DC"/></linearGradient></defs>
+<rect width="90" height="106" fill="url(#cs${cor.slice(1)})"/><circle cx="68" cy="24" r="9" fill="#FFE27A"/><path d="M10 26q4-6 10-3q3-6 10-2q6 0 5 5z" fill="#fff"/>
+<path d="M0 70Q22 50 44 64T90 58V106H0z" fill="#A6DC7C"/><path d="M0 84Q30 70 60 82T90 80V106H0z" fill="#7CC64A"/><path d="M38 106Q44 90 52 84" stroke="#F3D9A4" stroke-width="7" fill="none" stroke-linecap="round"/>
+${feito?`<path d="M45 34l5.3 10.8 11.9 1.7-8.6 8.4 2 11.8L45 61.1l-10.6 5.6 2-11.8-8.6-8.4 11.9-1.7z" fill="${cor}" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>`:`<text x="45" y="58" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="30" fill="#fff" opacity=".9">?</text>`}</svg>`}
+const SELOS=['letras','numeros','tradicoes','natureza','emocoes','bem-estar'];
+/* marca de carimbo (tinta) por cima do selo postal: data da visita */
+function tintaSVG(cor,t){const d=t?new Date(t):new Date(),dt=String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');const id='t'+Math.random().toString(36).slice(2,8);
+return `<svg class="marca-tinta" viewBox="0 0 80 80" aria-hidden="true"><defs><path id="${id}" d="M40 40m-28 0a28 28 0 1 1 56 0a28 28 0 1 1-56 0"/><filter id="${id}f"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.6 1.25" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></defs>
+<g filter="url(#${id}f)" fill="none" stroke="${cor}" stroke-width="3.6"><circle cx="40" cy="40" r="36"/><circle cx="40" cy="40" r="20" stroke-width="2"/>
+<text font-family="Nunito" font-weight="900" font-size="9.5" fill="${cor}" stroke="none" font-weight="900" letter-spacing="1.2"><textPath href="#${id}" startOffset="50%" text-anchor="middle">VISITADO ★ MUNDO ENCANTADO ★</textPath></text>
+<text x="40" y="44" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="13" fill="${cor}" stroke="none">${dt}</text></g></svg>`}
 function figura(f){if(f.img)return h('img',{src:f.img,alt:f.nome||''});if(f.svg){const s=svg(f.svg);return s||h('span',{},f.emoji||'')}return h('span',{'aria-hidden':'true'},f.emoji||'⭐')}
 
 /* Lumi (o mesmo desenho do mapa; a arte nova entra quando o mapa for validado) */
 const LUMI=`<svg viewBox="-16 0 152 160" aria-hidden="true"><g class="asa-e"><g transform="translate(58 66) scale(1.4) translate(-58 -66)"><path d="M58 64C30 28 4 38 16 62C24 76 46 74 58 64z" fill="#CDEFFF" stroke="#7FCBEF" stroke-width="2.5"/><path d="M58 70C36 76 22 98 38 102C50 104 56 88 58 70z" fill="#E6D4FF" stroke="#B394F0" stroke-width="2.5"/><circle cx="30" cy="54" r="3" fill="#fff"/><circle cx="42" cy="90" r="2.4" fill="#fff"/></g></g><g transform="translate(120 0) scale(-1 1)"><g class="asa-d"><g transform="translate(58 66) scale(1.4) translate(-58 -66)"><path d="M58 64C30 28 4 38 16 62C24 76 46 74 58 64z" fill="#CDEFFF" stroke="#7FCBEF" stroke-width="2.5"/><path d="M58 70C36 76 22 98 38 102C50 104 56 88 58 70z" fill="#E6D4FF" stroke="#B394F0" stroke-width="2.5"/><circle cx="30" cy="54" r="3" fill="#fff"/><circle cx="42" cy="90" r="2.4" fill="#fff"/></g></g></g><path d="M34 56Q32 26 60 24Q88 26 86 56Q90 80 80 90L40 90Q30 80 34 56z" fill="#F2B33D"/><g stroke="#FFD9B8" stroke-width="6" stroke-linecap="round"><path d="M54 128v16"/><path d="M66 128v16"/></g><ellipse cx="52" cy="148" rx="7" ry="4.5" fill="#EE4F7B"/><ellipse cx="68" cy="148" rx="7" ry="4.5" fill="#EE4F7B"/><path d="M47 90h26l18 40q-31 9-62 0z" fill="#F28AB2"/><path d="M29 130q31 9 62 0l2 5q-33 10-66 0z" fill="#EE4F7B"/><rect x="47" y="80" width="26" height="16" rx="6" fill="#EE4F7B"/><g fill="#fff"><circle cx="50" cy="112" r="2"/><circle cx="64" cy="104" r="2"/><circle cx="72" cy="120" r="2"/><circle cx="42" cy="124" r="1.8"/><circle cx="58" cy="124" r="1.8"/></g><g fill="none" stroke="#F2C29C" stroke-width="6" stroke-linecap="round"><g class="a-idle"><g><path d="M49 86q-16-2-21-17"/><path d="M28 69l-6-16" stroke="#8A5A2B" stroke-width="3"/><path d="M22 41l2.6 5.4 6 .8-4.3 4.2 1 5.9-5.3-2.8-5.3 2.8 1-5.9-4.3-4.2 6-.8z" fill="#FFD25A" stroke="#F7A823" stroke-width="1.5"/></g><path d="M71 86q14 6 16 18"/></g><g class="a-up"><path d="M49 84q-18-12-17-32"/><path d="M71 84q18-12 17-32"/><path d="M32 52l-3-12" stroke="#8A5A2B" stroke-width="3"/><path d="M28 28l2.6 5.4 6 .8-4.3 4.2 1 5.9-5.3-2.8-5.3 2.8 1-5.9-4.3-4.2 6-.8z" fill="#FFD25A" stroke="#F7A823" stroke-width="1.5"/></g></g><circle cx="60" cy="56" r="21" fill="#FFD9B8"/><path d="M38 54Q38 30 60 30Q82 30 82 54Q74 40 62 44Q56 36 48 44Q42 46 38 54z" fill="#F7C04A"/><circle cx="60" cy="25" r="8" fill="#F2B33D"/><g><circle cx="46" cy="36" r="3.6" fill="#EE4F7B"/><circle cx="54" cy="32" r="3.6" fill="#FFFFFF"/><circle cx="66" cy="32" r="3.6" fill="#A576E0"/><circle cx="74" cy="36" r="3.6" fill="#EE4F7B"/></g><g class="ey"><circle cx="52" cy="58" r="5" fill="#1F2A44"/><circle cx="68" cy="58" r="5" fill="#1F2A44"/><circle cx="53.6" cy="56.4" r="1.8" fill="#fff"/><circle cx="69.6" cy="56.4" r="1.8" fill="#fff"/></g><g class="ey-joy" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"><path d="M47 60q5-7 10 0"/><path d="M63 60q5-7 10 0"/></g><path d="M53 66q7 7 14 0" fill="none" stroke="#C2185B" stroke-width="3.5" stroke-linecap="round"/><circle cx="45" cy="65" r="3.8" fill="#F7A1C0"/><circle cx="75" cy="65" r="3.8" fill="#F7A1C0"/></svg>`;
-const lumi=$('#lumi'),balao=$('#balao');lumi.innerHTML=LUMI;
+const lumi=$('#lumi'),balao=$('#balao');
+const LUMI_NOVA=!!(window.Lumi&&Lumi.criar);let guia=null;
+if(LUMI_NOVA){guia=Lumi.criar($('#guia'),{pose:'acenando',balao:'esquerda'});lumi.remove();balao.remove()}else{lumi.innerHTML=LUMI;$('#guia').remove()}
+const lumiImg=(pose)=>LUMI_NOVA?h('img',{src:Lumi.imagem(pose),alt:''}):svg(LUMI);
 let tBal=0;
-function dizer(txt,feliz){M.orientar(txt);balao.textContent=UP(txt);balao.classList.add('mostra');lumi.classList.toggle('feliz',!!feliz);clearTimeout(tBal);tBal=setTimeout(()=>{balao.classList.remove('mostra');lumi.classList.remove('feliz')},6500)}
+function dizer(txt,feliz){if(guia){guia.pose(feliz?'comemorando':'explicando');guia.falar(txt,{orientar:true});clearTimeout(tBal);tBal=setTimeout(()=>guia.pose('acenando'),5200);return}M.orientar(txt);balao.textContent=UP(txt);balao.classList.add('mostra');lumi.classList.toggle('feliz',!!feliz);clearTimeout(tBal);tBal=setTimeout(()=>{balao.classList.remove('mostra');lumi.classList.remove('feliz')},6500)}
 
 /* som */
 const somBt=$('#somBt');
@@ -329,17 +347,21 @@ function telaPassaporte(r){
       h('div',{},h('h1',{class:'nome'},UP(r.nome)),h('span',{class:'turma'},nivel==='pre2'?'PRÉ II':'PRÉ I'))),
     h('div',{class:'contas'},
       h('div',{class:'conta'},svg(ESTRELA()),h('b',{},String(r.estrelas)),h('span',{class:'k'},'ESTRELAS')),
-      h('div',{class:'conta'},svg(CROMO),h('b',{},String(r.figurinhas)),h('span',{class:'k'},'FIGURINHAS')),
-      h('div',{class:'conta'},svg(MEDALHA_IC),h('b',{},String(med)),h('span',{class:'k'},'MEDALHAS'))),
+      h('div',{class:'conta'},IMG('album'),h('b',{},String(r.figurinhas)),h('span',{class:'k'},'FIGURINHAS')),
+      h('div',{class:'conta'},IMG('medalhas'),h('b',{},String(med)),h('span',{class:'k'},'MEDALHAS'))),
     h('a',{class:'grande',href:cont.url,onclick:()=>M.falar(cont.fala)},svg(IC.continuar),h('span',{},h('span',{class:'k'},cont.rot),cont.sub?h('small',{class:'k'},UP(cont.sub)):null)),
     h('button',{type:'button',class:'trocar',onclick:()=>{telaQuem()}},'Trocar de criança')
   );
   const dir=h('div',{class:'dir'},
-    h('div',{class:'abas',role:'tablist','aria-label':'Páginas do passaporte'},ABAS.map(([id,rot,c])=>h('button',{type:'button',class:'aba',role:'tab','aria-selected':String(aba===id),style:'--c:'+c,onclick:()=>{aba=id;history.replaceState(null,'','#'+id);render();falarAba(id,r)}},svg(IC[id]),h('span',{},rot)))),
+    h('div',{class:'abas',role:'tablist','aria-label':'Páginas do passaporte'},ABAS.map(([id,rot,c])=>h('button',{type:'button',class:'aba',role:'tab','aria-selected':String(aba===id),style:'--c:'+c,onclick:()=>{aba=id;history.replaceState(null,'','#'+id);render();falarAba(id,r)}},IMG(id),h('span',{},rot)))),
     h('section',{class:'secao',role:'tabpanel'},secao(r))
   );
-  app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},h('div',{class:'paginas'},esq,dir))));
+  app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},...enfeitesCapa(),h('div',{class:'paginas'},esq,dir))));
 }
+function enfeitesCapa(){const defs=svg('<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gOuroP" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0A0"/><stop offset=".5" stop-color="#F2C25C"/><stop offset="1" stop-color="#C98F1E"/></linearGradient><linearGradient id="gFita" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C93762"/><stop offset=".45" stop-color="#F06A93"/><stop offset="1" stop-color="#C93762"/></linearGradient></defs></svg>');
+  const cantos=['c1','c2','c3','c4'].map(c=>svg(`<svg class="canto ${c}" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 4h40q-6 6-6 14q-12 0-18 8q-8 6-8 18q-8 0-8 6z" fill="url(#gOuroP)" stroke="#9C6B12" stroke-width="1.5"/><path d="M10 10h22M10 10v22" stroke="#FFF4B8" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="18" r="4" fill="#EE4F7B" stroke="#9C1F45" stroke-width="1.2"/><circle cx="19" cy="17" r="1.2" fill="#fff"/></svg>`));
+  const fita=svg('<svg class="fita" viewBox="0 0 34 120" aria-hidden="true"><path d="M2 0h30v112l-15-12-15 12z" fill="url(#gFita)" stroke="#9C1F45" stroke-width="1.5"/><path d="M8 0v100M26 0v100" stroke="#fff" stroke-width="1" stroke-dasharray="3 3" opacity=".6"/></svg>');
+  return [defs,...cantos,fita]}
 function continuar(r){
   const u=r.ultima;
   if(u&&u.url){const m=M.mundo(u.mundo);return{url:u.url,rot:'CONTINUAR DE ONDE PAREI',sub:u.titulo||(m&&m.nome)||'',fala:'Vamos continuar!'}}
@@ -362,8 +384,11 @@ function secMundos(r){
     frag.push(h('div',{class:'mapa-bloco',style:'--c:'+mp.cor},h('h3',{class:'k'},UP(mp.nome)),h('div',{class:'carimbos'},mundos.map(m=>{
       const f=visitou(r,m.id),novo=f&&!vistos.has(m.id);if(f)vistos.add(m.id);
       const el=h(f?'a':'button',{class:'carimbo '+(f?'feito':'vazio')+(novo?' novo':''),href:f?m.url:null,type:f?null:'button','aria-label':m.nome+(f?', visitado':', ainda não visitado'),onclick:f?null:()=>dizer(m.nome+'. Você ainda vai visitar esse mundo!')});
-      el.append(svg(seloSVG(m,mp.cor,f)),h('span',{class:'rot'},UP(m.nome)));
-      const pm=r.perfil.mundos[m.id];if(f&&pm&&pm.selo){const n=h('img',{class:'selo',src:pm.selo,alt:''});el.querySelector('.selo').replaceWith(n)}
+      const pm=r.perfil.mundos[m.id],arte=(pm&&pm.selo)||(SELOS.includes(m.id)?'img/selos/'+m.id+'.webp':'');
+      el.style.setProperty('--c',mp.cor);
+      el.append(h('span',{class:'postal'},svg(PERF),h('span',{class:'arte'},arte?h('img',{src:arte,alt:'',loading:'lazy'}):svg(cenaSelo(mp.cor,f)))));
+      if(f)el.append(svg(tintaSVG(mp.cor,pm&&pm.vistoEm)));
+      el.append(h('span',{class:'rot'},UP(m.nome)));
       return el;}))));
   });
   sessionStorage.setItem('me:selos-vistos',JSON.stringify([...vistos]));
@@ -381,17 +406,17 @@ function secAlbum(r){
 function secMedalhas(r){
   const p=r.perfil;
   return [h('h2',{class:'k'},'MINHAS MEDALHAS'),h('p',{class:'dica'},'As medalhas chegam sozinhas, brincando. Toque numa medalha para ouvir como ganhar.'),
-    h('div',{class:'medalhas'},M.MEDALHAS.map(m=>{const tem=!!p.medalhas[m.id];return h('button',{type:'button',class:'medalha'+(tem?'':' ainda'),onclick:()=>dizer(tem?'Medalha '+m.nome+'! Você ganhou brincando.':m.nome+'. '+m.como,tem)},svg(medalhaSVG(m)),h('b',{class:'k'},UP(m.nome)),h('small',{},tem?'Ganhou em '+dataBR(p.medalhas[m.id]):m.como))}))];
+    h('div',{class:'medalhas'},M.MEDALHAS.map(m=>{const tem=!!p.medalhas[m.id];return h('button',{type:'button',class:'medalha'+(tem?'':' ainda'),onclick:()=>dizer(tem?'Medalha '+m.nome+'! Você ganhou brincando.':m.nome+'. '+m.como,tem)},h('img',{src:'img/medalha-'+m.id+'.webp',alt:'',loading:'lazy'}),h('b',{class:'k'},UP(m.nome)),h('small',{},tem?'Ganhou em '+dataBR(p.medalhas[m.id]):m.como))}))];
 }
 function secDescobertas(r){
   const ds=r.perfil.descobertas||[];
   return [h('h2',{class:'k'},'MINHAS DESCOBERTAS'),h('p',{class:'dica'},'O que você aprendeu brincando. Toque para ouvir.'),
-    ds.length?h('ul',{class:'diario'},ds.map(d=>{const m=M.mundo(d.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa),onclick:()=>M.falar(d.texto)},h('span',{class:'bola',html:IC.descobertas}),h('span',{},h('b',{},UP(d.texto)),h('small',{},m.nome+' · '+dataBR(d.em))))})):vazio('Ainda não tem descobertas. Brinque nos mundos e elas aparecem aqui!')];
+    ds.length?h('ul',{class:'diario'},ds.map(d=>{const m=M.mundo(d.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa),onclick:()=>M.falar(d.texto)},h('span',{class:'bola'},IMG('descobertas')),h('span',{},h('b',{},UP(d.texto)),h('small',{},m.nome+' · '+dataBR(d.em))))})):vazio('Ainda não tem descobertas. Brinque nos mundos e elas aparecem aqui!')];
 }
 function secFavoritas(r){
   const fs=r.perfil.favoritas||[];
   return [h('h2',{class:'k'},'MINHAS FAVORITAS'),h('p',{class:'dica'},'Nas brincadeiras, toque no coração para guardar aqui.'),
-    fs.length?h('ul',{class:'diario'},fs.map(f=>{const m=M.mundo(f.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa)},h('a',{href:f.url},h('span',{class:'bola',html:IC.favoritas}),h('span',{},h('b',{},UP(f.titulo)),h('small',{},m.nome))))})):vazio('Você ainda não guardou favoritas. Procure o coração nas brincadeiras!')];
+    fs.length?h('ul',{class:'diario'},fs.map(f=>{const m=M.mundo(f.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa)},h('a',{href:f.url},h('span',{class:'bola'},IMG('favoritas')),h('span',{},h('b',{},UP(f.titulo)),h('small',{},m.nome))))})):vazio('Você ainda não guardou favoritas. Procure o coração nas brincadeiras!')];
 }
 function secCertificado(r){
   const p=r.perfil,mundos=M.MUNDOS.filter(m=>visitou(r,m.id)).length,med=Object.keys(p.medalhas).length;
@@ -401,11 +426,13 @@ function secCertificado(r){
     h('div',{class:'cn'},UP(r.nome)),
     h('p',{},'participou das aventuras do Mundo Encantado, explorou, brincou e aprendeu com a fadinha Lumi.'),
     h('div',{class:'linha-c'},h('span',{},mundos+(mundos===1?' mundo visitado':' mundos visitados')),h('span',{},r.estrelas+' estrelas'),h('span',{},r.figurinhas+' figurinhas'),h('span',{},med+(med===1?' medalha':' medalhas'))),
-    h('p',{class:'data'},'Coleção Mundo Encantado · '+dataBR(Date.now())));
+    h('div',{class:'meds'},M.MEDALHAS.filter(m=>p.medalhas[m.id]).map(m=>h('img',{src:'img/medalha-'+m.id+'.webp',alt:m.nome}))),
+    h('p',{class:'data'},'Coleção Mundo Encantado · '+dataBR(Date.now())),
+    LUMI_NOVA?h('img',{class:'lumi-cert',src:Lumi.imagem('comemorando'),alt:''}):null);
   return [h('h2',{class:'k'},'MEU CERTIFICADO'),h('p',{class:'dica'},'Peça a um adulto para imprimir ou guardar em PDF.'),c,
     h('div',{class:'cert-bts'},h('button',{type:'button',class:'grande',onclick:()=>window.print()},h('span',{class:'k'},'IMPRIMIR')))];
 }
-function vazio(txt){return h('div',{class:'vazio-msg'},svg(LUMI),h('span',{},txt))}
+function vazio(txt){return h('div',{class:'vazio-msg'},lumiImg('pensando'),h('span',{},txt))}
 
 /* ---------- MEU PERSONAGEM ---------- */
 function telaPersonagem(r){
@@ -427,7 +454,7 @@ function telaPersonagem(r){
 /* ---------- comemoração ---------- */
 function comemorar(m){
   if(document.querySelector('.festa'))return;
-  const f=h('div',{class:'festa',onclick:()=>f.remove()},h('div',{class:'cx',role:'dialog','aria-label':'Medalha nova'},svg(medalhaSVG(m)),h('h2',{class:'k'},'MEDALHA NOVA!'),h('p',{class:'k'},UP(m.nome)),h('button',{type:'button',class:'grande'},h('span',{class:'k'},'OBA!'))));
+  const f=h('div',{class:'festa',onclick:()=>f.remove()},h('div',{class:'cx',role:'dialog','aria-label':'Medalha nova'},h('img',{class:'med',src:'img/medalha-'+m.id+'.webp',alt:''}),LUMI_NOVA?h('img',{class:'lumi-festa',src:Lumi.imagem('comemorando'),alt:''}):null,h('h2',{class:'k'},'MEDALHA NOVA!'),h('p',{class:'k'},UP(m.nome)),h('button',{type:'button',class:'grande'},h('span',{class:'k'},'OBA!'))));
   document.body.append(f);dizer('Você ganhou a medalha '+m.nome+'!',true);
 }
 addEventListener('mundo:mudou',e=>{if(e.detail.tipo==='fora'||e.detail.tipo==='ajustes'){pintaSom();if(e.detail.tipo==='fora')render()}});
