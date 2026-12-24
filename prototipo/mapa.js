@@ -26,19 +26,19 @@ const MUNDOS=[
 /* ---------- posições: tela larga (1600x900) e tela em pé (1080x1920) ---------- */
 const LAYOUT={
  largo:{W:1600,H:900,fundo:'img/paisagem-larga.webp',
-  m:[[330,450,250],[800,450,290],[1300,450,280],[1330,715,300],[790,715,290],[312,715,300]],
-  placa:[[330,500],[800,500],[1300,500],[1330,765],[790,765],[312,765]],
-  roda:[636,262,90],
-  caminho:[[90,520],[330,506],[560,500],[800,506],[960,505],[1068,500],[1180,508],[1300,506],[1470,560],[1500,680],[1330,770],[1180,770],[1040,762],[900,770],[790,770],[560,770],[312,770],[120,760]],
-  pontes:[[1068,494,.62,0],[1040,756,.62,-6]],
-  ini:[455,175],sol:[1430,170,46],arco:[800,330,380,16],logo:[16,10,150]},
+  m:[[330,428,240],[820,428,280],[1300,428,270],[1330,805,280],[790,805,270],[312,805,280]],
+  placa:[[330,472],[820,472],[1300,472],[1330,847],[790,847],[312,847]],
+  roda:[575,232,74],
+  caminho:[[90,500],[330,488],[560,482],[820,488],[960,486],[1066,482],[1180,488],[1300,488],[1470,560],[1515,700],[1330,856],[1180,856],[1040,852],[960,856],[790,856],[560,856],[312,856],[120,846]],
+  pontes:[[1066,478,.62,0],[848,852,.95,0]],
+  ini:[748,178],sol:[1430,170,46],arco:[800,372,350,16],logo:[16,10,150]},
  alto:{W:1080,H:1920,fundo:'img/paisagem-alta.webp',
   m:[[312,560,350],[772,760,390],[312,1000,380],[772,1220,390],[312,1440,390],[772,1700,400]],
   placa:[[312,598],[772,798],[312,1038],[772,1258],[312,1478],[772,1738]],
   roda:[556,470,84],
   caminho:[[30,620],[300,604],[540,700],[790,804],[560,930],[300,1044],[540,1150],[790,1262],[560,1370],[300,1482],[540,1620],[790,1742],[1060,1790]],
   pontes:[[632,736,.62,22],[482,962,.62,-24],[652,1200,.62,24],[440,1424,.62,-24],[572,1640,.62,28]],
-  ini:[620,300],sol:[930,120,56],arco:[540,330,300,14],logo:[24,24,190]}
+  ini:[868,392],sol:[930,120,56],arco:[540,330,300,14],logo:[24,24,190]}
 };
 
 /* ---------- partes animadas de cada mundo (SVG por cima da ilustração) ---------- */
@@ -58,8 +58,8 @@ function rodaGigante(cx,cy,R){/* aro, pés e cabines são ilustrações separada
 const PECA_TAM={"patos": 0.734, "sapinho": 0.784, "flores": 0.8, "poste": 1.882, "casa-cogumelo": 1.032, "serelepe": 1.27, "carrinho-flores": 0.887, "passarinhos": 0.716};
 function peca(n,x,y,w,toca,cls){const h=w*PECA_TAM[n];return `<g class="toca" data-toca="${toca}"><g class="tq">${A.sombra(x,y-2,w*.42,w*.06,.7)}<image class="${cls||''}" href="img/pecas/${n}.webp" x="${f(x-w/2)}" y="${f(y-h)}" width="${f(w)}" height="${f(h)}"/></g></g>`;}
 function decoracao(alto){return alto?
- peca('patos',704,1118,120,'pato','boia')+peca('sapinho',410,1380,86,'sapo')+peca('casa-cogumelo',560,1900,112,'casinha')+peca('carrinho-flores',390,1800,110,'carrinho')+peca('passarinhos',960,560,96,'passarinho')+peca('flores',140,1640,100,'flor')+peca('serelepe',960,1060,70,'esquilo')
- :peca('patos',1008,612,96,'pato','boia')+peca('sapinho',872,866,66,'sapo')+peca('casa-cogumelo',1560,612,78,'casinha')+peca('serelepe',112,478,56,'esquilo')+peca('poste',590,500,40,'poste')+peca('poste',1210,512,40,'poste')+peca('carrinho-flores',1110,880,88,'carrinho')+peca('passarinhos',1545,392,78,'passarinho')+peca('flores',38,640,80,'flor')+peca('flores',690,886,70,'flor');}
+ peca('sapinho',455,1574,78,'sapo')+peca('casa-cogumelo',222,1792,100,'casinha')+peca('carrinho-flores',448,1806,100,'carrinho')+peca('flores',140,1640,100,'flor')
+ :peca('patos',1008,612,96,'pato','boia')+peca('sapinho',985,892,62,'sapo')+peca('casa-cogumelo',1560,612,78,'casinha')+peca('serelepe',104,470,54,'esquilo')+peca('poste',612,478,38,'poste')+peca('poste',1190,478,38,'poste')+peca('carrinho-flores',1110,880,88,'carrinho')+peca('passarinhos',1545,392,78,'passarinho')+peca('flores',38,640,80,'flor')+peca('flores',690,886,70,'flor');}
 function florEmocao(x,y,s,tipo){const T={
  alegria:{p:'#FFD84A',b:'#D9A400',boca:'<path d="M-7 3q7 9 14 0q-7 3-14 0z" fill="#C2185B" stroke="#7A3A12" stroke-width="1.2" stroke-linejoin="round"/>',olho:'arco'},
  tristeza:{p:'#8EC9F2',b:'#3E8FCC',boca:'<path d="M-6 7q6-5 12 0" stroke="#7A3A12" stroke-width="2" fill="none" stroke-linecap="round"/>',olho:'triste'},
@@ -145,8 +145,7 @@ function montar(){
   mund+=`<g class="mundo ${m.href?'pronto':'breve'}" data-i="${i}" role="button" tabindex="0" aria-label="${m.nome}${m.href?'':', em construção'}" style="--cor:${m.cor}">
    <ellipse class="luz" cx="${x}" cy="${f(y-h*.25)}" rx="${f(w*.62)}" ry="${f(h*.55)}" fill="url(#gBrilho)"/>
    ${A.sombra(x-w*.06,y-4,w*.5,h*.09,.9)}
-   ${i===1?rodaGigante(...L.roda):''}
-   <g class="corpo"><image href="${m.img}" x="${f(x-w/2)}" y="${f(y-h)}" width="${w}" height="${f(h)}"/>${extras(m,x,y,w,i)}</g>
+   <g class="corpo"><image href="${m.img}" x="${f(x-w/2)}" y="${f(y-h)}" width="${w}" height="${f(h)}"/>${i===1?rodaGigante(...L.roda):''}${extras(m,x,y,w,i)}</g>
    <rect x="${f(x-w/2)}" y="${f(y-h)}" width="${w}" height="${f(h)}" fill="transparent"/></g>`;});
  s+=`<g class="mundos">${mund}</g>`;
  // primeiro plano: bichinhos e flores de descoberta
@@ -166,7 +165,7 @@ function montar(){
  const p=onde<0?L.ini:pontoDo(onde);posLumi(p,false);
 }
 function pontoDo(i){const [x,y]=L.m[i];return [x-(alto?40:20)-L.m[i][2]*.42,y-(alto?80:60)];}
-function posLumi([x,y],anim,depois){const g=$('#lumiGuia');g.dataset.x=x;g.dataset.y=y;const w=L.W*(alto?.19:.11),h=w*990/926,l=((x-w*.5)/L.W*100)+'%',t=((y-h*.92)/L.H*100)+'%';
+function posLumi([x,y],anim,depois){const g=$('#lumiGuia');g.dataset.x=x;g.dataset.y=y;const w=L.W*(alto?.19:.095),h=w*990/926,l=((x-w*.5)/L.W*100)+'%',t=((y-h*.92)/L.H*100)+'%';
  if(anim&&lumi&&!calmo())return lumi.voarAte(l,t,{ms:1050,depois:depois||'apontando',espelhar:false});g.style.transition='none';g.style.left=l;g.style.top=t;return Promise.resolve();}
 
 /* ---------- som e voz (mesmas chaves das Letras: bcl:som e bcl:acc.calmo) ---------- */
@@ -183,7 +182,7 @@ function mostrarBalao(t){const g=$('#lumiGuia'),r=mapa.getBoundingClientRect(),k
  balao.textContent=t.toUpperCase();balao.classList.add('mostra');
  const vx0=Math.max(0,-r.left),vw=Math.min(r.width,innerWidth),bw=Math.min(balao.offsetWidth,vw-20),esq=x>vx0+vw*.6;
  let bx=esq?x-bw-30*k:x+40*k;bx=Math.max(vx0+10,Math.min(bx,vx0+vw-bw-10));const bb=document.querySelector('.barra'),topo=bb?bb.getBoundingClientRect().bottom-r.top+8:10;let by=Math.max(topo,y-(alto?150:110)*k-balao.offsetHeight*.5);
- if(alto&&by+balao.offsetHeight>y-170*k){by=y+14*k;bx=Math.max(vx0+10,Math.min(x-bw/2,vx0+vw-bw-10));}balao.style.left=bx+'px';balao.style.top=by+'px';balao.classList.toggle('cauda-dir',esq);
+ if(alto&&by+balao.offsetHeight>y-150*k){by=topo;}balao.style.left=bx+'px';balao.style.top=by+'px';balao.classList.toggle('cauda-dir',esq);
  clearTimeout(mostrarBalao.t);mostrarBalao.t=setTimeout(()=>balao.classList.remove('mostra'),Math.max(4500,t.length*85));}
 
 /* ---------- escolher um mundo ---------- */
@@ -233,4 +232,4 @@ window.MAPA={MUNDOS,LAYOUT,montar};
 })();
 
 /* dentro da página completa: "Para adultos" leva às seções da própria página */
-if(window.top!==window){const a=document.querySelector('.adultos');if(a){a.href='pagina-completa.html#orientacoes';a.target='_top';}}
+if(window.top!==window){document.documentElement.classList.add('embutido');const a=document.querySelector('.adultos');if(a){a.href='pagina-completa.html#orientacoes';a.target='_top';}}

@@ -12,7 +12,12 @@
 <style>
 /* página completa do protótipo: o mapa novo (prototipo/index.html) entra no lugar dele */
 body{margin:0;background:#FFF8EC}
-.pc-mapa{display:block;width:100%;height:calc(100svh - var(--pc-topo,96px));min-height:320px;border:0;background:#BFE7FB}
+.pc-mapa{display:block;width:100%;height:56.25vw;min-height:320px;border:0;background:#8ED0FA}
+@media (orientation:portrait){.pc-mapa{height:calc(100svh - var(--pc-topo,96px))}}
+/* o menu encosta no céu do mapa: as ondinhas do menu ficam por cima do céu, sem faixa vazia */
+.lv-topo{position:relative;z-index:3;box-shadow:0 6px 18px rgba(27,42,94,.12)}
+#mapa{position:relative;z-index:1;margin-top:-16px;line-height:0}
+[hidden]{display:none!important}
 </style>
 <script src="/config.js"></script>
 <script>if(window.ME_CONFIG&&ME_CONFIG.venda===false)document.documentElement.classList.add('sem-venda');</script>
@@ -34,6 +39,7 @@ body{margin:0;background:#FFF8EC}
     <a href="#orientacoes"><span data-arte="livro"></span>Como usar</a>
     <a href="#objetivos"><span data-arte="broto"></span>Objetivos</a>
     <a href="#redes"><span data-arte="escola"></span>Prefeituras</a>
+    <a class="pc-educador" href="../educador/" hidden><span data-arte="livro"></span>Portal do Educador</a>
     <a class="lv-so-venda" href="#loja"><span data-arte="sacola"></span>Loja</a>
   </nav>
  </div>
@@ -94,6 +100,7 @@ body{margin:0;background:#FFF8EC}
         <li><span class="lv-pedra" data-arte="pedra:4"></span><div><b>Observe e registre</b><p>Anote os avanços no portfólio. As estrelas e figurinhas ajudam a ver o percurso de cada criança.</p></div></li>
         <li><span class="lv-pedra" data-arte="pedra:5"></span><div><b>Todas as crianças</b><p>Tudo é lido em voz alta, sem tempo limite, com letras grandes e opção de alto contraste. Envie a ficha para casa e aproxime a família.</p></div></li>
       </ol>
+      <p class="pc-educador" hidden><a class="lv-botao" href="../educador/">Abrir o Portal do Educador</a></p>
     </div>
    </div>
   </section>
@@ -215,6 +222,8 @@ const OBJ={
  saude:{campos:['Corpo, gestos e movimentos'],metas:[['Adotar hábitos de higiene, alimentação e cuidado com o corpo.','EI03CG04'],['Controlar o corpo em brincadeiras, jogos e danças.','EI03CG02'],['Entender a importância do sono, da água e do movimento.','']]},
 };
 LV.iniciar();
+/* Portal do Educador: os links só aparecem quando a pasta educador/ existir no site (PR 15) */
+fetch('../educador/',{method:'HEAD'}).then(r=>{if(r.ok)document.querySelectorAll('.pc-educador').forEach(e=>e.hidden=false);}).catch(()=>{});
 /* o mapa ocupa a tela que sobra abaixo do menu */
 const pcTopo=()=>{const h=document.querySelector(".lv-topo");if(h)document.documentElement.style.setProperty("--pc-topo",h.offsetHeight+"px");};pcTopo();addEventListener("resize",pcTopo);
 LV.objetivos(MUNDOS,OBJ);

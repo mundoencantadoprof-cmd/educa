@@ -28,7 +28,7 @@ Todos feitos em SVG próprio (curvas Bézier, degradês, recortes), sem emojis e
 - Terreno: riacho, lago, peixinho, ponte de madeira, caminho com pedrinhas, pegadas e estrelas, cerca, canteiro, pedra, arbusto, cogumelo, flor (4 cores), árvore redonda, pinheiro, árvore com frutas.
 - Bichinhos: borboleta, joaninha, coelho, passarinho, peixe.
 - Mundos: castelo, roda-gigante e barraquinhas, vila de festa com bandeirinhas e baú, casa-maçã e horta, jardim de flores com caras, casa na árvore com regador e mudas.
-- Mascotes: Lumi (guia), Lola (corujinha leitora, Letras), Nino (coelhinho, Números), Lelé (ararinha, Tradições), Bento (ursinho, Emoções), Tuca (tartaruguinha, Natureza), Pipa (maçãzinha, Bem-Estar; nome provisório).
+- Mascotes: Lumi (guia), Lola (corujinha leitora, Letras), Nino (coelhinho, Números), Tatá (tatu-bola, Baú das Tradições), Lelé (ararinha, Viajando pelo Brasil), Bento (ursinho, Emoções), Tuca (tartaruguinha, Natureza), Pipa (maçãzinha, Bem-Estar; nome provisório).
 - Interface: placa de madeira, faixa "Em construção", botões redondos com ícones desenhados.
 - Logotipo: o original, só com o fundo branco retirado (arquivo logo-ceu.webp).
 

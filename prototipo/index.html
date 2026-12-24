@@ -127,9 +127,16 @@ body::before{content:"";position:fixed;inset:-40px;z-index:-1;background:url(img
 .boia{transform-box:fill-box;transform-origin:50% 100%;animation:boia 4s ease-in-out infinite}
 @keyframes boia{0%,100%{transform:translateX(0) rotate(-1.5deg)}50%{transform:translateX(8px) rotate(1.5deg)}}
 /* Lumi nova (comum/lumi): posição em % do mapa, tamanho pela largura do mapa */
-#lumiGuia{position:absolute!important;z-index:6;--lm-largura:11%;width:var(--lm-largura);left:0;top:0}
+#lumiGuia{position:absolute!important;z-index:6;--lm-largura:9.5%;width:var(--lm-largura);left:0;top:0}
 .alto #lumiGuia{--lm-largura:19%}
 #lumiGuia .lm-balao{display:none!important}
+/* dentro da página completa o menu cobre a beirada de cima do mapa */
+.embutido .barra{margin-top:16px}
+.embutido .logo{display:none}
+.embutido .alto .barra{max-width:calc(100% - 16px);gap:5px}
+.embutido .alto .bt{width:clamp(34px,8.6vw,50px);height:clamp(34px,8.6vw,50px)}
+.embutido .alto .balao{max-width:74vw;font-size:15px}
+.embutido .alto .adultos{font-size:13px;padding:0 10px}
 /* coruja Lola pisca */
 .palpebra{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:piscaCoruja 5s infinite}
 .palpebra+.palpebra{animation-delay:.02s}
