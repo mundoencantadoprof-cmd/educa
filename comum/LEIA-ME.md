@@ -97,7 +97,7 @@ Cada mundo pode ter um carimbo próprio (SVG ou WebP redondo, fundo transparente
   favoritas, continuar de onde parei, certificado).
 
 ## 8. A criança (personagem) nos mundos
-As crianças são ilustrações (menino e menina) em `comum/criancas/`, com 10 poses em `comum/criancas/poses/`
+As crianças são 8 ilustrações em `comum/criancas/` (menino e menina com 10 poses em `comum/criancas/poses/`; as outras 6 só acenando, e aparecem acenando com balanço leve no lugar das poses)
 (bracos-abertos, acenando, apontando, voando, pulando, joinha, pensando, livro, estrela, apresentando).
 Para mostrar a criança que está brincando, com a cor de roupa que ela escolheu:
 `Mundo.avatarSVG(Mundo.resumo().perfil.avatar, {pose:'pulando'})` (devolve o texto de um SVG).

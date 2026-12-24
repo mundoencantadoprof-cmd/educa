@@ -30,3 +30,11 @@ html[data-nivel="pre1"] .me-so-pre2,html[data-nivel="pre2"] .me-so-pre1{display:
 .me-repetir-bt svg{width:40px;height:40px}
 .me-bate{animation:me-bate .45s}
 @keyframes me-bate{30%{transform:scale(1.12)}60%{transform:scale(.95)}}
+
+/* criança sem a pose pedida: aparece acenando, com um balanço leve (some no modo calmo) */
+.me-acena{animation:me-acena 2.6s ease-in-out infinite;transform-origin:50% 100%}
+.me-pula{animation:me-pula 1.1s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes me-acena{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes me-pula{0%,100%{transform:translateY(0)}45%{transform:translateY(-9%)}}
+html.me-calmo .me-acena,html.me-calmo .me-pula{animation:none}
+@media (prefers-reduced-motion:reduce){.me-acena,.me-pula{animation:none}}
