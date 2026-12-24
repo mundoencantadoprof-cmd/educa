@@ -124,7 +124,7 @@ function paginaBncc() {
 
 /* ---------- 3. material das Letras ---------- */
 const PDFS = [
-  ['atividades', 'Atividades para imprimir', '20 folhas: nome, letra inicial, vogais, alfabeto tracejado, caça-letras, rimas, parlenda, lista e convite.', true],
+  ['atividades', 'Atividades para imprimir', '20 folhas: nome, letra inicial, vogais, alfabeto para preencher, caça-letras, rimas, parlenda, lista e convite.', true],
   ['jogos', 'Jogos para recortar', 'Memória das letras, bingo, dominó das iniciais, quebra-cabeça das palavras e trilha das letras com dado.', true],
   ['cartazes', 'Cartazes para a sala', 'Alfabeto em uma folha, varal do alfabeto (26 letras), vogais e chamadinha “Quem veio hoje?”.', true, true],
   ['ficha-de-observacao', 'Ficha de observação', 'Um instrumento por criança, com os cinco campos de experiências e o registro do percurso.', false],

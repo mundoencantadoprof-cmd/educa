@@ -23,7 +23,7 @@ svg{display:block}
 .fig{width:100%;height:100%}
 .grade{display:grid;gap:4mm}
 .cx{border:2.5px solid #1B2A5E;border-radius:5mm}
-.trac text{fill:none;stroke:#1B2A5E;stroke-width:1.6;stroke-dasharray:5 4;font-family:Andika;font-weight:700}
+
 .tit-capa{font:800 40px/1.1 "Baloo 2";margin:0}
 /* cores de apoio (somem na versão PB) */
 .pb .n{background:#fff;color:#1B2A5E;border:2px solid #1B2A5E}
@@ -37,8 +37,9 @@ const cab = (nome = true) => nome ? `<div class="cab"><span>NOME:</span><span cl
 const folha = ({ n, titulo, cmd, corpo, adulto, trilha, bncc, nome = true, deitada = false, cor = '#EE4F7B' }) =>
   `<section class="folha${deitada ? ' deitada' : ''}">${cab(nome)}<h1>${n ? `<span class="n" style="background:${cor}">${n}</span>` : ''}${esc(titulo)}</h1>${cmd ? `<p class="cmd">${esc(cmd)}</p>` : ''}<div class="corpo">${corpo}</div>${rodape(adulto, trilha, bncc)}</section>`;
 
-// letra tracejada em SVG
-const tracejada = (txt, w, h, size) => `<svg class="trac" viewBox="0 0 ${w} ${h}" width="100%" height="100%"><line x1="0" y1="${h * .86}" x2="${w}" y2="${h * .86}" stroke="#9CCBEF" stroke-width="1.5"/><line x1="0" y1="${h * .2}" x2="${w}" y2="${h * .2}" stroke="#9CCBEF" stroke-width="1" stroke-dasharray="3 3"/><text x="${w / 2}" y="${h * .86}" text-anchor="middle" font-size="${size}">${esc(txt)}</text></svg>`;
+// letra vazada em SVG: contorno contínuo e grosso, por dentro vazio para a criança preencher
+// (dedinho com tinta, bolinhas de papel, massinha). Sem pontilhado para cobrir.
+const vazada = (txt, w, h, size) => `<svg class="vaz" viewBox="0 0 ${w} ${h}" width="100%" height="100%"><text x="${w / 2}" y="${h * .86}" text-anchor="middle" font-size="${size}" fill="#fff" stroke="#1B2A5E" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke" font-family="'Baloo 2'" font-weight="800">${esc(txt)}</text></svg>`;
 const letraCheia = (l, size = 60, cor = '#1B2A5E') => `<span class="L" style="font-size:${size}px;color:${cor};line-height:1">${esc(l)}</span>`;
 const CORES = ['#EE4F7B', '#F7A823', '#3FA535', '#2490D6', '#8752C8', '#16A3B0'];
 
@@ -57,8 +58,8 @@ function atividades() {
 
   // 2 A primeira letra do meu nome
   const abc = ALFA.map(a => a[0]);
-  add({ titulo: 'A primeira letra do meu nome', cmd: 'Pinte a letra que começa o seu nome.',
-    corpo: `<div class="grade" style="grid-template-columns:repeat(6,1fr);grid-auto-rows:30mm">${abc.map((l, i) => `<div class="cx" style="display:grid;place-items:center">${tracejada(l, 60, 60, 52)}</div>`).join('')}</div>`,
+  add({ titulo: 'A primeira letra do meu nome', cmd: 'Ache a letra que começa o seu nome. Pinte por dentro dela.',
+    corpo: `<div class="grade" style="grid-template-columns:repeat(6,1fr);grid-auto-rows:30mm">${abc.map((l, i) => `<div class="cx" style="display:grid;place-items:center">${vazada(l, 60, 60, 66)}</div>`).join('')}</div>`,
     adulto: 'mostre o crachá e ajude a criança a achar a mesma letra. Pergunte quem mais da turma tem nome com essa letra.',
     trilha: 'Trilha do Meu Nome', bncc: ['EI03EF09', 'EI03ET05'] });
 
@@ -82,14 +83,14 @@ function atividades() {
 
   // 6 Vogais
   const vog = [['A', 'ABELHA'], ['E', 'ESTRELA'], ['I', 'ILHA'], ['O', 'OVELHA'], ['U', 'UVA']];
-  add({ titulo: 'As vogais', cmd: 'Cubra as letras com o lápis. Pinte as figuras.',
-    corpo: `<div class="grade" style="grid-template-rows:repeat(5,1fr);height:100%">${vog.map(([l, p]) => `<div style="display:grid;grid-template-columns:40mm 1fr 1fr 1fr;align-items:center;gap:3mm;border-bottom:2px dashed #CFE9EC"><div style="height:38mm">${fig(p, 'class="fig"')}</div>${[0, 1, 2].map(() => `<div style="height:36mm">${tracejada(l, 60, 60, 54)}</div>`).join('')}</div>`).join('')}</div>`,
-    adulto: 'cubra começando de cima para baixo. Diga o nome da figura: “a-belha”, “es-trela”.', trilha: 'Parlendas', bncc: ['EI03EF09', 'EI03CG05'] });
+  add({ titulo: 'As vogais', cmd: 'Passe o dedinho por dentro das letras. Depois preencha e pinte as figuras.',
+    corpo: `<div class="grade" style="grid-template-rows:repeat(5,1fr);height:100%">${vog.map(([l, p]) => `<div style="display:grid;grid-template-columns:40mm 1fr 1fr 1fr;align-items:center;gap:3mm;border-bottom:2px dashed #CFE9EC"><div style="height:38mm">${fig(p, 'class="fig"')}</div>${[0, 1, 2].map(() => `<div style="height:36mm">${vazada(l, 60, 60, 68)}</div>`).join('')}</div>`).join('')}</div>`,
+    adulto: 'a criança explora a forma da letra: passa o dedo por dentro, preenche com tinta, giz de cera, bolinhas de papel ou massinha. Diga o nome da figura: “a-belha”, “es-trela”.', trilha: 'Parlendas', bncc: ['EI03EF09', 'EI03CG05'] });
 
   // 7, 8, 9 Alfabeto tracejado
-  [[0, 9], [9, 18], [18, 26]].forEach(([a, b], k) => add({ titulo: `Alfabeto tracejado ${k + 1}`, cmd: 'Fale o nome da figura. Cubra a letra.',
-    corpo: `<div class="grade" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);height:100%">${ALFA.slice(a, b).map(([l, p]) => `<div class="cx" style="display:grid;grid-template-rows:1fr auto;padding:2mm"><div style="display:grid;grid-template-columns:1fr 1fr;align-items:center"><div style="height:34mm">${tracejada(l, 60, 60, 54)}</div><div style="height:30mm">${fig(p, 'class="fig"')}</div></div><div class="L" style="text-align:center;font-size:17px;letter-spacing:.08em">${esc(p)}</div></div>`).join('')}</div>`,
-    adulto: 'uma ou duas letras por dia bastam. Comece sempre pela letra do nome da criança.', trilha: 'Trilha do Meu Nome', bncc: ['EI03EF09', 'EI03CG05'] }));
+  [[0, 9], [9, 18], [18, 26]].forEach(([a, b], k) => add({ titulo: `Alfabeto para preencher ${k + 1}`, cmd: 'Fale o nome da figura. Preencha a letra do seu jeito.',
+    corpo: `<div class="grade" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);height:100%">${ALFA.slice(a, b).map(([l, p]) => `<div class="cx" style="display:grid;grid-template-rows:1fr auto;padding:2mm"><div style="display:grid;grid-template-columns:1fr 1fr;align-items:center"><div style="height:34mm">${vazada(l, 60, 60, 68)}</div><div style="height:30mm">${fig(p, 'class="fig"')}</div></div><div class="L" style="text-align:center;font-size:17px;letter-spacing:.08em">${esc(p)}</div></div>`).join('')}</div>`,
+    adulto: 'sem pontilhado para cobrir: a criança preenche a letra com o dedo e tinta, cola bolinhas de papel crepom, modela com massinha ou pinta. Uma ou duas letras por dia bastam, começando pela letra do nome.', trilha: 'Trilha do Meu Nome', bncc: ['EI03EF09', 'EI03CG05'] }));
 
   // 10 Caça-letra A
   const caca = (alvo, outras, total, nAlvo, seed) => {
