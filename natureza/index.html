@@ -1333,17 +1333,7 @@ $$('[data-e]').forEach(n=>n.replaceWith(E(n.dataset.e)));
 [['sol','☀️'],['nuvem','☁️'],['arv','🌳'],['tulipa','🌷'],['balao','🎈']].forEach(([k,e])=>document.documentElement.style.setProperty('--im-'+k,IMG[ek(e)]?`url(${src(e)})`:'none'));
 
 /* ---------- mascote ---------- */
-const RAB=`<svg viewBox="0 0 120 160" role="img" aria-label="Tuca, a tartaruguinha"><ellipse cx="60" cy="155" rx="38" ry="4" fill="#000" opacity=".12"/><ellipse cx="44" cy="150" rx="12" ry="6.4" fill="#5CAE3E"/><ellipse cx="76" cy="150" rx="12" ry="6.4" fill="#5CAE3E"/><path d="M38 148q4-3 10-1M70 148q4-3 10-1" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
-<g class="a-idle"><g class="a-wave"><path d="M26 104q-14-6-16-24" fill="none" stroke="#6DBF4B" stroke-width="9" stroke-linecap="round"/><circle cx="10" cy="78" r="6.4" fill="#7CC85A"/></g><path d="M94 106q12 6 14 22" fill="none" stroke="#6DBF4B" stroke-width="9" stroke-linecap="round"/><circle cx="108.6" cy="129" r="6.4" fill="#7CC85A"/></g>
-<g class="a-up"><path d="M26 100q-18-12-16-36M94 100q18-12 16-36" fill="none" stroke="#6DBF4B" stroke-width="9" stroke-linecap="round"/><circle cx="10" cy="62" r="6.4" fill="#7CC85A"/><circle cx="110" cy="62" r="6.4" fill="#7CC85A"/></g>
-<ellipse cx="60" cy="110" rx="40" ry="37" fill="#2E7A3C"/><ellipse cx="60" cy="108" rx="37" ry="34" fill="#3E9A3A"/><g fill="#57B84F"><path d="M30 92l8-10h12l4 10-6 9h-12z"/><path d="M70 92l4-10h12l8 10-6 9h-12z"/><path d="M26 118l6-9h10l5 9-5 9h-10z"/><path d="M78 118l5-9h10l6 9-6 9h-10z"/><path d="M44 136l5-8h22l5 8-4 6H48z"/></g>
-<ellipse cx="60" cy="114" rx="25" ry="27" fill="#F6E7A8"/><path d="M38 104h44M36 118h48M40 132h40M60 88v53" stroke="#E0C26A" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M42 98q6-8 16-9" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
-<path d="M34 76q26 12 52 0l-2 8q-24 10-48 0z" fill="#EE4F7B"/><path d="M76 80l10 14-12-2z" fill="#D62860"/>
-<circle cx="60" cy="50" r="31" fill="#7CC85A"/><path d="M34 40q8-14 24-17" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
-<path d="M60 20V8" stroke="#3E8E3A" stroke-width="3.4" stroke-linecap="round"/><path d="M60 12q-14-2-16-12q12-1 16 12z" fill="#4FA83D"/><path d="M60 10q12-6 20 2q-10 6-20-2z" fill="#6CC25A"/>
-<g class="look"><g class="ey"><circle cx="47" cy="49" r="10.6" fill="#fff"/><circle cx="73" cy="49" r="10.6" fill="#fff"/><circle cx="48.4" cy="50.4" r="6.6" fill="#3B2314"/><circle cx="74.4" cy="50.4" r="6.6" fill="#3B2314"/><circle cx="48.4" cy="50.4" r="3.6" fill="#15151F"/><circle cx="74.4" cy="50.4" r="3.6" fill="#15151F"/><circle cx="51" cy="47" r="2.6" fill="#fff"/><circle cx="77" cy="47" r="2.6" fill="#fff"/></g></g>
-<g class="ey-joy" fill="none" stroke="#1F2A44" stroke-width="4.4" stroke-linecap="round"><path d="M39 52q8-10 16 0"/><path d="M65 52q8-10 16 0"/></g>
-<path class="mo-smile" d="M51 64q9 9 18 0" fill="none" stroke="#1F5A2A" stroke-width="3.8" stroke-linecap="round"/><g class="mo-wow"><ellipse cx="60" cy="67" rx="6.4" ry="6" fill="#C2185B" stroke="#1F5A2A" stroke-width="2.4"/></g><path class="mo-hmm" d="M52 66q4-5 8 0t8 0" fill="none" stroke="#1F5A2A" stroke-width="3.6" stroke-linecap="round"/><circle cx="35" cy="62" r="5" fill="#FF8FA8" opacity=".85"/><circle cx="85" cy="62" r="5" fill="#FF8FA8" opacity=".85"/></svg>`;
+const RAB=`<svg viewBox="0 0 120 160" role="img" aria-label="Tuca, a tartaruguinha"><ellipse cx="62" cy="155" rx="34" ry="4.5" fill="#1B2A5E" opacity=".16"/><g class="a-idle"><g class="look"><image href="img/tuca.webp" x="4" y="2" width="112" height="156" preserveAspectRatio="xMidYMax meet"/></g></g><g class="ey" style="display:none"/><g class="ey-joy" style="display:none"/><g class="mo-smile" style="display:none"/><g class="mo-wow" style="display:none"/><g class="mo-hmm" style="display:none"/><g class="a-wave"/><g class="a-up"/></svg>`;
 $$('.masc').forEach(n=>n.innerHTML=RAB);
 const wm=$('#wordmark');[...'Natureza'].forEach((ch,i)=>wm.append(el('i',{style:`color:var(--${COLS[i%6]})`},ch)));
 function mood(m){const t=$('#talkMasc');t.classList.remove('happy','hmm');void t.offsetWidth;if(m){t.classList.add(m);setTimeout(()=>t.classList.remove(m),1700)}}
@@ -1993,7 +1983,7 @@ document.head.append(el('style',{},`
 .atit .mark .tw{width:1em;height:1em}
 .alegenda{margin:12px auto 0;max-width:560px;text-align:center;font:800 clamp(17px,3vw,22px)/1.3 var(--display);color:#1B2A5E}
 .nscene{position:relative;width:min(100%,820px);margin:0 auto;aspect-ratio:16/10;border-radius:26px;overflow:hidden;border:5px solid #fff;box-shadow:var(--sh);container-type:inline-size;touch-action:none}
-.nscene>svg.bgs{position:absolute;inset:0;width:100%;height:100%}
+.nscene>.bgs,.atit>.bgs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.cside .alegenda{background:rgba(255,255,255,.92);border-radius:20px;padding:8px 14px;box-shadow:var(--sh)}.kimg img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;display:block}.bd .bdimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.bd .bdveu{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(rgba(255,255,255,.18),rgba(255,255,255,.38))}.bd-mesa .bdveu{background:rgba(255,248,236,.5)}.bgs.sujo{filter:sepia(.45) saturate(.75) hue-rotate(-15deg) brightness(.92)}img.tw{object-fit:contain}
 .nscene .ob{position:absolute;translate:-50% 0;line-height:0;border:0;background:none;padding:0;cursor:pointer}
 .nscene .ob .tw{width:1em;height:1em}
 .nscene .ob.tp{animation:sprtap .6s ease}
@@ -2022,7 +2012,7 @@ document.head.append(el('style',{},`
 .ptag{position:absolute;translate:-50% -50%;padding:4px 12px;border-radius:12px;background:#fff;color:#1B2A5E;font:900 clamp(13px,2.4cqw,20px)/1.2 var(--display);box-shadow:0 3px 0 rgba(27,42,94,.15);pointer-events:none;animation:tpop .35s ease both}
 .builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:start;width:min(100%,860px);margin:0 auto}
 @media (max-width:640px){.builder{grid-template-columns:1fr}}
-.bprev{position:relative;aspect-ratio:1;border-radius:26px;background:linear-gradient(#E1F4FF,#B9E88C);border:5px solid #fff;box-shadow:var(--sh)}
+.bprev{position:relative;aspect-ratio:1;border-radius:26px;background:url(img/oficina.webp) 30% 60%/cover;border:5px solid #fff;box-shadow:var(--sh)}
 .bprev svg{position:absolute;inset:4%;width:92%;height:92%}
 .bpanel{display:flex;flex-direction:column;gap:10px}
 .bgrp b{text-transform:uppercase;display:block;font:900 16px/1.2 var(--display);color:#1B2A5E;margin-bottom:6px}
@@ -2136,6 +2126,19 @@ const CEU=`<svg class="bgs" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid 
 const TERRA=`<svg class="bgs" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="tc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CCBF2"/><stop offset="1" stop-color="#E1F4FF"/></linearGradient></defs><rect width="320" height="200" fill="url(#tc)"/>${cloudS(60,28,.55)}${cloudS(250,20,.45)}
 <path d="M0 96Q80 80 160 92T320 88V200H0Z" fill="#B9E88C"/>${fenceS(0,320,80)}<rect y="120" width="320" height="80" fill="#8FD46B"/><path d="M40 200Q30 150 160 146T280 200Z" fill="#9B6234"/><path d="M60 200Q60 160 160 158T260 200Z" fill="#A8723E"/></svg>`;
 const FUNDOS={rio:RIO(0),riosujo:RIO(1),pia:PIA,quintal:QUINTAL,ceu:CEU,terra:TERRA,jardim:SCN.jardim,lagoa:SCN.lagoa,noite:SCN.noite,casa:CASA};
+/* fundo ilustrado atrás das brincadeiras (parque lá fora, oficina na mesa) */
+{const _sb=setBd;setBd=function(k){_sb(k);const b=$('#bd');const n={fora:'parque',mesa:'oficina'}[k];if(!n||b.querySelector('.bdimg'))return;b.innerHTML='';b.append(el('img',{class:'bdimg',src:`img/${n}.webp`,alt:'',draggable:'false'}),el('div',{class:'bdveu'}))}}
+/* crianças ilustradas (P() desenha as pessoas em SVG; quando a criança tem imagem, usa a imagem) */
+{const _P=P;P=function(p,cls){if(p&&p.img)return el('span',{class:'pers kimg '+(cls||'')},el('img',{src:p.img,alt:'',draggable:'false'}));return _P(p,cls)}}
+/* enfeites do mapa da trilha com as ilustrações */
+{const _rm=renderMap;let feito=false;const V=(lst,w,h,dy=26)=>{let i=0;return (x,y,s)=>{const n=lst[i++%lst.length];return `<g class="tap" transform="translate(${x},${y}) scale(${s})"><image href="img/${n}.webp" x="${-w/2}" y="${dy-h}" width="${w}" height="${h}"/></g>`}};
+ renderMap=function(){if(!feito){feito=true;try{DECO[0]=V(['arvore','arvore-fruta','ipe'],96,104);DECO[1]=V(['pinheiro'],64,88);DECO[2]=V(['arbusto-flor','arbusto','bromelia'],62,50,18);DECO[3]=V(['flor','girassol','capim'],26,30,20);DECO[4]=V(['pedra'],36,26,18);DECO[5]=V(['cogumelo'],30,30,18)}catch(e){}}return _rm.apply(this,arguments)}}
+/* arte final: ilustrações em natureza/img (cada uma é um arquivo; trocar a imagem não mexe no código) */
+const IMGF=n=>`<img class="bgs" src="img/${n}.webp" alt="" draggable="false">`;
+Object.assign(FUNDOS,{rio:IMGF('rio'),riosujo:IMGF('rio').replace('class="bgs"','class="bgs sujo"'),quintal:IMGF('quintal'),jardim:IMGF('parque'),casa:IMGF('casa'),pia:IMGF('banheiro'),oficina:IMGF('oficina'),lagoa:IMGF('lagoa')});
+for(const k of ['lix-seco','lix-papel','lix-plastico','lix-vidro','lix-metal','lix-organico','lix-rejeito','garrafa','lata','papel','pote','vidro','casca','miolo','sacola','copo','tampinha','adubo','broto','composteira','vasogarrafa','carrinho','binoculo','portalapis','sacolapano','papelverso','brinquedoconserto','torneira-aberta','torneira-fechada','lampada-acesa','lampada-apagada','tv-ligada','tv-desligada','geladeira-aberta','geladeira-fechada','chuveiro-ligado','chuveiro-desligado'])XIMG[k]=`img/${k}.webp`;
+KIDS.forEach((k,i)=>{k.img=`img/crianca-${[1,4,2,3,5,6][i]}.webp`});
+for(const [e,n] of [['📦','caixa'],['🥫','enlatado'],['📰','jornal'],['🍞','pao'],['🍂','folhas'],['🥕','cenoura'],['🪨','pedra'],['🍄','cogumelo'],['🌷','flor'],['🐞','joaninha'],['🦋','borboleta'],['🐟','peixe'],['🦆','pato'],['🐸','sapinho'],['🌻','girassol'],['🪱','minhoca'],['🐝','abelha'],['🤖','robo'],['🌍','planeta'],['🃏','reciclar'],['♻️','reciclar']])XIMG[ek(e)]=`img/${n}.webp`;
 
 /* referências e escolhas comuns às trilhas da natureza */
 const REFS=['BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, DF: MEC, 2018.',
@@ -2169,11 +2172,11 @@ const figSvg=k=>{k=ek(k);if(ND[k])return `<svg xmlns="http://www.w3.org/2000/svg
 if(MB){try{MB.iniciar('natureza')}catch(e){}
  const _win=api.win;api.win=function(){const r=_win.apply(this,arguments);try{MB.estrela()}catch(e){}return r};
  const _open=openGame;openGame=function(id){const g=GAMES.find(x=>x.id===id);try{if(g)MB.parei(id,{titulo:g.t})}catch(e){}return _open(id)};
- const _fin=finish;finish=function(){const g=cur&&cur.g;const r=_fin.apply(this,arguments);try{if(g)MB.terminei(g.id,{titulo:g.t,figurinha:{id:'natureza-'+g.id,svg:figSvg(g.fig),emoji:figSvg(g.fig)?'':g.fig,nome:g.t},descoberta:g.desc||''})}catch(e){}return r};
+ const _fin=finish;finish=function(){const g=cur&&cur.g;const r=_fin.apply(this,arguments);try{if(g)MB.terminei(g.id,{titulo:g.t,figurinha:(/^img\//.test(XIMG[ek(g.fig)]||'')?{id:'natureza-'+g.id,img:'/natureza/'+XIMG[ek(g.fig)],nome:g.t}:{id:'natureza-'+g.id,svg:figSvg(g.fig),emoji:figSvg(g.fig)?'':g.fig,nome:g.t}),descoberta:g.desc||''})}catch(e){}return r};
  addEventListener('mundo:mudou',e=>{if(e.detail&&e.detail.tipo==='ajustes'){try{$('#btnNivel').replaceChildren(el('span',{class:'adult'},'Nível: '),el('b',{},NIV()===1?'Pré I':'Pré II'))}catch(x){}}})}
 
 /* ===== natureza: trilha ===== */
-/*@meta {"id":"guardioes","arquivo":"index","mascote":"tuca","nome":"Tuca","quem":"a Tuca, a tartaruguinha","titulo":"A trilha da Tuca","descricao":"Guardiões Mirins da Natureza: 10 brincadeiras sobre lixo, reciclagem, reaproveitamento, consumo consciente e cuidado com o planeta, para crianças de 4 a 6 anos (Pré I e Pré II). Coleção Mundo Encantado.","sub":"Siga a trilha com a Tuca, do portão até o planeta feliz!"} @*/
+/*@meta {"id":"guardioes","arquivo":"index","mascote":"tuca-arte","nome":"Tuca","quem":"a Tuca, a tartaruguinha","titulo":"A trilha da Tuca","descricao":"Guardiões Mirins da Natureza: 10 brincadeiras sobre lixo, reciclagem, reaproveitamento, consumo consciente e cuidado com o planeta, para crianças de 4 a 6 anos (Pré I e Pré II). Coleção Mundo Encantado.","sub":"Siga a trilha com a Tuca, do portão até o planeta feliz!"} @*/
 const TR={id:'guardioes',titulo:'Guardiões Mirins da Natureza',fim:['🌍','Planeta'],deco:['🌳','lix-seco','🌻'],
  convite:'A fadinha Lumi me pediu para mostrar como a gente cuida do planeta. Vamos ser guardiões da natureza?',
  fimFala:'Você chegou ao planeta feliz! Agora você é um guardião mirim da natureza!',fimCurto:'Você chegou ao planeta feliz!',
@@ -2216,7 +2219,7 @@ function ROBO(o){const ol=RB.olhos[o.o][1];
 
 /* casa: o que fica ligado sem precisar. [nome, ligado, desligado, x%, base%, tamanho, frase ao desligar, deve desligar?] */
 const LIGA=[['TORNEIRA','torneira-aberta','torneira-fechada',58,26,17,'Torneira fechada! A água não vai embora à toa.',1],
- ['LUZ','lampada-acesa','lampada-apagada',27,70,11,'Luz apagada! De dia, a luz do sol ilumina a casa.',1],
+ ['LUZ','lampada-acesa','lampada-apagada',42,62,15,'Luz apagada! De dia, a luz do sol ilumina a casa.',1],
  ['TELEVISÃO','tv-ligada','tv-desligada',16,22,17,'Televisão desligada! Ninguém estava assistindo.',1],
  ['GELADEIRA','geladeira-aberta','geladeira-fechada',89,8,20,'Geladeira fechada! Assim ela não gasta energia à toa e a comida fica fresquinha.',1],
  ['CHUVEIRO','chuveiro-ligado','chuveiro-desligado',34,58,14,'Chuveiro desligado! Ninguém estava tomando banho.',1]];

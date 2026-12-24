@@ -1,4 +1,4 @@
-/*@meta {"id":"guardioes","arquivo":"index","mascote":"tuca","nome":"Tuca","quem":"a Tuca, a tartaruguinha","titulo":"A trilha da Tuca","descricao":"Guardiões Mirins da Natureza: 10 brincadeiras sobre lixo, reciclagem, reaproveitamento, consumo consciente e cuidado com o planeta, para crianças de 4 a 6 anos (Pré I e Pré II). Coleção Mundo Encantado.","sub":"Siga a trilha com a Tuca, do portão até o planeta feliz!"} @*/
+/*@meta {"id":"guardioes","arquivo":"index","mascote":"tuca-arte","nome":"Tuca","quem":"a Tuca, a tartaruguinha","titulo":"A trilha da Tuca","descricao":"Guardiões Mirins da Natureza: 10 brincadeiras sobre lixo, reciclagem, reaproveitamento, consumo consciente e cuidado com o planeta, para crianças de 4 a 6 anos (Pré I e Pré II). Coleção Mundo Encantado.","sub":"Siga a trilha com a Tuca, do portão até o planeta feliz!"} @*/
 const TR={id:'guardioes',titulo:'Guardiões Mirins da Natureza',fim:['🌍','Planeta'],deco:['🌳','lix-seco','🌻'],
  convite:'A fadinha Lumi me pediu para mostrar como a gente cuida do planeta. Vamos ser guardiões da natureza?',
  fimFala:'Você chegou ao planeta feliz! Agora você é um guardião mirim da natureza!',fimCurto:'Você chegou ao planeta feliz!',
@@ -41,7 +41,7 @@ function ROBO(o){const ol=RB.olhos[o.o][1];
 
 /* casa: o que fica ligado sem precisar. [nome, ligado, desligado, x%, base%, tamanho, frase ao desligar, deve desligar?] */
 const LIGA=[['TORNEIRA','torneira-aberta','torneira-fechada',58,26,17,'Torneira fechada! A água não vai embora à toa.',1],
- ['LUZ','lampada-acesa','lampada-apagada',27,70,11,'Luz apagada! De dia, a luz do sol ilumina a casa.',1],
+ ['LUZ','lampada-acesa','lampada-apagada',42,62,15,'Luz apagada! De dia, a luz do sol ilumina a casa.',1],
  ['TELEVISÃO','tv-ligada','tv-desligada',16,22,17,'Televisão desligada! Ninguém estava assistindo.',1],
  ['GELADEIRA','geladeira-aberta','geladeira-fechada',89,8,20,'Geladeira fechada! Assim ela não gasta energia à toa e a comida fica fresquinha.',1],
  ['CHUVEIRO','chuveiro-ligado','chuveiro-desligado',34,58,14,'Chuveiro desligado! Ninguém estava tomando banho.',1]];

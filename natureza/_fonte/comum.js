@@ -168,7 +168,7 @@ document.head.append(el('style',{},`
 .atit .mark .tw{width:1em;height:1em}
 .alegenda{margin:12px auto 0;max-width:560px;text-align:center;font:800 clamp(17px,3vw,22px)/1.3 var(--display);color:#1B2A5E}
 .nscene{position:relative;width:min(100%,820px);margin:0 auto;aspect-ratio:16/10;border-radius:26px;overflow:hidden;border:5px solid #fff;box-shadow:var(--sh);container-type:inline-size;touch-action:none}
-.nscene>svg.bgs{position:absolute;inset:0;width:100%;height:100%}
+.nscene>.bgs,.atit>.bgs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.cside .alegenda{background:rgba(255,255,255,.92);border-radius:20px;padding:8px 14px;box-shadow:var(--sh)}.kimg img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;display:block}.bd .bdimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.bd .bdveu{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(rgba(255,255,255,.18),rgba(255,255,255,.38))}.bd-mesa .bdveu{background:rgba(255,248,236,.5)}.bgs.sujo{filter:sepia(.45) saturate(.75) hue-rotate(-15deg) brightness(.92)}img.tw{object-fit:contain}
 .nscene .ob{position:absolute;translate:-50% 0;line-height:0;border:0;background:none;padding:0;cursor:pointer}
 .nscene .ob .tw{width:1em;height:1em}
 .nscene .ob.tp{animation:sprtap .6s ease}
@@ -197,7 +197,7 @@ document.head.append(el('style',{},`
 .ptag{position:absolute;translate:-50% -50%;padding:4px 12px;border-radius:12px;background:#fff;color:#1B2A5E;font:900 clamp(13px,2.4cqw,20px)/1.2 var(--display);box-shadow:0 3px 0 rgba(27,42,94,.15);pointer-events:none;animation:tpop .35s ease both}
 .builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:start;width:min(100%,860px);margin:0 auto}
 @media (max-width:640px){.builder{grid-template-columns:1fr}}
-.bprev{position:relative;aspect-ratio:1;border-radius:26px;background:linear-gradient(#E1F4FF,#B9E88C);border:5px solid #fff;box-shadow:var(--sh)}
+.bprev{position:relative;aspect-ratio:1;border-radius:26px;background:url(img/oficina.webp) 30% 60%/cover;border:5px solid #fff;box-shadow:var(--sh)}
 .bprev svg{position:absolute;inset:4%;width:92%;height:92%}
 .bpanel{display:flex;flex-direction:column;gap:10px}
 .bgrp b{text-transform:uppercase;display:block;font:900 16px/1.2 var(--display);color:#1B2A5E;margin-bottom:6px}
@@ -311,6 +311,19 @@ const CEU=`<svg class="bgs" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid 
 const TERRA=`<svg class="bgs" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="tc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CCBF2"/><stop offset="1" stop-color="#E1F4FF"/></linearGradient></defs><rect width="320" height="200" fill="url(#tc)"/>${cloudS(60,28,.55)}${cloudS(250,20,.45)}
 <path d="M0 96Q80 80 160 92T320 88V200H0Z" fill="#B9E88C"/>${fenceS(0,320,80)}<rect y="120" width="320" height="80" fill="#8FD46B"/><path d="M40 200Q30 150 160 146T280 200Z" fill="#9B6234"/><path d="M60 200Q60 160 160 158T260 200Z" fill="#A8723E"/></svg>`;
 const FUNDOS={rio:RIO(0),riosujo:RIO(1),pia:PIA,quintal:QUINTAL,ceu:CEU,terra:TERRA,jardim:SCN.jardim,lagoa:SCN.lagoa,noite:SCN.noite,casa:CASA};
+/* fundo ilustrado atrás das brincadeiras (parque lá fora, oficina na mesa) */
+{const _sb=setBd;setBd=function(k){_sb(k);const b=$('#bd');const n={fora:'parque',mesa:'oficina'}[k];if(!n||b.querySelector('.bdimg'))return;b.innerHTML='';b.append(el('img',{class:'bdimg',src:`img/${n}.webp`,alt:'',draggable:'false'}),el('div',{class:'bdveu'}))}}
+/* crianças ilustradas (P() desenha as pessoas em SVG; quando a criança tem imagem, usa a imagem) */
+{const _P=P;P=function(p,cls){if(p&&p.img)return el('span',{class:'pers kimg '+(cls||'')},el('img',{src:p.img,alt:'',draggable:'false'}));return _P(p,cls)}}
+/* enfeites do mapa da trilha com as ilustrações */
+{const _rm=renderMap;let feito=false;const V=(lst,w,h,dy=26)=>{let i=0;return (x,y,s)=>{const n=lst[i++%lst.length];return `<g class="tap" transform="translate(${x},${y}) scale(${s})"><image href="img/${n}.webp" x="${-w/2}" y="${dy-h}" width="${w}" height="${h}"/></g>`}};
+ renderMap=function(){if(!feito){feito=true;try{DECO[0]=V(['arvore','arvore-fruta','ipe'],96,104);DECO[1]=V(['pinheiro'],64,88);DECO[2]=V(['arbusto-flor','arbusto','bromelia'],62,50,18);DECO[3]=V(['flor','girassol','capim'],26,30,20);DECO[4]=V(['pedra'],36,26,18);DECO[5]=V(['cogumelo'],30,30,18)}catch(e){}}return _rm.apply(this,arguments)}}
+/* arte final: ilustrações em natureza/img (cada uma é um arquivo; trocar a imagem não mexe no código) */
+const IMGF=n=>`<img class="bgs" src="img/${n}.webp" alt="" draggable="false">`;
+Object.assign(FUNDOS,{rio:IMGF('rio'),riosujo:IMGF('rio').replace('class="bgs"','class="bgs sujo"'),quintal:IMGF('quintal'),jardim:IMGF('parque'),casa:IMGF('casa'),pia:IMGF('banheiro'),oficina:IMGF('oficina'),lagoa:IMGF('lagoa')});
+for(const k of ['lix-seco','lix-papel','lix-plastico','lix-vidro','lix-metal','lix-organico','lix-rejeito','garrafa','lata','papel','pote','vidro','casca','miolo','sacola','copo','tampinha','adubo','broto','composteira','vasogarrafa','carrinho','binoculo','portalapis','sacolapano','papelverso','brinquedoconserto','torneira-aberta','torneira-fechada','lampada-acesa','lampada-apagada','tv-ligada','tv-desligada','geladeira-aberta','geladeira-fechada','chuveiro-ligado','chuveiro-desligado'])XIMG[k]=`img/${k}.webp`;
+KIDS.forEach((k,i)=>{k.img=`img/crianca-${[1,4,2,3,5,6][i]}.webp`});
+for(const [e,n] of [['📦','caixa'],['🥫','enlatado'],['📰','jornal'],['🍞','pao'],['🍂','folhas'],['🥕','cenoura'],['🪨','pedra'],['🍄','cogumelo'],['🌷','flor'],['🐞','joaninha'],['🦋','borboleta'],['🐟','peixe'],['🦆','pato'],['🐸','sapinho'],['🌻','girassol'],['🪱','minhoca'],['🐝','abelha'],['🤖','robo'],['🌍','planeta'],['🃏','reciclar'],['♻️','reciclar']])XIMG[ek(e)]=`img/${n}.webp`;
 
 /* referências e escolhas comuns às trilhas da natureza */
 const REFS=['BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, DF: MEC, 2018.',
@@ -344,5 +357,5 @@ const figSvg=k=>{k=ek(k);if(ND[k])return `<svg xmlns="http://www.w3.org/2000/svg
 if(MB){try{MB.iniciar('natureza')}catch(e){}
  const _win=api.win;api.win=function(){const r=_win.apply(this,arguments);try{MB.estrela()}catch(e){}return r};
  const _open=openGame;openGame=function(id){const g=GAMES.find(x=>x.id===id);try{if(g)MB.parei(id,{titulo:g.t})}catch(e){}return _open(id)};
- const _fin=finish;finish=function(){const g=cur&&cur.g;const r=_fin.apply(this,arguments);try{if(g)MB.terminei(g.id,{titulo:g.t,figurinha:{id:'natureza-'+g.id,svg:figSvg(g.fig),emoji:figSvg(g.fig)?'':g.fig,nome:g.t},descoberta:g.desc||''})}catch(e){}return r};
+ const _fin=finish;finish=function(){const g=cur&&cur.g;const r=_fin.apply(this,arguments);try{if(g)MB.terminei(g.id,{titulo:g.t,figurinha:(/^img\//.test(XIMG[ek(g.fig)]||'')?{id:'natureza-'+g.id,img:'/natureza/'+XIMG[ek(g.fig)],nome:g.t}:{id:'natureza-'+g.id,svg:figSvg(g.fig),emoji:figSvg(g.fig)?'':g.fig,nome:g.t}),descoberta:g.desc||''})}catch(e){}return r};
  addEventListener('mundo:mudou',e=>{if(e.detail&&e.detail.tipo==='ajustes'){try{$('#btnNivel').replaceChildren(el('span',{class:'adult'},'Nível: '),el('b',{},NIV()===1?'Pré I':'Pré II'))}catch(x){}}})}
