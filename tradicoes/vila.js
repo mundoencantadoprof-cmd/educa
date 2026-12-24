@@ -88,7 +88,7 @@ addEventListener('resize',()=>{const a=matchMedia('(max-width:680px)').matches;i
 desenharMapa();
 
 /* ---------- telas ---------- */
-function mostrar(v){['#v-vila','#v-jogo','#v-prof'].forEach(s=>$(s).hidden=s!==v);$('#btnMapa').hidden=v==='#v-vila';scrollTo({top:0,behavior:'instant'})}
+function mostrar(v){document.body.classList.toggle('cenario',v==='#v-jogo');['#v-vila','#v-jogo','#v-prof'].forEach(s=>$(s).hidden=s!==v);$('#btnMapa').hidden=v==='#v-vila';scrollTo({top:0,behavior:'instant'})}
 $('#btnMapa').onclick=$('#voltar').onclick=$('#profVoltar').onclick=()=>{calar();desenharMapa();mostrar('#v-vila')};
 $('#btnProf').onclick=$('#notaProf').onclick=()=>{calar();montarProf();mostrar('#v-prof')};
 
@@ -126,7 +126,7 @@ function terminar(i,erros,msg){
     nova?el('p',{class:'kid'},'Você ganhou uma figurinha nova!'):null,
     el('div',{class:'acoes'},el('button',{class:'btn soft',type:'button',onclick:()=>abrir(i)},'↺ De novo'),
       prox>=0?el('button',{class:'btn go',type:'button',onclick:()=>abrir(prox)},'Próxima ➜'):null,
-      el('button',{class:'btn roxo',type:'button',onclick:()=>{desenharMapa();mostrar('#v-vila')}},'🏠 Vila')));
+      el('button',{class:'btn roxo',type:'button',onclick:()=>{desenharMapa();mostrar('#v-vila')}},el('img',{class:'ico-bt',src:'img/bau.webp',alt:''}),'Vila')));
   palco.append(box);
   const t=(msg||'Muito bem!')+' Você ganhou '+est+(est>1?' estrelas!':' estrela!');
   $('#jFala').textContent=t;alegre($('#jTata'));falar(t);
