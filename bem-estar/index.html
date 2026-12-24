@@ -253,7 +253,7 @@ details.tip .cod{color:var(--c5);font-weight:800}
 
 /* pares */
 .pares{display:grid;gap:56px clamp(8px,2vw,22px);align-items:center;justify-items:center;position:relative}.pares::before{content:'';position:absolute;left:4%;right:4%;top:50%;border-top:4px dashed rgba(27,42,94,.25)}
-.pares .mid{width:clamp(30px,6vw,80px)}
+.pares{grid-template-columns:repeat(var(--n),auto)}.pares .mid{width:clamp(30px,6vw,80px)}
 .pc.par1{--pc:var(--c1)}.pc.par2{--pc:var(--c4)}.pc.par3{--pc:var(--c5)}.pc.par4{--pc:var(--c2)}
 .pc.matched{animation:yay .5s ease}
 .pc .tag{position:absolute;top:-10px;left:-10px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;box-shadow:0 0 0 3px #fff}
@@ -488,6 +488,25 @@ html.me-calmo .bd .star,html.me-calmo .mdeco.voa{animation:none!important}
 html.me-calmo .bd .bolha,html.me-calmo .bolhas,html.me-calmo .bd .nuvem,html.me-calmo .bd .folha{display:none}
 html.me-calmo .pic,html.me-calmo .simg,html.me-calmo .p-stage .casa img{animation:none!important}
 @media (prefers-reduced-motion:reduce){.bd .bolha,.bolhas{display:none}.pic,.simg,.p-stage .casa img{animation:none!important}}
+
+/* ===== figuras maiores (pedido 24/12): cartões e figuras com o dobro no computador ===== */
+.pc{min-width:clamp(110px,19vw,250px);min-height:clamp(120px,21vw,270px);font-size:clamp(64px,13vw,185px);border-radius:30px}
+.pc .nm{font-size:clamp(14px,1.9vw,21px);max-width:220px}
+.pc.sm{min-width:clamp(92px,15vw,210px);min-height:clamp(100px,17vw,236px);font-size:clamp(50px,10.5vw,150px)}
+.pc.xs{min-width:clamp(78px,12vw,170px);min-height:clamp(84px,13.5vw,190px);font-size:clamp(42px,8.6vw,124px)}
+.slot{width:clamp(82px,13.5vw,180px);height:clamp(92px,15vw,196px);font-size:clamp(44px,9vw,128px)}
+.memo{grid-template-columns:repeat(4,clamp(70px,15vw,176px))}
+.mc .b{font-size:clamp(40px,10vw,130px)}
+.qcard .figs{font-size:clamp(70px,15vw,190px)}
+.sn .fig{width:66px;height:66px}
+.acao .fig.big{width:clamp(110px,24vw,260px);height:clamp(110px,24vw,260px);font-size:clamp(110px,24vw,260px)}
+.bin .bh .fig{font-size:clamp(40px,6vw,72px)}
+.stage{gap:22px}
+@media(max-width:600px){.pc{min-width:96px;min-height:108px}}
+@media(max-width:520px){.memo{grid-template-columns:repeat(3,clamp(78px,26vw,110px))}}
+@media(max-width:420px){.pares{grid-template-columns:repeat(var(--n),minmax(0,1fr));width:100%;gap:40px 6px}.pares .pc.xs{min-width:0;width:100%;padding:6px 3px}.pc.xs .nm{font-size:10.5px;letter-spacing:0}.opts .pc.sm,.opts .pc.xs{min-width:84px}}
+@media(min-width:601px){.slot{width:clamp(82px,min(13.5vw,18vh),180px);height:clamp(92px,min(15vw,20vh),196px);font-size:clamp(44px,min(9vw,12vh),128px)}
+.slots~.opts .pc.sm{min-width:clamp(92px,min(12.5vw,22vh),190px);min-height:clamp(100px,min(15vw,27vh),226px);font-size:clamp(50px,min(10vw,17vh),150px);padding:10px 8px}}
 </style>
 </head>
 <body>
@@ -1106,7 +1125,7 @@ J.sequencia=function(p,st){st.innerHTML='';let k=0;
 J.pares=function(p,st){st.innerHTML='';let sel=null,feitos=0;const cores=['#EE4F7B','#2490D6','#8752C8','#F7A823'];
   const g=document.createElement('div');g.className='pares';
   const esq=shuf(p.pares.map((x,i)=>[x[0],i])),dir=shuf(p.pares.map((x,i)=>[x[1],i]));
-  g.style.gridTemplateColumns=`repeat(${esq.length},auto)`;
+  g.style.setProperty('--n',esq.length);
   esq.forEach(([e,i])=>{const a=peca(e,'xs');a.dataset.i=i;a.dataset.l='a';g.appendChild(a);});
   dir.forEach(([e,i])=>{const b=peca(e,'xs');b.dataset.i=i;b.dataset.l='b';g.appendChild(b);});
   g.querySelectorAll('.pc').forEach(b=>b.onclick=()=>{if(b.classList.contains('matched'))return;
