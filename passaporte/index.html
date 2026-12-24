@@ -199,7 +199,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .cert .meds img{height:56px;width:auto;filter:drop-shadow(0 3px 3px rgba(27,42,94,.2))}
 .cert .retrato{left:70px;top:250px;width:196px;height:250px}
 .cert .retrato .oval{position:absolute;inset:0;border-radius:50%/46%;background:radial-gradient(circle at 50% 35%,#fff,#E7F4FF);box-shadow:0 0 0 6px #F2C25C,0 0 0 10px #fff,0 0 0 12px #EE4F7B33,0 8px 16px rgba(27,42,94,.18);overflow:hidden}
-.cert .retrato .oval svg,.cert .retrato .oval img{position:absolute;left:6%;top:8%;width:88%;height:92%;object-fit:contain}
+.cert .retrato .oval svg,.cert .retrato .oval img{position:absolute;left:0;top:5%;width:100%;height:95%;object-fit:contain}
 .cert .retrato .plaquinha{position:absolute;left:50%;bottom:-20px;transform:translateX(-50%);white-space:nowrap;background:#EE4F7B;color:#fff;border-radius:999px;padding:4px 16px;font:800 15px "Baloo 2",sans-serif;box-shadow:0 3px 0 #C93762}
 .cert .lumi-cert{left:850px;top:252px;width:210px;height:290px;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(27,42,94,.18))}
 .cert .assin{top:672px;width:230px;text-align:center}
@@ -250,6 +250,16 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 body.aba-cert #guia{display:none}
 @media print{.cert-print{position:static;left:auto}}
 @media (prefers-color-scheme: dark){:root{--papel:#FFFBF1}}
+.titulo-cri{position:relative;padding-right:100px}
+.cri-pose{position:absolute;right:0;top:-30px;width:92px;height:120px;pointer-events:none}
+.cri-pose svg{width:100%;height:100%;filter:drop-shadow(0 5px 5px rgba(27,42,94,.18))}
+.titulo-cri+.dica{padding-right:100px}
+.festa .cx{position:relative}
+.cri-festa{position:absolute;left:-96px;top:-36px;width:130px;height:150px}
+.cri-festa svg{width:100%;height:100%}
+@media (max-width:560px){.titulo-cri,.titulo-cri+.dica{padding-right:72px}.cri-pose{width:68px;height:90px;top:-14px}.cri-festa{width:82px;height:96px;left:-8px;top:-74px}}
+.esc.fig{width:112px;height:112px;border-radius:24px}
+.cri svg{border-radius:18px;background:radial-gradient(circle at 50% 40%,#fff,#E7F4FF)}
 </style>
 </head>
 <body>
@@ -360,7 +370,7 @@ function telaQuem(){
   app.replaceChildren(h('section',{class:'quem'},
     h('h1',{class:'k'},'QUEM VAI BRINCAR?'),
     h('div',{class:'criancas'},
-      nomes.map(n=>{const p=d.criancas[n];return h('button',{type:'button',class:'cri',onclick:()=>{M.escolherCrianca(n);aba='mundos';render();dizer('Oi, '+n+'! Este é o seu passaporte.',true)}},svg(M.avatarSVG(p&&p.avatar)),h('b',{},UP(n)))}),
+      nomes.map(n=>{const p=d.criancas[n];return h('button',{type:'button',class:'cri',onclick:()=>{M.escolherCrianca(n);aba='mundos';render();dizer('Oi, '+n+'! Este é o seu passaporte.',true)}},svg(M.avatarSVG(p&&p.avatar,{busto:true})),h('b',{},UP(n)))}),
       h('button',{type:'button',class:'cri nova',onclick:()=>{$('#formNome').hidden=false;$('#campoNome').focus();dizer('Chame um adulto para escrever o seu nome.')}},h('span',{class:'mais','aria-hidden':'true'},'+'),h('b',{class:'k'},'NOVA CRIANÇA'))
     ),
     h('form',{class:'form-nome',id:'formNome',hidden:true,onsubmit:e=>{e.preventDefault();const v=$('#campoNome').value.trim().replace(/\s+/g,' ');if(!v)return;const nome=v.charAt(0).toLocaleUpperCase('pt-BR')+v.slice(1);M.escolherCrianca(nome);aba='personagem';render();dizer('Oi, '+nome+'! Vamos criar o seu personagem?',true)}},
@@ -381,7 +391,7 @@ function telaPassaporte(r){
   const esq=h('div',{class:'esq'},
     h('div',{class:'titulo-pass k'},'MEU PASSAPORTE ENCANTADO'),
     h('div',{class:'topo-esq'},
-      h('button',{type:'button',class:'foto','aria-label':'Mudar o meu personagem',onclick:()=>{aba='personagem';render();dizer('Vamos mudar o seu personagem! Toque nas cores e nos enfeites.')}},svg(M.avatarSVG(p.avatar,{rotulo:'Personagem de '+r.nome})),h('span',{class:'lapis','aria-hidden':'true',html:IC.lapis})),
+      h('button',{type:'button',class:'foto','aria-label':'Mudar o meu personagem',onclick:()=>{aba='personagem';render();dizer('Vamos mudar o seu personagem! Escolha quem você quer ser e a cor da roupa.')}},svg(M.avatarSVG(p.avatar,{rotulo:'Personagem de '+r.nome})),h('span',{class:'lapis','aria-hidden':'true',html:IC.lapis})),
       h('div',{},h('h1',{class:'nome'},UP(r.nome)),h('span',{class:'turma'},nivel==='pre2'?'PRÉ II':'PRÉ I'))),
     h('div',{class:'contas'},
       h('div',{class:'conta'},svg(ESTRELA()),h('b',{},String(r.estrelas)),h('span',{class:'k'},'ESTRELAS')),
@@ -416,7 +426,7 @@ function secao(r){return ({mundos:secMundos,album:secAlbum,medalhas:secMedalhas,
 function visitou(r,id){if(id==='letras')return r.letras.some(t=>t.feitas>0)||!!(r.perfil.mundos.letras&&r.perfil.mundos.letras.visitas);const m=r.perfil.mundos[id];return !!(m&&m.visitas)}
 const vistos=new Set(JSON.parse(sessionStorage.getItem('me:selos-vistos')||'[]'));
 function secMundos(r){
-  const frag=[h('h2',{class:'k'},'MUNDOS VISITADOS'),h('p',{class:'dica'},'Cada mundo visitado ganha um carimbo. Toque num carimbo para ir até o mundo.')];
+  const frag=[titulo('MUNDOS VISITADOS','apontando'),h('p',{class:'dica'},'Cada mundo visitado ganha um carimbo. Toque num carimbo para ir até o mundo.')];
   M.MAPAS.forEach(mp=>{
     const mundos=M.MUNDOS.filter(m=>m.mapa===mp.id);
     frag.push(h('div',{class:'mapa-bloco',style:'--c:'+mp.cor},h('h3',{class:'k'},UP(mp.nome)),h('div',{class:'carimbos'},mundos.map(m=>{
@@ -433,7 +443,7 @@ function secMundos(r){
   return frag;
 }
 function secAlbum(r){
-  const frag=[h('h2',{class:'k'},'MEU ÁLBUM DE FIGURINHAS'),h('p',{class:'dica'},'Termine uma brincadeira para ganhar uma figurinha nova.')];
+  const frag=[titulo('MEU ÁLBUM DE FIGURINHAS','livro'),h('p',{class:'dica'},'Termine uma brincadeira para ganhar uma figurinha nova.')];
   let alguma=false;
   r.letras.forEach(t=>{if(!t.feitas)return;alguma=true;frag.push(h('div',{class:'album-mundo'},h('h3',{},h('span',{class:'k'},'LETRAS · '+UP(t.nome)),h('small',{},t.feitas+' de '+t.total)),h('div',{class:'cromos'},t.figurinhas.map(f=>h('span',{class:'cromo'},figura(f))),Array.from({length:t.total-t.feitas},()=>h('span',{class:'cromo falta','aria-hidden':'true'},'?')))))});
   M.MUNDOS.forEach(m=>{const pm=r.perfil.mundos[m.id];if(!pm)return;const fs=Object.values(pm.figurinhas||{});if(!fs.length)return;alguma=true;
@@ -443,17 +453,17 @@ function secAlbum(r){
 }
 function secMedalhas(r){
   const p=r.perfil;
-  return [h('h2',{class:'k'},'MINHAS MEDALHAS'),h('p',{class:'dica'},'As medalhas chegam sozinhas, brincando. Toque numa medalha para ouvir como ganhar.'),
+  return [titulo('MINHAS MEDALHAS','estrela'),h('p',{class:'dica'},'As medalhas chegam sozinhas, brincando. Toque numa medalha para ouvir como ganhar.'),
     h('div',{class:'medalhas'},M.MEDALHAS.map(m=>{const tem=!!p.medalhas[m.id];return h('button',{type:'button',class:'medalha'+(tem?'':' ainda'),onclick:()=>dizer(tem?'Medalha '+m.nome+'! Você ganhou brincando.':m.nome+'. '+m.como,tem)},h('img',{src:'img/medalha-'+m.id+'.webp',alt:'',loading:'lazy'}),h('b',{class:'k'},UP(m.nome)),h('small',{},tem?'Ganhou em '+dataBR(p.medalhas[m.id]):m.como))}))];
 }
 function secDescobertas(r){
   const ds=r.perfil.descobertas||[];
-  return [h('h2',{class:'k'},'MINHAS DESCOBERTAS'),h('p',{class:'dica'},'O que você aprendeu brincando. Toque para ouvir.'),
+  return [titulo('MINHAS DESCOBERTAS','pensando'),h('p',{class:'dica'},'O que você aprendeu brincando. Toque para ouvir.'),
     ds.length?h('ul',{class:'diario'},ds.map(d=>{const m=M.mundo(d.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa),onclick:()=>M.falar(d.texto)},h('span',{class:'bola'},IMG('descobertas')),h('span',{},h('b',{},UP(d.texto)),h('small',{},m.nome+' · '+dataBR(d.em))))})):vazio('Ainda não tem descobertas. Brinque nos mundos e elas aparecem aqui!')];
 }
 function secFavoritas(r){
   const fs=r.perfil.favoritas||[];
-  return [h('h2',{class:'k'},'MINHAS FAVORITAS'),h('p',{class:'dica'},'Nas brincadeiras, toque no coração para guardar aqui.'),
+  return [titulo('MINHAS FAVORITAS','bracos-abertos'),h('p',{class:'dica'},'Nas brincadeiras, toque no coração para guardar aqui.'),
     fs.length?h('ul',{class:'diario'},fs.map(f=>{const m=M.mundo(f.mundo)||{nome:'',mapa:''};return h('li',{style:'--c:'+corMapa(m.mapa)},h('a',{href:f.url},h('span',{class:'bola'},IMG('favoritas')),h('span',{},h('b',{},UP(f.titulo)),h('small',{},m.nome))))})):vazio('Você ainda não guardou favoritas. Procure o coração nas brincadeiras!')];
 }
 function certificadoEl(r){
@@ -491,24 +501,23 @@ function secCertificado(r){
   const imprimir=()=>{let pr=document.querySelector('.cert-print');if(pr)pr.remove();pr=h('div',{class:'cert-print'});const c2=certificadoEl(r);pr.append(c2);app.append(pr);ajustaNome(c2);
     const fim=()=>{pr.remove();removeEventListener('afterprint',fim)};addEventListener('afterprint',fim);
     Promise.all([...pr.querySelectorAll('img')].map(i=>i.complete?1:new Promise(ok=>{i.onload=i.onerror=ok}))).then(()=>window.print())};
-  return [h('h2',{class:'k'},'MEU CERTIFICADO'),h('p',{class:'dica'},'Peça a um adulto para imprimir ou guardar em PDF (folha A4 deitada).'),caixa,
+  return [titulo('MEU CERTIFICADO','joinha'),h('p',{class:'dica'},'Peça a um adulto para imprimir ou guardar em PDF (folha A4 deitada).'),caixa,
     h('div',{class:'cert-bts'},h('button',{type:'button',class:'grande',onclick:imprimir},h('span',{class:'k'},'IMPRIMIR')))];
 }
+/* título da página com a criança numa pose (a mesma roupa que ela escolheu) */
+function titulo(t,pose){const r=M.resumo(),av=(r.perfil&&r.perfil.avatar)||M.avatarPadrao();return h('div',{class:'titulo-cri'},h('h2',{class:'k'},t),h('span',{class:'cri-pose','aria-hidden':'true'},svg(M.avatarSVG(av,{pose}))))}
 function vazio(txt){return h('div',{class:'vazio-msg'},lumiImg('pensando'),h('span',{},txt))}
 
 /* ---------- MEU PERSONAGEM ---------- */
 function telaPersonagem(r){
-  const O=M.AVATAR_OPCOES,N=M.AVATAR_NOMES;let av=Object.assign(M.avatarPadrao(),r.perfil.avatar||{});
+  const O=M.AVATAR_OPCOES;let av=Object.assign(M.avatarPadrao(),r.perfil.avatar||{});av.figura=M.avatarFigura(av).id;
   const prev=h('div',{class:'previa'});const pinta=()=>{prev.innerHTML=M.avatarSVG(av,{rotulo:'Seu personagem'})};pinta();
-  const linha=(titulo,chave,valores,desenho,fala)=>h('div',{},h('h3',{class:'k'},titulo),h('div',{class:'linha',role:'group','aria-label':titulo},valores.map(v=>{const b=h('button',{type:'button',class:'esc','aria-pressed':String(av[chave]===v),'aria-label':fala(v)},desenho(v));b.addEventListener('click',()=>{av[chave]=v;pinta();b.parentNode.querySelectorAll('.esc').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');M.falar(fala(v))});return b})));
+  const linha=(titulo,chave,valores,desenho,fala,depois)=>h('div',{},h('h3',{class:'k'},titulo),h('div',{class:'linha',role:'group','aria-label':titulo},valores.map(v=>{const b=h('button',{type:'button',class:chave==='figura'?'esc fig':'esc','aria-pressed':String(av[chave]===v),'aria-label':fala(v)},desenho(v));b.addEventListener('click',()=>{av[chave]=v;if(depois)depois();pinta();b.parentNode.querySelectorAll('.esc').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');M.falar(fala(v))});return b})));
   const mini=(o)=>svg(M.avatarSVG(Object.assign({},av,o),{rosto:true}));
+  const caixaRoupa=h('div',{});const linhaRoupa=()=>{const rs=M.avatarRoupas(av.figura);caixaRoupa.replaceChildren(linha('COR DA ROUPA','roupa',rs.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+rs[i].cor}),i=>'Camiseta '+rs[i].nome.toLowerCase()))};linhaRoupa();
   const ed=h('div',{class:'editor'},prev,h('div',{class:'opcoes'},
-    linha('COR DA PELE','pele',O.pele.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+O.pele[i][0]}),()=>'Esta cor'),
-    linha('CABELO','cabelo',O.cabelo,v=>mini({cabelo:v,enfeite:'nada'}),v=>N.cabelo[v]),
-    linha('COR DO CABELO','corCabelo',O.corCabelo.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+O.corCabelo[i][0]}),()=>'Esta cor'),
-    linha('OLHOS','olhos',O.olhos,v=>mini({olhos:v,enfeite:'nada'}),v=>N.olhos[v]),
-    linha('ROUPA','roupa',O.roupa.map((_,i)=>i),i=>h('span',{class:'cor',style:'background:'+O.roupa[i][0]}),()=>'Esta roupa'),
-    linha('ENFEITE','enfeite',O.enfeite,v=>svg(M.avatarSVG(Object.assign({},av,{enfeite:v}),{busto:true})),v=>N.enfeite[v]),
+    linha('PERSONAGEM','figura',O.figura,v=>mini({figura:v,roupa:0}),v=>M.avatarFigura({figura:v}).nome,()=>{av.roupa=0;linhaRoupa()}),
+    caixaRoupa,
     h('button',{type:'button',class:'grande pronto',onclick:()=>{M.salvarPerfil(r.nome,p=>{p.avatar=av});aba='mundos';render();dizer('Que lindo! Seu personagem ficou pronto.',true)}},h('span',{class:'k'},'PRONTO, FICOU LINDO!'))));
   app.replaceChildren(h('div',{class:'livro'},h('div',{class:'capa'},h('div',{class:'paginas',style:'grid-template-columns:1fr'},h('div',{class:'dir'},h('section',{class:'secao'},h('h2',{class:'k'},'MEU PERSONAGEM'),h('p',{class:'dica'},'Escolha como você quer ser no Mundo Encantado.'),ed))))));
 }
@@ -516,7 +525,7 @@ function telaPersonagem(r){
 /* ---------- comemoração ---------- */
 function comemorar(m){
   if(document.querySelector('.festa'))return;
-  const f=h('div',{class:'festa',onclick:()=>f.remove()},h('div',{class:'cx',role:'dialog','aria-label':'Medalha nova'},h('img',{class:'med',src:'img/medalha-'+m.id+'.webp',alt:''}),LUMI_NOVA?h('img',{class:'lumi-festa',src:Lumi.imagem('comemorando'),alt:''}):null,h('h2',{class:'k'},'MEDALHA NOVA!'),h('p',{class:'k'},UP(m.nome)),h('button',{type:'button',class:'grande'},h('span',{class:'k'},'OBA!'))));
+  const f=h('div',{class:'festa',onclick:()=>f.remove()},h('div',{class:'cx',role:'dialog','aria-label':'Medalha nova'},h('img',{class:'med',src:'img/medalha-'+m.id+'.webp',alt:''}),(()=>{const pf=M.resumo().perfil;return h('span',{class:'cri-festa','aria-hidden':'true'},svg(M.avatarSVG((pf&&pf.avatar)||M.avatarPadrao(),{pose:'pulando'})))})(),LUMI_NOVA?h('img',{class:'lumi-festa',src:Lumi.imagem('comemorando'),alt:''}):null,h('h2',{class:'k'},'MEDALHA NOVA!'),h('p',{class:'k'},UP(m.nome)),h('button',{type:'button',class:'grande'},h('span',{class:'k'},'OBA!'))));
   document.body.append(f);dizer('Você ganhou a medalha '+m.nome+'!',true);
 }
 addEventListener('mundo:mudou',e=>{if(e.detail.tipo==='fora'||e.detail.tipo==='ajustes'){pintaSom();if(e.detail.tipo==='fora')render()}});

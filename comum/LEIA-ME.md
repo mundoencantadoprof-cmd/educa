@@ -95,3 +95,10 @@ Cada mundo pode ter um carimbo próprio (SVG ou WebP redondo, fundo transparente
 - Não guarde nada fora do aparelho, nem nome nem foto.
 - Passaporte: `/passaporte/` (avatar, mundos visitados, estrelas, álbum, medalhas, descobertas,
   favoritas, continuar de onde parei, certificado).
+
+## 8. A criança (personagem) nos mundos
+As crianças são ilustrações (menino e menina) em `comum/criancas/`, com 10 poses em `comum/criancas/poses/`
+(bracos-abertos, acenando, apontando, voando, pulando, joinha, pensando, livro, estrela, apresentando).
+Para mostrar a criança que está brincando, com a cor de roupa que ela escolheu:
+`Mundo.avatarSVG(Mundo.resumo().perfil.avatar, {pose:'pulando'})` (devolve o texto de um SVG).
+Sem `pose`: a figura principal; `{busto:true}` ou `{rosto:true}` para recortes.
