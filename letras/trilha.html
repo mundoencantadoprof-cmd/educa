@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Trilha do Meu Nome: 13 brincadeiras com as letras do nome para crianças de 4 a 6 anos. Brincando com as Letras, Coleção Mundo Encantado.">
+<meta name="description" content="Trilha do Meu Nome: 13 brincadeiras com as letras do nome para crianças de 4 e 5 anos. Brincando com as Letras, Coleção Mundo Encantado.">
 <meta name="author" content="Profa. Dra. Sandra Medina Benini">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232490D6'/%3E%3Ctext x='50' y='74' font-family='Arial Rounded MT Bold,Arial,sans-serif' font-weight='700' font-size='70' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}[hidden]{display:none!important}img{max-width:100%}
@@ -1706,7 +1706,7 @@ function renderProf(){
         'As peças de letras mudam de cor a cada rodada, para que a criança compare o formato da letra, e não a cor.','O som da letra é sempre mostrado dentro de uma palavra conhecida e da sua primeira sílaba (BO de bola), porque nessa idade a criança percebe melhor sílabas e começos de palavras do que sons isolados. No Alfabeto ilustrado, cada letra traz uma nota para o adulto com o som que ela representa.',
         'Nenhuma atividade exige ler ou escrever de modo convencional. Na Educação Infantil, a BNCC organiza o trabalho pelas interações e pela brincadeira, e o contato com a escrita parte da curiosidade da criança.',
         'A tela é um apoio de poucos minutos. As 20 fichas trazem as mesmas propostas com corpo, material e roda de conversa.',
-        'As palavras do alfabeto vêm do cotidiano de crianças de 4 a 6 anos. K, W e Y aparecem no painel porque estão em nomes próprios, mas ficam fora dos jogos de som inicial.'].map(t=>el('li',{},t))))))}
+        'As palavras do alfabeto vêm do cotidiano de crianças de 4 e 5 anos. K, W e Y aparecem no painel porque estão em nomes próprios, mas ficam fora dos jogos de som inicial.'].map(t=>el('li',{},t))))))}
   if(tab==='fichas'){
     const fl=el('div',{class:'filters'},el('span',{},'Campo:'));
     [['','Todos'],...Object.keys(CAMPOS).map(k=>[k,CAMPOS[k][0]])].forEach(([k,t])=>fl.append(el('button',{type:'button','aria-pressed':fCampo===k,onclick:()=>{fCampo=k;renderProf()}},t)));
