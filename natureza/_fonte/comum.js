@@ -122,7 +122,7 @@ const CASA=`<svg class="bgs" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid
 /* ---------- níveis: Pré I (4 anos) e Pré II (5 anos) ---------- */
 const MB=window.Mundo||null;   /* base comum dos mundos (/comum/mundo.js): progresso, passaporte e nível */
 const NIV=()=>{try{if(MB)return MB.pre2()?2:1}catch(e){}return store.get('nivel',1)===2?2:1};
-const setNIV=n=>{store.set('nivel',n);try{if(MB)MB.ajustar({nivel:n===2?'pre2':'pre1'})}catch(e){}};
+const setNIV=n=>{store.set('nivel',n);try{if(MB)MB.ajustar({nivel:n===2?'pre2':'pre1'})}catch(e){}try{const c=document.getElementById('btnNivel');if(c)c.replaceChildren(el('span',{class:'adult'},'Nível: '),el('b',{},n===1?'Pré I':'Pré II'))}catch(e){}};
 const porNivel=(a,b)=>NIV()===1?a:b;
 {const b=el('button',{class:'chip nivel',id:'btnNivel',type:'button',title:'Trocar o nível'});const upd=()=>{b.replaceChildren(el('span',{class:'adult'},'Nível: '),el('b',{},NIV()===1?'Pré I':'Pré II'))};upd();
  b.onclick=()=>{setNIV(NIV()===1?2:1);upd();sfx.tap();speak(NIV()===1?'Nível Pré um, para quatro anos.':'Nível Pré dois, para cinco anos.');if(view==='game'&&cur)openGame(cur.g.id)};
