@@ -127,13 +127,14 @@ A.peixe=(x,y,s,c,d)=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="
 A.passarinho=(x,y,s,c,d)=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="toca" data-toca="passarinho"><g class="tq saltita" style="animation-delay:-${d||0}s">${A.sombra(0,1,10,2.6)}<path d="M-2 0v-5M3 0v-5" stroke="#E08A00" stroke-width="1.6" stroke-linecap="round"/><path d="M-12 -12c0-8 6-12 12-12c8 0 12 6 12 12c0 6-6 8-12 8c-6 0-12-2-12-8z" fill="${c}" stroke="#1F5F96" stroke-width="1.4"/><path d="M-12 -12l-8-4 2 7z" fill="${c}" stroke="#1F5F96" stroke-width="1.2" stroke-linejoin="round"/><path d="M-4 -10c4 6 10 4 12 0" fill="#fff" opacity=".85"/><path d="M-6 -16c4-4 8-4 10 0" stroke="#1F5F96" stroke-width="1.2" fill="none"/><circle cx="5" cy="-18" r="1.8" fill="#2A2238"/><circle cx="5.6" cy="-18.6" r=".6" fill="#fff"/><path d="M11 -16l6 2-6 2z" fill="#FFB52E" stroke="#E08A00" stroke-width=".8"/></g></g></g>`;
 
 /* ---------- placa de madeira com o nome ---------- */
-A.placa=(x,y,txt,o={})=>{const w=Math.max(150,txt.length*10.4+40),h=38;return `<g transform="translate(${x} ${y})" class="placa">${A.sombra(-8,6,w/2,6,.7)}
-<path d="M${-w/2+18} 4v-${h+6}M${w/2-18} 4v-${h+6}" stroke="#8A5A2B" stroke-width="6" stroke-linecap="round"/>
-<g transform="translate(0 ${-h-2})"><path d="M${-w/2} 4c0-10 0-18 4-${h-4}c${w/2-4}-4 ${w-8}-4 ${w-8} 0c4 10 4 20 4 ${h-4}c-${w/2}-4 ${-w} 4 ${-w} 4z" fill="url(#gMadeiraClara)" stroke="#9A6234" stroke-width="2.4" stroke-linejoin="round" transform="translate(0 ${-h/2+8})"/>
-<path d="M${-w/2+10} ${-h/2+6}q${w/2} -4 ${w-20} 0M${-w/2+14} ${h/2-12}q${w/2} 3 ${w-30} 0" stroke="#C99558" stroke-width="1.2" fill="none" opacity=".8"/>
-<circle cx="${-w/2+10}" cy="${-h/2+10}" r="2.2" fill="#8A5A2B"/><circle cx="${w/2-10}" cy="${-h/2+10}" r="2.2" fill="#8A5A2B"/>
-<text x="0" y="6" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="19" fill="#5A3414">${txt}</text>
-${o.pronto?`<g class="jogar-placa" transform="translate(${w/2-6} ${-h/2-2})"><circle r="17" fill="#3FA535" stroke="#2B7A24" stroke-width="2.4"/><path d="M-5 -8l13 8-13 8z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g>`:''}
+A.placa=(x,y,txt,o={})=>{const w=Math.max(150,txt.length*11.2+44),h=40,x0=-w/2;return `<g transform="translate(${x} ${y})" class="placa">${A.sombra(-6,4,w*.45,6,.7)}
+<path d="M${x0+20} 4v-${h+10}M${-x0-20} 4v-${h+10}" stroke="#7A4A22" stroke-width="7" stroke-linecap="round"/><path d="M${x0+19} 2v-${h+8}M${-x0-21} 2v-${h+8}" stroke="#A86A3C" stroke-width="2.4" stroke-linecap="round"/>
+<g transform="translate(0 ${-h-14})"><path d="M${x0+6} 0q-6 0-6 6v${h-12}q0 6 6 6h${w-12}q6 0 6-6v-${h-12}q0-6-6-6z" fill="url(#gMadeiraClara)" stroke="#9A6234" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M${x0+12} 9q${w/2-10} -3 ${w-24} 1M${x0+16} ${h-9}q${w/2-12} 3 ${w-32} -1" stroke="#C99558" stroke-width="1.3" fill="none" opacity=".8"/>
+<path d="M${x0+8} 3h${w-16}" stroke="#FFF1D2" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<circle cx="${x0+11}" cy="${h/2}" r="2.4" fill="#7A4A22"/><circle cx="${-x0-11}" cy="${h/2}" r="2.4" fill="#7A4A22"/>
+<text x="0" y="${h/2+7}" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="20" fill="#5A3414">${txt}</text>
+${o.pronto?`<g transform="translate(${-x0+4} ${h/2})"><g class="jogar-placa"><circle r="18" fill="#3FA535" stroke="#2B7A24" stroke-width="2.6"/><path d="M-5 -8l13 8-13 8z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g></g>`:''}
 </g></g>`;};
 
 /* ---------- faixa de obra (mundo que ainda não abriu) ---------- */

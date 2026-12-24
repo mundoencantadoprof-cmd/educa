@@ -98,3 +98,12 @@ Não usar: emojis como ilustração; ícones genéricos como elemento principal;
 ## 10. Componentes reutilizáveis
 
 Ficam em prototipo/arte.js (no repositório educa): funções que devolvem SVG, como nuvem(), arvore(), pinheiro(), arbusto(), flor(), cogumelo(), pedra(), cerca(), ponte(), borboleta(), joaninha(), coelho(), passarinho(), balao(), sombra(), placa(), obra() (faixa de construção) e lumi(). Os mundos novos devem usar essas mesmas peças.
+
+## 11. Como as ilustrações são produzidas (técnica híbrida)
+
+- Cenários grandes, construções e mascotes dentro das cenas: ilustração gerada no Canva (generate-image), sem textos, letras ou números dentro da imagem. Depois: remove-background (fundo transparente), colocar sozinha numa página quadrada (create-design) e exportar em PNG transparente 1600 px (export-design). Salvar em WebP (qualidade 85 a 90) em `<mundo>/img/`.
+- Prompt base para manter o mesmo estúdio: "Children's picture-book illustration, 2.5D cartoon style, slightly elevated three-quarter view, soft natural morning light from the upper right, gentle contact shadows, rounded organic shapes, cheerful harmonious colors, high detail, professional educational game asset. [descrição]. No letters, no text, no numbers anywhere. Isolated on a plain white background, the whole scene visible, centered."
+- Letras, números e tudo que precisa ser exato: SVG ou HTML por cima da imagem (ex.: cabines 1 a 10 da roda-gigante, blocos A B C do castelo).
+- Partes que se mexem sozinhas (roda girando, flores com rosto piscando, Lumi): SVG autoral em grupos separados.
+- Cada imagem é um arquivo separado: dá para trocar qualquer ilustração sem mexer no código.
+- Peças SVG prontas: prototipo/arte.js. Exemplo de ilustração: prototipo/img/castelo-letras.webp. Rascunho da Lumi: prototipo/lumi-rascunho.svg (branch claude/project-thread-tywbin).
