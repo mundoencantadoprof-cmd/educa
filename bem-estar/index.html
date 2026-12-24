@@ -596,13 +596,18 @@ html.me-calmo .pic,html.me-calmo .simg,html.me-calmo .p-stage .casa img{animatio
 <script src="/comum/mundo.js"></script>
 <script src="/comum/ajustes.js"></script>
 <script src="figuras.js"></script>
+<script src="img/fig/lista.js"></script>
 <script>
 (function(){
 'use strict';
 const $=s=>document.querySelector(s);
 const FIG=window.FIG||{};
 const strip=e=>e.replace(/\uFE0F/g,'');
-function fig(e,cls){const k=strip(e);const src=FIG[k];cls=cls?' '+cls:'';
+const ILU=new Set((window.ILU||[]).map(strip));
+const cod=k=>[...k].map(c=>c.codePointAt(0).toString(16)).join('-');
+function fig(e,cls){const k=strip(e);cls=cls?' '+cls:'';
+  if(ILU.has(k))return `<img class="fig ilu${cls}" src="img/fig/${cod(k)}.webp" alt="" draggable="false">`;
+  const src=FIG[k];
   return src?`<img class="fig${cls}" src="${src}" alt="" draggable="false">`:`<span class="fig${cls}" aria-hidden="true">${e}</span>`;}
 function hydrate(root){(root||document).querySelectorAll('[data-e]:not(.pc):not(.mc)').forEach(el=>{if(!el.dataset.done){el.innerHTML=fig(el.dataset.e);el.dataset.done=1;}});}
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
