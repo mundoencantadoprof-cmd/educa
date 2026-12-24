@@ -11,6 +11,9 @@ window.ME_CONFIG = {
     messagingSenderId: '582126300761',
     appId: '1:582126300761:web:bd075d574b4e8d5e410b48'
   },
+  // venda: false = site em teste: todas as trilhas abertas, sem cadeado e sem loja/carrinho/Pix.
+  //        true  = volta a vender (cadeados nas trilhas e loja no portal).
+  venda: false,
   funcoes: null,          // ex.: 'https://southamerica-east1-mundo-encantado-77c43.cloudfunctions.net'
   admins: ['mundo.encantado.prof@gmail.com']
 };

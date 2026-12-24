@@ -15,7 +15,9 @@
   function preco() { return Date.now() <= PROMO_ATE ? 'R$ 9,95' : 'R$ 19,90'; }
   var SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
 
-  function liberado() { try { return localStorage.getItem(CHAVE) === '1'; } catch (e) { return false; } }
+  // Com venda desligada no /config.js (venda: false), tudo fica aberto, sem cadeado.
+  var VENDA = !(window.ME_CONFIG && window.ME_CONFIG.venda === false);
+  function liberado() { if (!VENDA) return true; try { return localStorage.getItem(CHAVE) === '1'; } catch (e) { return false; } }
   function marcarLiberado() {
     try { localStorage.setItem(CHAVE, '1'); } catch (e) {}
     document.documentElement.classList.add('alf-premium');
