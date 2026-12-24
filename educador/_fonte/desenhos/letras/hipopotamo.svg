@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="100" cy="150" rx="64" ry="42" fill="#A99BD6"/>
+<ellipse cx="62" cy="184" rx="18" ry="10" fill="#A99BD6"/><ellipse cx="138" cy="184" rx="18" ry="10" fill="#A99BD6"/>
+<path d="M54 182 L54 188 M62 183 L62 190 M70 182 L70 188 M130 182 L130 188 M138 183 L138 190 M146 182 L146 188" fill="none" stroke-width="2.5"/>
+<circle cx="62" cy="40" r="13" fill="#A99BD6"/><circle cx="62" cy="40" r="6" fill="#F48AA8" stroke-width="3"/>
+<circle cx="138" cy="40" r="13" fill="#A99BD6"/><circle cx="138" cy="40" r="6" fill="#F48AA8" stroke-width="3"/>
+<ellipse cx="100" cy="74" rx="46" ry="38" fill="#A99BD6"/>
+<ellipse cx="100" cy="116" rx="60" ry="36" fill="#CDB5F0"/>
+<path class="sombra" d="M50 128 C70 150 130 150 150 128 C140 146 60 146 50 128Z" fill="#1B2A5E" opacity="0.15" stroke="none"/>
+<ellipse class="tinta" cx="82" cy="66" rx="8" ry="10" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="79.2" cy="62" rx="3.04" ry="3.04" fill="#fff" stroke="none" transform="rotate(0 79.2 62)"/><ellipse class="brilho" cx="84.4" cy="69.5" rx="1.44" ry="1.44" fill="#fff" stroke="none" transform="rotate(0 84.4 69.5)"/><ellipse class="tinta" cx="118" cy="66" rx="8" ry="10" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="115.2" cy="62" rx="3.04" ry="3.04" fill="#fff" stroke="none" transform="rotate(0 115.2 62)"/><ellipse class="brilho" cx="120.4" cy="69.5" rx="1.44" ry="1.44" fill="#fff" stroke="none" transform="rotate(0 120.4 69.5)"/>
+<ellipse class="tinta" cx="86" cy="104" rx="4" ry="5.5" fill="#1B2A5E"/><ellipse class="tinta" cx="114" cy="104" rx="4" ry="5.5" fill="#1B2A5E"/>
+<path class="tinta" d="M70 124 Q100 142 130 124" fill="none" stroke="#1B2A5E" stroke-width="3.5"/>
+<rect x="86" y="129" width="10" height="10" rx="2" fill="#fff" stroke-width="3"/><rect x="104" y="129" width="10" height="10" rx="2" fill="#fff" stroke-width="3"/>
+<ellipse class="sombra" cx="58" cy="118" rx="9" ry="6" fill="#EE4F7B" opacity=".45" stroke="none"/><ellipse class="sombra" cx="142" cy="118" rx="9" ry="6" fill="#EE4F7B" opacity=".45" stroke="none"/>
+<ellipse class="brilho" cx="74" cy="46" rx="4" ry="8" fill="#fff" stroke="none" transform="rotate(-30 74 46)"/><ellipse class="brilho" cx="64" cy="98" rx="3" ry="6" fill="#fff" stroke="none" transform="rotate(-30 64 98)"/>
+</g>
+</svg>

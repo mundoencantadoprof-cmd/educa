@@ -1,0 +1,1523 @@
+{
+ "sequencias": [
+  {
+   "id": "nome-e-identidade",
+   "titulo": "Meu nome, minha família, minha escola",
+   "trilhas": [
+    "trilha",
+    "familia",
+    "escola"
+   ],
+   "duracao": "3 semanas",
+   "publico": "Pré I e Pré II",
+   "apresentacao": "O nome próprio é a primeira palavra que a criança quer ler e escrever, porque fala de quem ela é. Nesta sequência, o nome sai do crachá e se encontra com outras palavras muito queridas: as da família e as da escola. As crianças reconhecem o próprio nome, percebem a primeira letra, comparam nomes de colegas e de familiares e descobrem que a escrita está por toda a sala, nas etiquetas, na chamada e no calendário. Tudo acontece em roda, em jogos e em produções coletivas, com respeito às diferentes formas de família que existem na turma.",
+   "perguntaDisparadora": "Por que cada pessoa tem um nome, e como a gente sabe que está escrito o nosso?",
+   "objetivos": [
+    "EI03EF09",
+    "EI03EO02",
+    "EI03EO03",
+    "EI03ET05",
+    "EI03ET06",
+    "EI03EF07",
+    "EI03EO06"
+   ],
+   "campos": [
+    "EF",
+    "EO",
+    "ET",
+    "TS"
+   ],
+   "etapas": [
+    {
+     "titulo": "A história do meu nome",
+     "descricao": "Roda de conversa sobre o próprio nome: quem escolheu, se tem apelido, se alguém da família tem nome parecido. A professora traz o seu crachá e conta a história do seu nome primeiro, para dar o exemplo.",
+     "preI": "Conversa curta, com o crachá com foto na mão de cada criança. Basta dizer o nome e mostrar o crachá. A família pode mandar a história por áudio ou bilhete, e a professora conta para a turma.",
+     "preII": "Cada criança conta a história do seu nome trazida de casa. A professora registra no cartaz algumas frases ditadas pelas crianças (a professora como escriba).",
+     "materiais": [
+      "Crachás com nome em letra bastão maiúscula (com foto para o Pré I)",
+      "Cartaz grande",
+      "Canetões"
+     ]
+    },
+    {
+     "titulo": "Chamada com crachás",
+     "descricao": "A chamada vira um momento diário de leitura: as crianças procuram o próprio crachá e o colocam no quadro de presença (Ficha 16 da trilha Meu Nome). No fim da semana, conversem sobre quem veio e quem faltou.",
+     "preI": "Poucos crachás na mesa de cada vez (cinco ou seis), todos com foto. A criança acha o seu e a professora lê os nomes junto com o grupo.",
+     "preII": "Crachás sem foto. Um ajudante do dia entrega os crachás dos colegas, lendo os nomes com apoio da letra inicial.",
+     "materiais": [
+      "Crachás",
+      "Quadro de presença (painel de bolsos ou fita adesiva)"
+     ]
+    },
+    {
+     "titulo": "A primeira letra",
+     "descricao": "As crianças descobrem a letra inicial do próprio nome e a dos amigos, e formam grupos de nomes que começam igual (Fichas 1 e 2 da trilha Meu Nome). Montem um cartaz com as iniciais da turma.",
+     "preI": "Cada criança passa o dedo sobre a primeira letra do seu crachá e procura uma letra móvel igual. Trabalhe com poucos nomes por vez.",
+     "preII": "Agrupem todos os nomes pelas iniciais e descubram qual letra tem mais nomes, contando juntos. Comparem nomes que começam igual, mas terminam diferente.",
+     "materiais": [
+      "Crachás",
+      "Letras móveis",
+      "Cartaz de colunas"
+     ]
+    },
+    {
+     "titulo": "Palavras da família",
+     "descricao": "Conversa e jogo com as palavras da família (MÃE, PAI, VOVÓ, VOVÔ, TIA, IRMÃO, BEBÊ), respeitando as famílias diferentes da turma (Fichas 1, 4 e 5 da trilha Minha Família). As crianças relacionam palavra falada, figura e palavra escrita.",
+     "preI": "Três ou quatro palavras com figura. A criança aponta a figura falada e observa a palavra embaixo.",
+     "preII": "A criança descobre a primeira letra das palavras da família, compara palavras parecidas (VOVÓ e VOVÔ, MÃE e MÃO) e monta palavras com letras móveis olhando o modelo (Ficha 9 da trilha Minha Família).",
+     "materiais": [
+      "Cartões com figura e palavra",
+      "Letras móveis",
+      "Fotos ou desenhos trazidos de casa"
+     ]
+    },
+    {
+     "titulo": "A escrita na sala",
+     "descricao": "A turma faz um passeio pela sala procurando o que está escrito e cola etiquetas nos objetos: PORTA, MESA, LIVROS, BRINQUEDOS (Ficha 5 da trilha Minha Escola). Conversem sobre para que servem essas palavras.",
+     "preI": "Etiquetas já prontas, com desenho e palavra. A criança cola a etiqueta no objeto certo com ajuda.",
+     "preII": "Etiquetas só com a palavra. A criança usa a primeira letra como pista para descobrir onde colar e confere com o colega.",
+     "materiais": [
+      "Etiquetas de papel",
+      "Fita adesiva",
+      "Canetões"
+     ]
+    },
+    {
+     "titulo": "Textos da escola",
+     "descricao": "A turma conhece o calendário, a lista do lanche e o cartaz de combinados como textos que servem para alguma coisa (Fichas 11, 12 e 13 da trilha Minha Escola). Construam juntos o cartaz de combinados.",
+     "preI": "Os combinados são poucos (três ou quatro), com desenho ao lado. A criança aponta o combinado quando a professora lê.",
+     "preII": "As crianças ditam os combinados, a professora escreve, e a turma localiza palavras conhecidas no cartaz. No calendário, descobrem que dia vem antes e depois.",
+     "materiais": [
+      "Papel pardo",
+      "Canetões",
+      "Calendário da turma"
+     ]
+    },
+    {
+     "titulo": "Álbum da turma",
+     "descricao": "Cada criança faz uma página do álbum com o seu desenho, o seu nome e o nome das pessoas importantes da sua família (Ficha 15 da trilha Minha Família). A página traz também um desenho da escola.",
+     "preI": "A criança desenha e escreve o nome com o crachá como modelo, do seu jeito. Os outros nomes são escritos pela professora, à vista da criança.",
+     "preII": "A criança escreve o próprio nome sem modelo, se quiser, e tenta escrever nomes da família por escrita espontânea. A professora escreve embaixo, sem apagar a escrita da criança.",
+     "materiais": [
+      "Folhas grossas",
+      "Lápis de cor, giz de cera",
+      "Crachás",
+      "Fotos (opcional)"
+     ]
+    }
+   ],
+   "produtoFinal": "Álbum da turma, com uma página por criança (nome, família e escola), apresentado às famílias em uma roda de leitura.",
+   "avaliacao": [
+    "Reconhece o próprio nome entre outros, com ou sem foto.",
+    "Identifica a primeira letra do próprio nome e encontra nomes de colegas que começam igual.",
+    "Relaciona palavras da família e da escola com as figuras e os objetos correspondentes.",
+    "Participa das rodas contando sobre si e escutando os colegas com respeito.",
+    "Registra o próprio nome e outras palavras do seu jeito (escrita espontânea), mostrando suas hipóteses sobre a escrita."
+   ],
+   "familia": "Pedir que a família conte à criança a história do nome dela (quem escolheu, por que) e mande a história por bilhete, áudio ou desenho. Em casa, a criança pode procurar a primeira letra do seu nome em embalagens, calendários e revistas."
+  },
+  {
+   "id": "do-jardim-a-feira",
+   "titulo": "Do jardim à feira: palavras que a gente vê, ouve e come",
+   "trilhas": [
+    "bichos",
+    "comidas"
+   ],
+   "duracao": "3 semanas",
+   "publico": "Pré I e Pré II",
+   "apresentacao": "Bichos e comidas fazem parte do dia a dia de toda criança e rendem muitas palavras para brincar. Nesta sequência, a turma observa os bichos do jardim, investiga de onde vêm os alimentos e brinca com os sons das palavras: o comecinho igual, os pedacinhos e as rimas. Em seguida, conhece textos de verdade, como a ficha do bicho, a lista da feira, o rótulo e a receita, e termina cozinhando uma salada de frutas a partir de uma receita escrita pela turma.",
+   "perguntaDisparadora": "Quem mora no jardim da escola e de onde vem a comida que a gente come?",
+   "objetivos": [
+    "EI03ET03",
+    "EI03EF02",
+    "EI03EF07",
+    "EI03EF09",
+    "EI03ET05",
+    "EI03CG04",
+    "EI03TS03"
+   ],
+   "campos": [
+    "ET",
+    "EF",
+    "CG",
+    "TS"
+   ],
+   "etapas": [
+    {
+     "titulo": "Exploradores do jardim",
+     "descricao": "Passeio pelo pátio ou jardim com lupas para observar bichos pequenos, sem tocá-los nem retirá-los do lugar. De volta à sala, a turma conversa sobre o que viu e a professora faz a lista dos bichos encontrados (Ficha 1 da trilha Bichos do Jardim).",
+     "preI": "Observação guiada, com a professora apontando e nomeando. Cada criança conta um bicho que viu, apontando o desenho no cartaz.",
+     "preII": "As crianças registram em desenho o que viram e ajudam a ditar a lista. Comparam: qual bicho era maior, qual tinha asas, qual estava no chão.",
+     "materiais": [
+      "Lupas",
+      "Prancheta e folhas",
+      "Cartaz para a lista"
+     ]
+    },
+    {
+     "titulo": "O comecinho das palavras",
+     "descricao": "Brincadeiras de ouvido com os nomes dos bichos e das comidas: quem começa igual? (Fichas 4 e 5 da trilha Bichos do Jardim; Ficha 5 da trilha Da Feira para Casa). As crianças falam devagar e prestam atenção ao som do começo.",
+     "preI": "Duas figuras por vez: qual começa igual a SAPO? Use a primeira letra só depois da escuta, com a palavra escrita embaixo da figura.",
+     "preII": "Três ou quatro figuras, com uma intrusa. As crianças inventam outras palavras que começam igual e separam figuras em cestas pela primeira letra.",
+     "materiais": [
+      "Figuras de bichos e comidas",
+      "Cestas ou caixas com letras",
+      "Letras móveis"
+     ]
+    },
+    {
+     "titulo": "Pedacinhos e rimas",
+     "descricao": "Com palmas, pulos e batidas, as crianças separam as palavras em pedacinhos (BOR-BO-LE-TA, BA-NA-NA) e brincam de achar rimas (TOMATE e ABACATE) (Ficha 7 da trilha Bichos do Jardim; Fichas 8 e 9 da trilha Da Feira para Casa).",
+     "preI": "Palavras curtas e conhecidas, uma palma por pedacinho, todos juntos. Rimas em pares prontos para a criança ouvir e repetir.",
+     "preII": "Comparação de palavras pelo número de pedacinhos (qual tem mais palmas?). Escolha da rima entre três figuras e invenção de rimas novas.",
+     "materiais": [
+      "Figuras",
+      "Tambor ou chocalho (opcional)",
+      "Folhas de papel para pular (opcional)"
+     ]
+    },
+    {
+     "titulo": "Da feira para a sala",
+     "descricao": "A turma monta uma feirinha de faz de conta com frutas, legumes e embalagens. As barracas ganham plaquinhas com os nomes, e as crianças usam uma lista para fazer compras (Fichas 2 e 6 da trilha Da Feira para Casa).",
+     "preI": "A lista tem três itens, cada um com desenho e palavra. A criança pega os itens com ajuda de um colega.",
+     "preII": "A lista tem só palavras, e a criança usa a primeira letra como pista. As crianças podem escrever a própria lista do seu jeito.",
+     "materiais": [
+      "Frutas e legumes de verdade ou de brinquedo",
+      "Embalagens limpas",
+      "Plaquinhas",
+      "Sacolas"
+     ]
+    },
+    {
+     "titulo": "Rótulos e fichas",
+     "descricao": "Leitura de rótulos de embalagens e montagem de fichas sobre bichos: nome, onde mora, o que come (Ficha 10 da trilha Da Feira para Casa; Ficha 12 da trilha Bichos do Jardim). As crianças descobrem que a escrita informa.",
+     "preI": "A criança separa embalagens pelo desenho e pela cor e depois a professora mostra onde está escrito o nome do produto.",
+     "preII": "A criança procura o pote certo pelo rótulo, inclusive entre dois que começam com a mesma letra, e completa a ficha do bicho com desenho e escrita espontânea.",
+     "materiais": [
+      "Embalagens limpas",
+      "Fichas impressas ou desenhadas",
+      "Lápis de cor"
+     ]
+    },
+    {
+     "titulo": "Montando palavras",
+     "descricao": "As crianças montam nomes de bichos e comidas com letras móveis, olhando o modelo (Ficha 9 da trilha Bichos do Jardim; Ficha 11 da trilha Da Feira para Casa) e traçam letras na bandeja de farinha ou areia (Ficha 12 da trilha Da Feira para Casa).",
+     "preI": "Palavras de três ou quatro letras (OVO, SAPO, BOLO), com as letras exatas e o modelo ao lado.",
+     "preII": "Palavras maiores (ABELHA, BANANA) e letras a mais. A criança confere letra por letra com o modelo e diz o que mudou quando troca uma letra.",
+     "materiais": [
+      "Letras móveis",
+      "Bandejas com farinha ou areia",
+      "Cartões-modelo"
+     ]
+    },
+    {
+     "titulo": "Receita da salada de frutas",
+     "descricao": "A turma lê uma receita simples, separa os ingredientes, combina a ordem do modo de fazer e prepara uma salada de frutas, com cuidados de higiene: lavar as mãos e as frutas (Ficha 13 da trilha Da Feira para Casa). Confira restrições alimentares e alergias com as famílias antes.",
+     "preI": "A receita tem desenho em cada linha. A criança ajuda a lavar e misturar; corte feito pelo adulto.",
+     "preII": "A turma dita a receita para a professora escrever, ordena as etapas em cartões e confere os ingredientes na lista antes de começar.",
+     "materiais": [
+      "Frutas",
+      "Tigela e colher",
+      "Cartaz da receita",
+      "Cartões das etapas"
+     ]
+    }
+   ],
+   "produtoFinal": "Livro de receitas e bichos da turma: a receita da salada de frutas escrita coletivamente e fichas de bichos do jardim feitas pelas crianças.",
+   "avaliacao": [
+    "Percebe quando duas palavras começam com o mesmo som.",
+    "Separa oralmente palavras em pedacinhos, com apoio de palmas ou gestos.",
+    "Reconhece listas, rótulos e receitas como textos que servem para alguma coisa.",
+    "Monta palavras com letras móveis comparando com o modelo.",
+    "Participa dos cuidados de higiene na hora de preparar e comer alimentos."
+   ],
+   "familia": "Convidar a família a levar a criança à feira, ao mercado ou à cozinha e a ler junto a lista de compras ou um rótulo. A criança pode trazer para a escola uma embalagem limpa com uma palavra que ela reconhece."
+  },
+  {
+   "id": "cantar-brincar-dizer",
+   "titulo": "Cantar, brincar e dizer: cantigas, parlendas e brincadeiras",
+   "trilhas": [
+    "brincar",
+    "roda",
+    "parlendas"
+   ],
+   "duracao": "4 semanas",
+   "publico": "Pré I e Pré II",
+   "apresentacao": "Cantigas de roda e parlendas são textos que as crianças sabem de cor e, por isso, são ótimos para começar a ler: a criança já sabe o que está escrito e pode procurar onde. Nesta sequência, a turma resgata brincadeiras tradicionais e cantigas populares de domínio público, como “Ciranda, cirandinha”, “Corre cutia”, “Galinha choca” e “Uni, duni, tê”, brinca com rimas e ritmos, acompanha os textos escritos com o dedo e, no fim, inventa a sua própria parlenda. As famílias são convidadas a ensinar as brincadeiras do seu tempo.",
+   "perguntaDisparadora": "Que brincadeiras e cantigas as pessoas da nossa família brincavam quando eram crianças?",
+   "objetivos": [
+    "EI03EF02",
+    "EI03EF07",
+    "EI03EF03",
+    "EI03EF09",
+    "EI03CG03",
+    "EI03TS01",
+    "EI03EO06"
+   ],
+   "campos": [
+    "EF",
+    "CG",
+    "TS",
+    "EO"
+   ],
+   "etapas": [
+    {
+     "titulo": "Brincadeiras de antigamente",
+     "descricao": "Roda de conversa sobre brincadeiras preferidas e pesquisa com as famílias sobre brincadeiras do tempo delas. A professora escreve no cartaz o nome das brincadeiras citadas (Ficha 16 da trilha Brincadeira Preferida).",
+     "preI": "Cada criança mostra a sua brincadeira preferida com um gesto e a turma adivinha. A professora escreve o nome e desenha ao lado.",
+     "preII": "As crianças contam o que descobriram em casa e votam, sem disputa, em três brincadeiras para brincar na semana. Contam os votos juntos.",
+     "materiais": [
+      "Cartaz",
+      "Canetões",
+      "Bilhete de pesquisa para as famílias"
+     ]
+    },
+    {
+     "titulo": "Roda de cantigas",
+     "descricao": "A turma canta e brinca cantigas de roda de domínio público, como “Ciranda, cirandinha”, “A canoa virou” e “Pirulito que bate bate”. Depois, acompanha os sons com chocalhos e tambores feitos com sucata (Fichas 2 e 13 da trilha Cantigas de Roda).",
+     "preI": "Uma cantiga por dia, muitas vezes, com gestos simples. Os instrumentos marcam o ritmo com a professora.",
+     "preII": "As crianças sugerem gestos novos e mudam o jeito de cantar: forte e fraco, rápido e devagar, grosso e fino.",
+     "materiais": [
+      "Instrumentos de sucata (garrafas com grãos, latas)",
+      "Espaço livre para a roda"
+     ]
+    },
+    {
+     "titulo": "Parlendas de corpo e de escolher",
+     "descricao": "As crianças aprendem parlendas como “Dedo mindinho”, “Uni, duni, tê” e “Corre cutia” e usam essas parlendas para escolher quem começa uma brincadeira (Fichas 4 e 6 da trilha Parlendas).",
+     "preI": "Parlendas curtas, ditas devagar, com toque nos dedos e no corpo. A professora conduz a escolha.",
+     "preII": "As crianças conduzem a escolha com “Uni, duni, tê” e, ao final, procuram o crachá do colega escolhido.",
+     "materiais": [
+      "Crachás",
+      "Cartaz com a parlenda"
+     ]
+    },
+    {
+     "titulo": "Rimas e trocas engraçadas",
+     "descricao": "Brincadeiras de completar a rima (“Corre cutia, na casa da...”), de achar o par que rima e de descobrir a palavra trocada (Fichas 7 e 9 da trilha Parlendas; Ficha 8 da trilha Cantigas de Roda).",
+     "preI": "A professora para antes da última palavra e todos completam juntos. Rimas com apoio de figuras.",
+     "preII": "As crianças julgam se duas palavras rimam e inventam trocas engraçadas para os colegas descobrirem.",
+     "materiais": [
+      "Figuras de pares que rimam",
+      "Cartaz com a parlenda"
+     ]
+    },
+    {
+     "titulo": "Lendo o que sei de cor",
+     "descricao": "A cantiga ou parlenda aparece escrita em letra bastão, em cartaz. As crianças acompanham com o dedo, da esquerda para a direita e de cima para baixo, e procuram palavras conhecidas (Fichas 13 e 14 da trilha Parlendas; Ficha 13 da trilha Cantigas de Roda).",
+     "preI": "A professora aponta enquanto todos cantam. A criança procura uma palavra só, com a pista da primeira letra e da figura.",
+     "preII": "A criança procura palavras pedidas, inclusive palavras que se repetem ou começam com a mesma letra, e explica como achou.",
+     "materiais": [
+      "Cartazes com cantigas e parlendas",
+      "Apontador (varinha ou régua)",
+      "Fichas com palavras"
+     ]
+    },
+    {
+     "titulo": "Cantiga embaralhada",
+     "descricao": "Os versos de uma cantiga conhecida são escritos em tiras e embaralhados. A turma canta e coloca as tiras na ordem (Ficha 14 da trilha Cantigas de Roda).",
+     "preI": "Duas tiras por vez, com desenho no começo de cada verso. A turma decide junto qual vem primeiro.",
+     "preII": "Quatro tiras, sem desenho. Em pequenos grupos, as crianças ordenam e conferem cantando.",
+     "materiais": [
+      "Tiras de papel com os versos",
+      "Fita adesiva"
+     ]
+    },
+    {
+     "titulo": "A nossa parlenda",
+     "descricao": "A partir de um modelo, a turma inventa uma parlenda trocando o bicho e a comida, e a professora escreve (Ficha 16 da trilha Parlendas). As crianças ilustram e assinam.",
+     "preI": "A turma inventa uma parlenda coletiva e cada criança faz um desenho para ela.",
+     "preII": "Em duplas, as crianças inventam versões e ditam para a professora. Cada dupla assina com o próprio nome.",
+     "materiais": [
+      "Papel grande",
+      "Lápis de cor",
+      "Canetões"
+     ]
+    }
+   ],
+   "produtoFinal": "Caderno de cantigas e parlendas da turma, com as parlendas inventadas, e uma tarde de brincadeiras tradicionais com as famílias.",
+   "avaliacao": [
+    "Recita parlendas e canta cantigas com ritmo e gestos.",
+    "Completa e identifica rimas em textos conhecidos.",
+    "Acompanha com o dedo um texto que sabe de cor, ajustando a fala ao escrito.",
+    "Localiza palavras conhecidas em cartazes de cantigas e parlendas.",
+    "Participa da criação coletiva de versos e reconhece a sua autoria."
+   ],
+   "familia": "Bilhete convidando cada família a ensinar uma brincadeira, cantiga ou parlenda do seu tempo de criança, registrada por desenho, áudio ou bilhete. Algumas famílias podem vir à escola para brincar com a turma."
+  },
+  {
+   "id": "era-uma-vez-uma-festa",
+   "titulo": "Era uma vez uma festa: contos, convites e cartões",
+   "trilhas": [
+    "contos",
+    "festa"
+   ],
+   "duracao": "3 semanas",
+   "publico": "Pré I e Pré II",
+   "apresentacao": "Contos tradicionais encantam porque têm começo, meio e fim que as crianças aprendem a reconhecer. Nesta sequência, a turma escuta e reconta “Os Três Porquinhos”, “Chapeuzinho Vermelho” e “Cachinhos Dourados”, lê títulos, placas e etiquetas ligados às histórias e, por fim, organiza uma festa dos contos. Para a festa, as crianças conhecem o convite e o cartão como textos que servem para chamar e para homenagear alguém, e produzem os seus. Nenhuma criança precisa celebrar aniversário: a festa é da turma e das histórias.",
+   "perguntaDisparadora": "Se os personagens dos contos fossem convidados para uma festa na nossa sala, como a gente faria para chamá-los?",
+   "objetivos": [
+    "EI03EF04",
+    "EI03EF05",
+    "EI03EF08",
+    "EI03EF07",
+    "EI03EF09",
+    "EI03TS02",
+    "EI03CG03"
+   ],
+   "campos": [
+    "EF",
+    "TS",
+    "CG",
+    "EO"
+   ],
+   "etapas": [
+    {
+     "titulo": "Era uma vez...",
+     "descricao": "Leitura dos contos tradicionais em voz alta, um por vez, mostrando as ilustrações. Conversa sobre como os contos começam e terminam (Ficha 3 da trilha Contos).",
+     "preI": "Um conto por dia, com fantoches ou figuras. Perguntas simples: quem aparece? o que aconteceu?",
+     "preII": "As crianças comparam os contos: em qual há um lobo? em qual há uma casa? Reconhecem as expressões ERA UMA VEZ e FIM escritas.",
+     "materiais": [
+      "Livros de contos tradicionais",
+      "Fantoches ou figuras em palitos"
+     ]
+    },
+    {
+     "titulo": "Quem disse?",
+     "descricao": "Brincadeira com as falas marcantes dos personagens: a professora diz a fala e as crianças descobrem quem falou (Ficha 2 da trilha Contos). Depois, as crianças dramatizam as falas com vozes e gestos.",
+     "preI": "Duas opções de personagem, com figura. As crianças imitam o personagem com o corpo.",
+     "preII": "Três opções. As crianças criam falas novas para os personagens e os colegas adivinham.",
+     "materiais": [
+      "Figuras dos personagens",
+      "Tecidos e chapéus para dramatização"
+     ]
+    },
+    {
+     "titulo": "Placas, títulos e etiquetas",
+     "descricao": "As crianças leem as placas das casas dos porquinhos (PALHA, MADEIRA, TIJOLO), as etiquetas de Cachinhos Dourados (PAPAI, MAMÃE, BEBÊ) e os títulos nas capas dos livros (Fichas 4, 6 e 10 da trilha Contos).",
+     "preI": "Duas placas por vez, com desenho. A professora lê e a criança aponta.",
+     "preII": "Placas e títulos sem desenho, com dois que começam com a mesma letra. A criança explica como descobriu.",
+     "materiais": [
+      "Placas de papel",
+      "Capas de livros",
+      "Etiquetas"
+     ]
+    },
+    {
+     "titulo": "Recontando a história",
+     "descricao": "A turma reconta um conto na ordem dos acontecimentos, com cartões de cenas, e a professora registra o reconto ditado (Ficha 14 da trilha Contos).",
+     "preI": "Três cartões de cenas para ordenar em grupo. O reconto é oral, com ajuda da professora.",
+     "preII": "Cinco ou seis cartões. A turma dita o reconto e a professora escreve, relendo para conferir se ficou como queriam.",
+     "materiais": [
+      "Cartões de cenas",
+      "Papel grande",
+      "Canetões"
+     ]
+    },
+    {
+     "titulo": "E se...?",
+     "descricao": "A turma imagina outras versões: e se o lobo fosse bonzinho? e se Cachinhos convidasse os ursos para uma festa? (Ficha 15 da trilha Contos). As ideias viram o enredo da festa dos contos.",
+     "preI": "Uma pergunta por vez, com duas opções desenhadas para escolher.",
+     "preII": "As crianças criam a sua própria pergunta “E se...?” e planejam juntas uma pequena encenação.",
+     "materiais": [
+      "Cartaz",
+      "Figuras dos personagens"
+     ]
+    },
+    {
+     "titulo": "Convites da festa dos contos",
+     "descricao": "A turma conhece um convite de verdade (de quem, quando, onde) e produz convites para os personagens e para outra turma da escola (Fichas 1 e 13 da trilha Festa de Aniversário).",
+     "preI": "Convite coletivo ditado à professora. Cada criança assina com o nome do seu jeito, usando o crachá como modelo.",
+     "preII": "Cada criança escreve um convite do seu jeito (escrita espontânea), com as informações combinadas no modelo coletivo.",
+     "materiais": [
+      "Modelo de convite",
+      "Papel colorido",
+      "Envelopes"
+     ]
+    },
+    {
+     "titulo": "A festa dos contos",
+     "descricao": "Festa com a encenação criada pela turma, enfeites com letras e cartões de agradecimento para os convidados (Ficha 14 da trilha Festa de Aniversário).",
+     "preI": "As crianças enfeitam a sala com bandeirinhas de letras e participam da encenação com gestos e falas curtas.",
+     "preII": "As crianças fazem cartões para os convidados, assinam e apresentam a versão nova do conto.",
+     "materiais": [
+      "Bandeirinhas",
+      "Fantasias simples",
+      "Papel para cartões"
+     ]
+    }
+   ],
+   "produtoFinal": "Festa dos contos com encenação de uma versão inventada pela turma, convites e cartões produzidos pelas crianças.",
+   "avaliacao": [
+    "Reconta contos conhecidos respeitando a sequência dos fatos.",
+    "Reconhece expressões típicas dos contos, como ERA UMA VEZ e FIM.",
+    "Usa a primeira letra e o contexto para ler placas, títulos e etiquetas.",
+    "Reconhece o convite e o cartão como textos com uma função e participa da sua produção.",
+    "Cria e expressa ideias para novas versões das histórias."
+   ],
+   "familia": "Pedir que a família conte à criança um conto que conheça, do jeito dela, e que a criança reconte em casa um dos contos ouvidos na escola, usando figuras ou brinquedos."
+  }
+ ],
+ "planos": {
+  "pre1": [
+   {
+    "trilha": "trilha",
+    "titulo": "Onde começa o meu nome?",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EF09",
+     "EI03EO02",
+     "EI03EO03"
+    ],
+    "objetivoDoDia": "Reconhecer o próprio crachá e a primeira letra do próprio nome.",
+    "materiais": [
+     "Crachás com nome em letra bastão maiúscula e foto",
+     "Letras móveis",
+     "Caixa ou cesta"
+    ],
+    "acolhida": "Em roda, cante uma cantiga de nomes (por exemplo, trocando o nome da criança em “Ciranda, cirandinha”) e mostre o seu crachá: “Este é o meu nome. Ele começa com esta letra.”",
+    "desenvolvimento": [
+     "Espalhe os crachás no centro da roda, cinco ou seis de cada vez, e peça que cada criança encontre o seu.",
+     "Peça que cada uma passe o dedo sobre a primeira letra do nome, dizendo: “O meu nome começa aqui.”",
+     "Coloque letras móveis numa cesta. Cada criança procura uma letra igual à primeira do seu nome e a coloca sobre o crachá (Ficha 1 da trilha Meu Nome).",
+     "Pergunte: “Alguém tem a mesma letra que você?” e junte as crianças que têm a mesma inicial.",
+     "Guardem os crachás no quadro de presença, cada criança colocando o seu."
+    ],
+    "naTela": "No jogo da Ficha 1 da trilha Meu Nome (A primeira letra do meu nome), projete ou mostre o tablet para a turma e deixe cada criança tocar na sua inicial. Use poucas rodadas, com a professora ao lado, e volte para os materiais concretos em seguida.",
+    "fechamento": "Cada criança mostra o seu crachá e diz a sua letra; a turma repete junto. Conte que amanhã vão descobrir as letras dos amigos.",
+    "variacao": "Mais apoio: mantenha a foto no crachá e ofereça só duas letras para escolher. Mais desafio: a criança procura também a última letra do nome ou encontra o crachá de um colega.",
+    "observar": [
+     "Localiza o próprio crachá com a ajuda da foto? E sem ela?",
+     "Aponta a primeira letra do lado certo do nome?",
+     "Encontra a letra móvel igual à inicial?"
+    ]
+   },
+   {
+    "trilha": "familia",
+    "titulo": "Quem faz parte da família?",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EO06",
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "objetivoDoDia": "Falar sobre as pessoas da família e relacionar figura, palavra falada e palavra escrita.",
+    "materiais": [
+     "Figuras de pessoas diversas (avós, crianças, bebê, adultos) e bichos de estimação",
+     "Cartões com as palavras MÃE, PAI, VOVÓ, VOVÔ, BEBÊ, TIA",
+     "Fotos ou desenhos trazidos de casa (opcional)"
+    ],
+    "acolhida": "Em roda, conte quem mora na sua casa ou quem cuida de você. Explique que cada família é de um jeito e que todas são importantes.",
+    "desenvolvimento": [
+     "Convide as crianças a contar quem mora com elas ou quem cuida delas, sem obrigar ninguém a falar.",
+     "Mostre as figuras e monte com a turma uma família no chão; depois, monte outra bem diferente (Ficha 1 da trilha Minha Família).",
+     "Apresente três cartões com palavras e figuras (MÃE, VOVÓ, BEBÊ). Leia apontando e peça que a criança mostre a figura falada (Ficha 3 da trilha Minha Família).",
+     "Coloque o cartão com a palavra embaixo de cada figura e leiam juntos.",
+     "Deixe as crianças desenharem uma pessoa da família, e a professora escreve o nome dela embaixo, à vista da criança."
+    ],
+    "naTela": "Use o jogo da Ficha 3 da trilha Minha Família (Quem é quem?): a voz diz uma palavra e a criança toca na personagem. Faça em duplas, uma criança toca e a outra confere se a palavra que apareceu é a que ouviram.",
+    "fechamento": "Exponha os desenhos num varal. Cada criança mostra o seu e diz quem desenhou; a professora lê o nome escrito.",
+    "variacao": "Mais apoio: trabalhe com duas palavras por vez e figuras bem diferentes entre si. Mais desafio: a criança diz com que letra começa a palavra MÃE e procura outra palavra que começa igual.",
+    "observar": [
+     "Fala sobre a própria família com segurança?",
+     "Respeita famílias diferentes da sua?",
+     "Relaciona a palavra falada à figura correta?"
+    ]
+   },
+   {
+    "trilha": "escola",
+    "titulo": "Hora da chamada",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EO03",
+     "EI03EF03",
+     "EI03ET07"
+    ],
+    "objetivoDoDia": "Reconhecer o próprio nome e o de alguns colegas na chamada e conhecer a sequência da rotina.",
+    "materiais": [
+     "Crachás com foto",
+     "Quadro “Quem veio hoje?”",
+     "Cartões da rotina (chegada, roda, lanche, parque, saída)"
+    ],
+    "acolhida": "Cante uma cantiga de bom-dia e pergunte: “Como a gente sabe quem veio hoje?”",
+    "desenvolvimento": [
+     "Mostre os crachás um a um, lendo o nome; a criança chamada levanta a mão e pega o seu (Ficha 3 da trilha Minha Escola).",
+     "Cada criança coloca o crachá no quadro de presença.",
+     "Contem juntos quantas crianças vieram, apontando cada crachá.",
+     "Apresente os cartões da rotina e montem a ordem do dia: primeiro a chegada, depois a roda, depois o lanche (Ficha 4 da trilha Minha Escola).",
+     "Pergunte: “O que vem depois do lanche?” e deixe as crianças apontarem."
+    ],
+    "naTela": "No jogo da Ficha 3 da trilha Minha Escola (Hora da chamada), a professora chama um nome e a criança procura o crachá entre três ou quatro. Combine com a turma que a última rodada é sempre o próprio nome de quem está jogando.",
+    "fechamento": "Releia os nomes do quadro de presença com a turma, apontando cada um, e lembre quem faltou com carinho: “Amanhã a gente espera vocês.”",
+    "variacao": "Mais apoio: use crachás com foto grande e chame poucos nomes de cada vez. Mais desafio: a criança encontra o crachá de um colega sem foto, usando a primeira letra.",
+    "observar": [
+     "Reconhece o próprio crachá entre outros?",
+     "Reconhece o nome de algum colega?",
+     "Diz o que vem antes e depois na rotina?"
+    ]
+   },
+   {
+    "trilha": "bichos",
+    "titulo": "Quem mora no jardim?",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03ET03",
+     "EI03EF01",
+     "EI03TS03"
+    ],
+    "objetivoDoDia": "Observar e nomear bichos do jardim e perceber os sons que eles fazem.",
+    "materiais": [
+     "Lupas (de plástico ou de papel)",
+     "Figuras de bichos com o nome escrito",
+     "Gravações ou imitação de sons de bichos"
+    ],
+    "acolhida": "Em roda, brinque de “Que som é esse?”: imite um bicho (zum zum, croac, cri cri) e as crianças adivinham.",
+    "desenvolvimento": [
+     "Leve a turma ao pátio ou jardim para procurar bichos pequenos com lupas, sem tocar e sem retirar do lugar.",
+     "De volta à sala, cada criança conta um bicho que viu ou que conhece.",
+     "Mostre as figuras com os nomes escritos e leia apontando; as crianças imitam o som de cada bicho (Ficha 2 da trilha Bichos do Jardim).",
+     "Cole as figuras num cartaz do jardim, junto com as palavras.",
+     "Faça uma adivinha simples (“Ando devagar e levo a casa nas costas”) e deixe as crianças descobrirem (Ficha 3 da trilha Bichos do Jardim)."
+    ],
+    "naTela": "Use o jogo da Ficha 1 da trilha Bichos do Jardim (Quem mora no jardim?): a voz pergunta onde está um bicho e, quando a criança acerta, ele ganha uma etiqueta com o nome. Chame a atenção para a etiqueta: “Olha, aqui está escrito SAPO.”",
+    "fechamento": "Cada criança escolhe um bicho do cartaz e faz o som dele; a professora lê o nome escrito.",
+    "variacao": "Mais apoio: mostre só três bichos e repita os sons muitas vezes. Mais desafio: a criança inventa uma adivinha para os colegas.",
+    "observar": [
+     "Nomeia os bichos que observou?",
+     "Relaciona o som ao bicho?",
+     "Demonstra cuidado com os bichos e as plantas do pátio?"
+    ]
+   },
+   {
+    "trilha": "comidas",
+    "titulo": "Na barraca da feira",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EF01",
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "objetivoDoDia": "Nomear frutas e legumes, relacionar cada comida ao seu nome escrito e separar por tipo.",
+    "materiais": [
+     "Frutas e legumes de verdade ou de brinquedo",
+     "Plaquinhas com os nomes (BANANA, MAÇÃ, OVO, CENOURA)",
+     "Duas cestas"
+    ],
+    "acolhida": "Pergunte: “Quem já foi a uma feira? O que tinha lá?” Mostre uma cesta com frutas e deixe as crianças tocarem e cheirarem.",
+    "desenvolvimento": [
+     "Nomeiem juntos cada fruta e legume da cesta.",
+     "Faça uma adivinha (“Sou amarela, comprida, e o macaco gosta de mim”) e deixe a turma descobrir (Ficha 3 da trilha Da Feira para Casa).",
+     "Mostre as plaquinhas com os nomes e coloque cada uma ao lado da comida, lendo em voz alta.",
+     "Montem duas barracas: frutas de um lado, legumes do outro, e as crianças ajudam a separar (Ficha 2 da trilha Da Feira para Casa).",
+     "Brinquem de comprar: a professora pede uma comida e a criança pega na barraca."
+    ],
+    "naTela": "No jogo da Ficha 2 da trilha Da Feira para Casa (Na barraca da feira), a voz pergunta onde está uma comida e ela ganha uma plaquinha com o nome. Depois do jogo, compare a plaquinha da tela com a plaquinha da barraca da sala.",
+    "fechamento": "Cada criança diz qual comida da feira mais gosta. Se possível, provem juntos uma fruta, depois de lavar as mãos.",
+    "variacao": "Mais apoio: use só três comidas, bem diferentes entre si. Mais desafio: a criança procura duas comidas que começam com a mesma letra.",
+    "observar": [
+     "Nomeia frutas e legumes conhecidos?",
+     "Separa as comidas por tipo?",
+     "Percebe que a plaquinha diz o nome da comida?"
+    ]
+   },
+   {
+    "trilha": "brincar",
+    "titulo": "No parquinho",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EF01",
+     "EI03EF09",
+     "EI03CG02"
+    ],
+    "objetivoDoDia": "Falar sobre brinquedos e brincadeiras e reconhecer o nome escrito de alguns brinquedos.",
+    "materiais": [
+     "Brinquedos (bola, corda, peteca, pipa)",
+     "Plaquinhas com os nomes dos brinquedos",
+     "Espaço do parque ou pátio"
+    ],
+    "acolhida": "Mostre uma caixa fechada com um brinquedo dentro e dê pistas para as crianças adivinharem (Ficha 3 da trilha Brincadeira Preferida).",
+    "desenvolvimento": [
+     "Tire os brinquedos da caixa um por um e nomeiem juntos.",
+     "Coloque uma plaquinha ao lado de cada brinquedo e leia apontando.",
+     "Vá ao pátio e brinque com dois desses brinquedos.",
+     "Na volta, a professora pede um brinquedo e a criança encontra a plaquinha com ajuda do desenho.",
+     "Cada criança conta qual foi a brincadeira de que mais gostou."
+    ],
+    "naTela": "No jogo da Ficha 2 da trilha Brincadeira Preferida (No parquinho), a voz pergunta onde está um brinquedo e ele ganha uma plaquinha. Deixe duas ou três crianças jogarem enquanto as outras ajudam a procurar dizendo “ali, perto do balanço”.",
+    "fechamento": "Guardem os brinquedos na caixa conferindo as plaquinhas: “BOLA está aqui? Está!”",
+    "variacao": "Mais apoio: três brinquedos e plaquinhas com desenho. Mais desafio: plaquinhas só com palavras, e a criança usa a primeira letra como pista.",
+    "observar": [
+     "Fala sobre as brincadeiras de que gosta?",
+     "Relaciona a plaquinha ao brinquedo?",
+     "Brinca respeitando a vez dos colegas?"
+    ]
+   },
+   {
+    "trilha": "roda",
+    "titulo": "Que som é esse?",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03TS03",
+     "EI03TS01",
+     "EI03EF09"
+    ],
+    "objetivoDoDia": "Escutar e reconhecer sons de instrumentos e conhecer o nome escrito de alguns deles.",
+    "materiais": [
+     "Instrumentos de sucata ou de verdade (chocalho, tambor, sino, apito)",
+     "Cartões com os nomes dos instrumentos",
+     "Pano para esconder"
+    ],
+    "acolhida": "Cantem uma cantiga de roda de domínio público, como “Ciranda, cirandinha”, girando em roda de mãos dadas.",
+    "desenvolvimento": [
+     "Apresente os instrumentos um por vez, deixando as crianças tocarem.",
+     "Esconda os instrumentos atrás do pano, toque um e peça que adivinhem qual é (Ficha 2 da trilha Cantigas de Roda).",
+     "Mostre o cartão com o nome do instrumento e leia apontando.",
+     "Cantem de novo a cantiga com os instrumentos, ora forte, ora fraco.",
+     "Coloque os cartões no chão e peça que cada criança devolva o instrumento ao lado do cartão certo, com ajuda do desenho."
+    ],
+    "naTela": "No jogo da Ficha 2 da trilha Cantigas de Roda (Que som é esse?), a criança ouve um instrumento e escolhe qual é; o nome aparece depois do toque. Peça silêncio antes de cada som, para a escuta ficar atenta.",
+    "fechamento": "Cada criança escolhe um instrumento para tocar enquanto a turma canta a cantiga uma última vez.",
+    "variacao": "Mais apoio: comece com dois sons bem diferentes (tambor e sino). Mais desafio: a criança diz se o som é forte ou fraco, longo ou curto.",
+    "observar": [
+     "Reconhece o instrumento pelo som?",
+     "Percebe a diferença entre forte e fraco?",
+     "Participa da roda cantando e se movimentando?"
+    ]
+   },
+   {
+    "trilha": "parlendas",
+    "titulo": "Corre, cutia!",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EF02",
+     "EI03EF01",
+     "EI03CG03"
+    ],
+    "objetivoDoDia": "Brincar com a parlenda “Corre cutia”, completando as rimas.",
+    "materiais": [
+     "Lenço ou pano pequeno",
+     "Cartaz com a parlenda em letra bastão",
+     "Figuras da cutia, da tia e do lenço"
+    ],
+    "acolhida": "Diga a parlenda “Corre cutia” devagar, batendo palmas no ritmo, e repita algumas vezes com a turma.",
+    "desenvolvimento": [
+     "Mostre as figuras da parlenda e monte a cena no chão, verso por verso (Ficha 2 da trilha Parlendas).",
+     "Fale de novo e pare antes da última palavra de cada verso para as crianças completarem (“na casa da...”).",
+     "Brinquem de “Corre cutia” em roda, com o lenço, no pátio.",
+     "De volta à sala, mostre o cartaz e leia apontando cada palavra.",
+     "Mostre onde está escrito CUTIA e TIA e peça que as crianças olhem o comecinho e o fim."
+    ],
+    "naTela": "Use o jogo da Ficha 1 da trilha Parlendas (Corre, cutia!): a criança escolhe o que a Cutia leva para a tia e segue o mapa até a casa dela. Conte a parlenda junto com a voz do jogo.",
+    "fechamento": "Digam a parlenda todos juntos, bem baixinho e depois bem alto.",
+    "variacao": "Mais apoio: diga só os dois primeiros versos e use gestos para cada palavra. Mais desafio: a criança troca a palavra final por outra que rima.",
+    "observar": [
+     "Recita trechos da parlenda?",
+     "Completa a rima no final do verso?",
+     "Brinca respeitando as regras e a vez dos colegas?"
+    ]
+   },
+   {
+    "trilha": "contos",
+    "titulo": "Quem disse?",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EF04",
+     "EI03EF08",
+     "EI03CG03"
+    ],
+    "objetivoDoDia": "Ouvir o conto “Os Três Porquinhos” e reconhecer as falas dos personagens.",
+    "materiais": [
+     "Livro ou figuras de “Os Três Porquinhos”",
+     "Fantoches ou figuras em palitos",
+     "Palha, gravetos e blocos de brinquedo"
+    ],
+    "acolhida": "Abra o livro e diga em tom de mistério: “Era uma vez...” Pergunte quem já conhece a história.",
+    "desenvolvimento": [
+     "Conte “Os Três Porquinhos” com os fantoches, mudando a voz de cada personagem.",
+     "Repita com a turma a fala do lobo: “Vou soprar, soprar...” (Ficha 2 da trilha Contos).",
+     "Mostre os materiais (palha, gravetos, blocos) e pergunte qual casa ficou de pé.",
+     "Brinque de “Quem disse?”: diga uma fala e as crianças apontam o personagem.",
+     "Encenem a história: algumas crianças são porquinhos, outras sopram como o lobo."
+    ],
+    "naTela": "No jogo da Ficha 2 da trilha Contos (Quem disse?), a criança ouve uma fala e escolhe entre três personagens. Peça que, antes de tocar, a criança imite a voz do personagem.",
+    "fechamento": "Mostre a palavra FIM na última página e conte que as histórias acabam assim.",
+    "variacao": "Mais apoio: só dois personagens e muita repetição. Mais desafio: a criança reconta um pedaço da história com os fantoches.",
+    "observar": [
+     "Escuta a história com atenção?",
+     "Reconhece os personagens pelas falas?",
+     "Participa da encenação com gestos e voz?"
+    ]
+   },
+   {
+    "trilha": "festa",
+    "titulo": "O convite chegou!",
+    "duracao": "40 minutos",
+    "objetivos": [
+     "EI03EF07",
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "objetivoDoDia": "Descobrir para que serve um convite e nomear coisas de uma festa.",
+    "materiais": [
+     "Um envelope com um convite grande feito pela professora",
+     "Figuras ou objetos de festa (balão, chapéu, vela)",
+     "Plaquinhas com os nomes"
+    ],
+    "acolhida": "Chegue com um envelope e pergunte: “O que será que tem aqui dentro? Quem manda cartas e convites?”",
+    "desenvolvimento": [
+     "Abra o envelope e leia o convite apontando: quem convida, para quê, quando e onde (Ficha 1 da trilha Festa de Aniversário).",
+     "Pergunte o que costuma ter numa festa e mostre os objetos.",
+     "Coloque uma plaquinha ao lado de cada objeto e leia com a turma.",
+     "Faça adivinhas sobre coisas da festa (Ficha 3 da trilha Festa de Aniversário).",
+     "Combine uma pequena festa da turma (não precisa ser aniversário de ninguém) para o fim da semana."
+    ],
+    "naTela": "No jogo da Ficha 2 da trilha Festa de Aniversário (No salão de festa), a voz pergunta onde está uma coisa e ela ganha uma plaquinha com o nome. Depois, procurem na sala as mesmas palavras nas plaquinhas de papel.",
+    "fechamento": "Releiam juntos o convite e guardem-no no mural da sala.",
+    "variacao": "Mais apoio: três objetos e plaquinhas com desenho. Mais desafio: a criança procura no convite onde está escrito FESTA.",
+    "observar": [
+     "Entende que o convite chama alguém para algum lugar?",
+     "Nomeia objetos da festa?",
+     "Relaciona a plaquinha ao objeto?"
+    ]
+   }
+  ],
+  "pre2": [
+   {
+    "trilha": "trilha",
+    "titulo": "Quantas letras tem o meu nome?",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF09",
+     "EI03ET07",
+     "EI03ET01",
+     "EI03EO03"
+    ],
+    "objetivoDoDia": "Montar o próprio nome com letras móveis e comparar nomes pela quantidade de letras.",
+    "materiais": [
+     "Crachás sem foto",
+     "Letras móveis",
+     "Tampinhas",
+     "Cartaz com colunas de 3, 4, 5, 6 letras ou mais"
+    ],
+    "acolhida": "Em roda, pergunte: “Qual nome da turma vocês acham que é o mais comprido? E o mais curto?” Ouça as hipóteses sem corrigir.",
+    "desenvolvimento": [
+     "Cada criança encontra o seu crachá e monta o nome com letras móveis, usando o crachá como modelo (Ficha 1 da trilha Meu Nome, sugestão de avançar).",
+     "Peça que coloque uma tampinha embaixo de cada letra e conte quantas são (Ficha 17 da trilha Meu Nome).",
+     "Empilhem as tampinhas e comparem as torres com um colega: quem tem mais? quem tem menos? têm o mesmo tanto?",
+     "Registrem no cartaz: cada criança cola o crachá na coluna da quantidade de letras do seu nome.",
+     "Conversem: o nome comprido é de uma criança maior? Ajude a perceber que o tamanho do nome não tem a ver com o tamanho da pessoa."
+    ],
+    "naTela": "No jogo da Ficha 6 da trilha Meu Nome (Caixa das letras), a criança tira uma letra e procura a igual; depois, procura um crachá que comece com ela. Proponha que, a cada letra sorteada, a dupla diga se essa letra está no próprio nome.",
+    "fechamento": "Leiam o cartaz juntos e descubram qual coluna tem mais nomes. Releia o seu próprio nome e conte as letras em voz alta.",
+    "variacao": "Mais apoio: a criança monta só as três primeiras letras do nome com o modelo ao lado. Mais desafio: a criança escreve o nome sem modelo e confere depois com o crachá.",
+    "observar": [
+     "Monta o nome na ordem certa, comparando com o modelo?",
+     "Conta as letras corretamente?",
+     "Compara quantidades usando mais, menos e igual?",
+     "Percebe que o tamanho da palavra não depende do tamanho de quem ela nomeia?"
+    ]
+   },
+   {
+    "trilha": "familia",
+    "titulo": "Montando palavras da família",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF09",
+     "EI03ET05",
+     "EI03ET01"
+    ],
+    "objetivoDoDia": "Montar palavras da família com letras móveis e comparar palavras parecidas.",
+    "materiais": [
+     "Cartões-modelo com PAI, MÃE, VOVÓ, VOVÔ, CASA",
+     "Letras móveis",
+     "Cartões com MÃE e MÃO, VOVÓ e VOVÔ"
+    ],
+    "acolhida": "Leia uma história curta sobre famílias diferentes, de domínio público ou escrita por você, e converse sobre quem cuida de cada criança (Ficha 16 da trilha Minha Família).",
+    "desenvolvimento": [
+     "Mostre o cartão MÃE e pergunte com que letra começa e quantas letras tem.",
+     "Em duplas, as crianças montam PAI, MÃE e CASA com letras móveis, olhando o modelo (Ficha 9 da trilha Minha Família).",
+     "Entregue letras a mais e desafie: “Sobrou alguma? Por quê?”",
+     "Mostre MÃE e MÃO lado a lado e pergunte o que é igual e o que muda (Ficha 11 da trilha Minha Família).",
+     "Cada criança escreve, do seu jeito, o nome de uma pessoa da família, e a professora escreve embaixo, sem apagar a escrita da criança."
+    ],
+    "naTela": "Use o jogo da Ficha 9 da trilha Minha Família (Monte a palavra). Na última rodada, com letras a mais, peça que a dupla explique em voz alta como decidiu quais letras usar.",
+    "fechamento": "Cada dupla mostra uma palavra montada e a turma confere com o modelo, letra por letra.",
+    "variacao": "Mais apoio: palavras de três letras e só as letras necessárias. Mais desafio: a criança monta a palavra sem olhar o modelo e confere depois.",
+    "observar": [
+     "Monta palavras na ordem do modelo?",
+     "Percebe a letra que muda entre palavras parecidas?",
+     "Escreve nomes da família do seu jeito, mostrando hipóteses sobre a escrita?"
+    ]
+   },
+   {
+    "trilha": "escola",
+    "titulo": "Combinados e calendário da turma",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF07",
+     "EI03EO07",
+     "EI03ET07",
+     "EI03EO04"
+    ],
+    "objetivoDoDia": "Produzir o cartaz de combinados com a professora como escriba e localizar palavras no calendário.",
+    "materiais": [
+     "Papel pardo",
+     "Canetões",
+     "Calendário da semana com os dias escritos",
+     "Cartões com os nomes dos dias"
+    ],
+    "acolhida": "Pergunte: “O que ajuda a gente a ficar bem juntos na sala?” e ouça as ideias. Lembre uma situação real e boa da semana.",
+    "desenvolvimento": [
+     "As crianças ditam os combinados e a professora escreve no cartaz, lendo em voz alta o que escreveu (Ficha 13 da trilha Minha Escola).",
+     "Peça que localizem palavras que se repetem no cartaz, como NÓS ou BRINQUEDOS.",
+     "Cada criança faz um desenho para ilustrar um combinado.",
+     "No calendário, mostre um cartão (TERÇA) e peça que encontrem a palavra igual. Depois, compare QUARTA e QUINTA (Ficha 11 da trilha Minha Escola).",
+     "Perguntem: que dia vem depois de terça? quantos dias de aula temos na semana?"
+    ],
+    "naTela": "No jogo da Ficha 11 da trilha Minha Escola (Calendário da turma), a criança acha o dia igual ao cartão e descobre o que vem depois. Use também o jogo da Ficha 13 (Combinados da turma) para conversar sobre o que fazer no lugar de uma atitude que machuca.",
+    "fechamento": "Assinem juntos o cartaz de combinados: cada criança escreve o próprio nome.",
+    "variacao": "Mais apoio: três combinados com desenho e só dois dias do calendário para comparar. Mais desafio: a criança encontra todas as palavras que começam com a mesma letra no cartaz.",
+    "observar": [
+     "Propõe combinados e escuta as ideias dos colegas?",
+     "Compara palavras parecidas e percebe a diferença?",
+     "Identifica o antes e o depois na sequência dos dias?"
+    ]
+   },
+   {
+    "trilha": "bichos",
+    "titulo": "Fila das formigas e ficha do bicho",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF09",
+     "EI03ET03",
+     "EI03EF07",
+     "EI03CG05"
+    ],
+    "objetivoDoDia": "Montar nomes de bichos com letras e completar uma ficha informativa.",
+    "materiais": [
+     "Cartões-modelo (SAPO, GRILO, ABELHA)",
+     "Letras móveis ou tampinhas com letras",
+     "Fichas do bicho (nome, onde mora, o que come)",
+     "Livros ou imagens sobre bichos"
+    ],
+    "acolhida": "Leia uma curiosidade sobre um bicho do jardim, usando um livro informativo, e pergunte: “Onde a gente pode descobrir mais sobre os bichos?”",
+    "desenvolvimento": [
+     "Mostre o cartão SAPO e conte as letras com a turma.",
+     "Em duplas, as crianças montam SAPO, GRILO e ABELHA em fila, como formiguinhas, comparando com o modelo (Ficha 9 da trilha Bichos do Jardim).",
+     "Dê letras a mais e pergunte quais não servem.",
+     "Em pequenos grupos, cada um escolhe um bicho e preenche a ficha com desenho e escrita espontânea: onde mora, o que come (Ficha 12 da trilha Bichos do Jardim).",
+     "Os grupos consultam livros e imagens para conferir as informações."
+    ],
+    "naTela": "No jogo da Ficha 10 da trilha Bichos do Jardim (A letra que voou), a criança compara a palavra completa com a que tem uma letra faltando. Peça que diga em voz alta qual letra voou e em que posição ela estava: começo, meio ou fim.",
+    "fechamento": "Cada grupo apresenta a sua ficha e as fichas viram um mural “Bichos do nosso jardim”.",
+    "variacao": "Mais apoio: palavras de quatro letras e ficha com opções de desenho para escolher. Mais desafio: a criança escreve o nome do bicho sem modelo e compara depois.",
+    "observar": [
+     "Monta a palavra na ordem do modelo?",
+     "Busca informações em livros e imagens?",
+     "Registra o que descobriu com desenho e escrita espontânea?"
+    ]
+   },
+   {
+    "trilha": "comidas",
+    "titulo": "Receita de salada de frutas",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF07",
+     "EI03CG04",
+     "EI03ET07",
+     "EI03EF09"
+    ],
+    "objetivoDoDia": "Conhecer a receita como texto que ensina a fazer e preparar uma salada de frutas seguindo a ordem.",
+    "materiais": [
+     "Cartaz com a receita (ingredientes e modo de fazer)",
+     "Frutas lavadas",
+     "Tigela, colher, potinhos",
+     "Cartões das etapas (lavar, cortar, misturar, comer)"
+    ],
+    "acolhida": "Mostre um livro de receitas ou uma receita escrita e pergunte: “Para que serve este texto? Como ele é organizado?” Confirme antes, com as famílias, alergias e restrições alimentares.",
+    "desenvolvimento": [
+     "Leia a receita apontando: primeiro os ingredientes, depois o modo de fazer (Ficha 13 da trilha Da Feira para Casa).",
+     "As crianças localizam o nome de cada fruta na lista e separam os ingredientes na mesa.",
+     "Em grupos, ordenam os cartões das etapas e explicam a ordem escolhida.",
+     "Todos lavam as mãos. A professora corta as frutas e as crianças misturam.",
+     "Enquanto comem, conversem: o que mudaria na receita da turma? A professora anota as ideias."
+    ],
+    "naTela": "No jogo da Ficha 13 da trilha Da Feira para Casa (Receita de salada de frutas), a criança coloca na tigela só as frutas da receita e ordena o modo de fazer. Compare a ordem da tela com a ordem que a turma usou na sala.",
+    "fechamento": "Releiam a receita e marquem com um sinal cada etapa cumprida.",
+    "variacao": "Mais apoio: receita com desenho em cada linha e três etapas. Mais desafio: a criança escreve, do seu jeito, a lista dos ingredientes para levar para casa.",
+    "observar": [
+     "Reconhece a receita como texto que ensina a fazer algo?",
+     "Localiza palavras da lista de ingredientes?",
+     "Segue a ordem das etapas e cuida da higiene?"
+    ]
+   },
+   {
+    "trilha": "brincar",
+    "titulo": "Bilhete para brincar",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF09",
+     "EI03EF01",
+     "EI03EF07",
+     "EI03EO03"
+    ],
+    "objetivoDoDia": "Escrever um bilhete com uma função: convidar um colega para brincar.",
+    "materiais": [
+     "Modelo de bilhete em cartaz",
+     "Papel e lápis",
+     "Crachás",
+     "Lista de brincadeiras da turma"
+    ],
+    "acolhida": "Mostre um bilhete escrito por você para a turma (“Vamos brincar de amarelinha no pátio?”) e pergunte o que ele diz e quem escreveu.",
+    "desenvolvimento": [
+     "Leia o bilhete apontando cada parte: para quem, o recado e quem assina.",
+     "Localizem juntos a palavra BRINCAR no bilhete e na lista de brincadeiras (Ficha 14 da trilha Brincadeira Preferida).",
+     "Cada criança escolhe um colega e uma brincadeira e escreve o bilhete do seu jeito, usando o crachá do colega e a lista como apoio.",
+     "A criança assina o bilhete com o próprio nome.",
+     "Entregam os bilhetes e, no pátio, brincam das brincadeiras convidadas."
+    ],
+    "naTela": "No jogo da Ficha 14 da trilha Brincadeira Preferida (Bilhete para brincar), a criança acha a palavra BRINCAR, escolhe um amigo e uma brincadeira e assina. Depois compare o bilhete pronto da tela com o bilhete escrito à mão.",
+    "fechamento": "Em roda, algumas crianças leem o bilhete que receberam, do seu jeito, e contam como foi a brincadeira.",
+    "variacao": "Mais apoio: bilhete com espaços para completar com o nome do colega e um desenho da brincadeira. Mais desafio: a criança escreve também onde e quando vão brincar.",
+    "observar": [
+     "Entende que o bilhete serve para mandar um recado?",
+     "Usa modelos (crachás, lista) para escrever?",
+     "Assina o próprio nome sem ajuda?"
+    ]
+   },
+   {
+    "trilha": "roda",
+    "titulo": "Cantiga embaralhada",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF07",
+     "EI03EF03",
+     "EI03EF02",
+     "EI03CG03"
+    ],
+    "objetivoDoDia": "Ordenar os versos de uma cantiga conhecida e localizar palavras no texto que sabe de cor.",
+    "materiais": [
+     "Cartaz com uma cantiga de domínio público (por exemplo, “Ciranda, cirandinha”)",
+     "Tiras com os versos",
+     "Apontador (varinha ou régua)"
+    ],
+    "acolhida": "Cantem a cantiga em roda, com gestos, duas ou três vezes.",
+    "desenvolvimento": [
+     "Mostre o cartaz e cantem apontando cada palavra.",
+     "Peça que localizem palavras pedidas, como CIRANDA e VOLTA, e que expliquem como encontraram (Ficha 13 da trilha Cantigas de Roda).",
+     "Em pequenos grupos, entregue as tiras embaralhadas e peça que montem a cantiga na ordem (Ficha 14 da trilha Cantigas de Roda).",
+     "Cada grupo canta apontando as tiras para conferir.",
+     "Proponha trocar uma palavra da cantiga por outra que rime, criando uma versão da turma."
+    ],
+    "naTela": "No jogo da Ficha 14 da trilha Cantigas de Roda (Cantiga embaralhada), a criança ouve a cantiga e toca nas tiras na ordem. Combine que, antes de tocar, a dupla canta baixinho o verso para conferir.",
+    "fechamento": "Cantem a versão inventada pela turma e escrevam no caderno de cantigas.",
+    "variacao": "Mais apoio: duas tiras com desenho no começo. Mais desafio: a criança ordena sozinha quatro tiras e encontra uma palavra que aparece duas vezes.",
+    "observar": [
+     "Ajusta o que canta ao que está escrito?",
+     "Usa pistas (primeira letra, tamanho da palavra) para localizar palavras?",
+     "Ordena os versos na sequência certa?"
+    ]
+   },
+   {
+    "trilha": "parlendas",
+    "titulo": "Invente uma parlenda",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF02",
+     "EI03EF09",
+     "EI03EF06"
+    ],
+    "objetivoDoDia": "Criar uma parlenda nova a partir de um modelo, brincando com rimas, e assinar como autor.",
+    "materiais": [
+     "Cartaz com o modelo “O gato na janela comeu pipoca com canela”",
+     "Figuras de bichos e comidas",
+     "Papel, lápis de cor, crachás"
+    ],
+    "acolhida": "Digam juntos parlendas conhecidas, como “Galinha choca” e “Hoje é domingo”, e perguntem quais palavras rimam.",
+    "desenvolvimento": [
+     "Leia o modelo apontando as palavras e destaque JANELA e CANELA: elas terminam igual.",
+     "Proponha trocar o bicho e a comida, mantendo a rima (Ficha 16 da trilha Parlendas).",
+     "Em duplas, as crianças escolhem figuras e inventam versões; a professora ajuda a achar rimas.",
+     "Cada dupla dita a parlenda e a professora escreve à vista, lendo em voz alta.",
+     "As crianças ilustram e assinam com o próprio nome."
+    ],
+    "naTela": "No jogo da Ficha 16 da trilha Parlendas (Invente uma parlenda), a criança escolhe o bicho e a comida, ouve a parlenda inventada e assina. Use o jogo antes das duplas, como modelo do que vão fazer.",
+    "fechamento": "Cada dupla recita a sua parlenda para a turma, e as parlendas vão para o caderno da turma.",
+    "variacao": "Mais apoio: a turma inventa uma parlenda coletiva, com figuras para escolher. Mais desafio: a dupla inventa dois versos e escreve, do seu jeito, a palavra que rima.",
+    "observar": [
+     "Percebe palavras que rimam?",
+     "Cria versos novos a partir do modelo?",
+     "Reconhece a própria autoria e assina o nome?"
+    ]
+   },
+   {
+    "trilha": "contos",
+    "titulo": "Meu conto",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF04",
+     "EI03EF05",
+     "EI03EF06",
+     "EI03EF09"
+    ],
+    "objetivoDoDia": "Recontar e transformar um conto tradicional, com a professora como escriba, e criar um livrinho.",
+    "materiais": [
+     "Cartões de cenas de “Chapeuzinho Vermelho” ou “Os Três Porquinhos”",
+     "Papel grande e canetões",
+     "Folhas dobradas em livrinho",
+     "Lápis de cor"
+    ],
+    "acolhida": "Mostre os cartões de cenas embaralhados e peça que a turma reconte a história, ordenando os cartões (Ficha 14 da trilha Contos).",
+    "desenvolvimento": [
+     "Pergunte: “E se o lobo fosse bonzinho? E se a Chapeuzinho levasse outra coisa?” (Ficha 15 da trilha Contos).",
+     "A turma escolhe uma ideia e dita uma nova versão. A professora escreve, relê e pergunta se ficou como queriam.",
+     "Destaque no texto ERA UMA VEZ e FIM e mostre onde começa e termina.",
+     "Cada criança faz o seu livrinho: escolhe personagem, lugar e um objeto mágico, desenha e escreve o título do seu jeito (Ficha 16 da trilha Contos).",
+     "A criança assina a capa com o próprio nome."
+    ],
+    "naTela": "No jogo da Ficha 16 da trilha Contos (Meu conto), a criança escolhe personagem, lugar e objeto mágico e assina como autora. Depois do jogo, ela conta oralmente a história que imaginou para um colega.",
+    "fechamento": "Monte uma estante dos livrinhos da turma. Algumas crianças contam o seu conto para o grupo.",
+    "variacao": "Mais apoio: o livrinho tem três páginas com começo, meio e fim já indicados por desenho. Mais desafio: a criança escreve uma frase em cada página por escrita espontânea.",
+    "observar": [
+     "Reconta respeitando a sequência dos fatos?",
+     "Propõe mudanças criativas na história?",
+     "Usa expressões dos contos, como era uma vez e fim?",
+     "Escreve o título e o nome do seu jeito?"
+    ]
+   },
+   {
+    "trilha": "festa",
+    "titulo": "Cartão de parabéns",
+    "duracao": "50 minutos",
+    "objetivos": [
+     "EI03EF07",
+     "EI03EF01",
+     "EI03TS02",
+     "EI03EF09"
+    ],
+    "objetivoDoDia": "Conhecer o convite e o cartão como textos com função e escrever um cartão para alguém.",
+    "materiais": [
+     "Convite e cartão de exemplo em cartaz",
+     "Papel colorido, lápis de cor, cola, recortes",
+     "Crachás"
+    ],
+    "acolhida": "Mostre o convite da festa e pergunte: “O que a gente precisa saber para ir a uma festa?” Depois mostre um cartão e pergunte para que ele serve.",
+    "desenvolvimento": [
+     "Leia o convite apontando: de quem é, quando e onde. Peça que localizem FESTA e SALÃO e comparem SALÃO e SÁBADO (Ficha 13 da trilha Festa de Aniversário).",
+     "Mostre o cartão e localizem a palavra PARABÉNS.",
+     "Cada criança escolhe para quem vai fazer o cartão: um colega, alguém da escola ou da família.",
+     "A criança decora o cartão e escreve a mensagem do seu jeito; a professora escreve embaixo quando a criança pedir (Ficha 14 da trilha Festa de Aniversário).",
+     "A criança assina com o próprio nome."
+    ],
+    "naTela": "Use o jogo da Ficha 14 da trilha Festa de Aniversário (Cartão de parabéns): a criança acha PARABÉNS, escolhe um desenho e assina. Depois, faça o cartão de papel para entregar de verdade.",
+    "fechamento": "As crianças entregam os cartões ou guardam num envelope para levar para casa, contando para quem escreveram.",
+    "variacao": "Mais apoio: cartão com a palavra PARABÉNS já escrita e espaço para desenho e assinatura. Mais desafio: a criança escreve também o nome de quem vai receber o cartão.",
+    "observar": [
+     "Diferencia o convite do cartão pela função?",
+     "Localiza palavras conhecidas nos textos?",
+     "Escreve para alguém com uma intenção clara?"
+    ]
+   }
+  ]
+ },
+ "adaptacoes": [
+  {
+   "publico": "TEA (autismo)",
+   "titulo": "Crianças com Transtorno do Espectro Autista",
+   "ideias": [
+    "Antecipe a rotina com um quadro visual (figuras da roda, do jogo, do lanche) e avise antes das mudanças: “Depois da roda, vamos para o tablet.”",
+    "Use comandos curtos, um de cada vez, com apoio de gesto ou figura: “Pegue o seu crachá.”",
+    "Aproveite os interesses da criança (um bicho, um personagem, números) para escolher as palavras e as letras trabalhadas.",
+    "Ofereça um cantinho mais calmo e a possibilidade de participar da roda de outro lugar ou por menos tempo; controle sons altos nas brincadeiras com instrumentos e, se preciso, ofereça protetor auricular.",
+    "Use letras móveis firmes, de cores contrastantes, e jogos com começo e fim claros, como a pescaria ou o bingo de letras.",
+    "Nas atividades em grupo, comece em dupla com um colega de confiança e aumente o grupo aos poucos.",
+    "Respeite outras formas de participar: apontar, entregar uma figura, usar o tablet ou uma prancha de comunicação.",
+    "Planeje junto com a família e com a professora do AEE (Atendimento Educacional Especializado), combinando estratégias que já funcionam em casa."
+   ]
+  },
+  {
+   "publico": "Deficiência visual e baixa visão",
+   "titulo": "Crianças cegas ou com baixa visão",
+   "ideias": [
+    "Faça letras e crachás táteis: letras recortadas em lixa, EVA ou papelão, contornadas com cola em relevo ou barbante.",
+    "Para crianças com baixa visão, use letras grandes, em letra bastão, com alto contraste (preto sobre amarelo ou branco), e boa iluminação, evitando reflexo na tela.",
+    "Descreva em voz alta o que aparece nos cartazes, nas figuras e na tela do jogo; aproveite os jogos com voz e as brincadeiras de escuta.",
+    "Ofereça objetos reais junto com as palavras (a bola, a fruta, o chocalho) para a criança explorar com as mãos.",
+    "Trace letras com o corpo, na areia, na farinha ou sobre um caminho de fita com relevo no chão.",
+    "Apresente o Braille como mais uma forma de escrita para toda a turma, com o apoio da professora do AEE.",
+    "Organize a sala sempre do mesmo jeito e avise quando algo mudar de lugar.",
+    "Converse com a família e com o AEE sobre os recursos que a criança já usa, como lupas, ampliação de tela ou materiais em Braille."
+   ]
+  },
+  {
+   "publico": "Surdez e deficiência auditiva",
+   "titulo": "Crianças surdas ou com deficiência auditiva",
+   "ideias": [
+    "Valorize a Libras como língua da criança: aprenda e ensine à turma os sinais das palavras trabalhadas (nomes da família, bichos, comidas, brinquedos).",
+    "Use o alfabeto manual (datilologia) junto com as letras escritas: ao mostrar a letra B, faça também a sua configuração de mão.",
+    "Crie com a turma um sinal para cada criança (sinal de nome) e coloque, no crachá, o nome escrito e o desenho do sinal.",
+    "Fique de frente para a criança ao falar, em local iluminado, sem cobrir a boca, para facilitar a leitura labial quando ela usar esse recurso.",
+    "Reforce tudo com apoio visual: figuras, gestos, cartazes e demonstração. Nas brincadeiras de rima e de pedacinhos, use também o ritmo no corpo e a vibração do tambor.",
+    "Nos jogos com voz, combine o uso de legendas ou o apoio de um colega ou adulto que sinalize.",
+    "Conte histórias com dramatização, ilustrações e sinais, e convide, se possível, um contador de histórias surdo.",
+    "Planeje com a família, com o AEE e com o intérprete ou instrutor de Libras, quando houver, as palavras e sinais de cada semana."
+   ]
+  },
+  {
+   "publico": "Deficiência física e motora",
+   "titulo": "Crianças com deficiência física ou motora",
+   "ideias": [
+    "Organize a roda e as mesas para que a criança em cadeira de rodas fique na mesma altura e no mesmo círculo dos colegas.",
+    "Use letras móveis grandes, com ímã ou velcro, ou presas em suporte, para facilitar a pega; engrosse lápis e giz com espuma.",
+    "Fixe o papel na mesa com fita e use pranchas inclinadas, quando ajudarem.",
+    "Nas brincadeiras com o corpo (caminho da letra, amarelinha), crie formas de participação: a criança pode conduzir com o braço, indicar o caminho, jogar o saquinho ou guiar o colega.",
+    "No tablet, ajuste a posição do aparelho e permita tocar com qualquer parte da mão ou com uma ponteira; dê o tempo que a criança precisar.",
+    "Aceite outras formas de responder: apontar com o olhar, escolher entre duas opções, dizer em voz alta.",
+    "Converse com a família, o AEE e os profissionais de saúde sobre posicionamento, recursos de tecnologia assistiva e cuidados."
+   ]
+  },
+  {
+   "publico": "Deficiência intelectual",
+   "titulo": "Crianças com deficiência intelectual",
+   "ideias": [
+    "Comece pelo nome próprio e por palavras muito significativas para a criança, repetindo-as em diferentes brincadeiras.",
+    "Divida a atividade em passos curtos e mostre cada um antes de pedir: “Olhe, eu pego a letra. Agora é você.”",
+    "Ofereça poucas opções por vez (duas letras, duas figuras) e aumente aos poucos, conforme a criança mostrar segurança.",
+    "Use materiais concretos e variados: letras de lixa, massinha, pescaria, letras no corpo.",
+    "Valorize cada conquista com descrição do que a criança fez (“Você achou a letra do seu nome!”), sem comparar com os colegas.",
+    "Repita os jogos da tela mais vezes, pois a repetição ajuda a criança a ganhar confiança.",
+    "Combine com a família e com o AEE objetivos possíveis para cada período e registre os avanços."
+   ]
+  },
+  {
+   "publico": "TDAH e dificuldades de atenção",
+   "titulo": "Crianças com TDAH ou dificuldades de atenção",
+   "ideias": [
+    "Planeje atividades curtas, com alternância entre momentos sentados e brincadeiras de movimento (caminho da letra, letra no corpo, amarelinha).",
+    "Dê um comando por vez e peça que a criança repita o que vai fazer.",
+    "Convide a criança para funções ativas: ajudante da chamada, distribuidora das letras, quem segura o cartaz.",
+    "Deixe na mesa só o material necessário para aquele momento e reduza estímulos ao redor.",
+    "Use um sinal combinado (uma música curta, um gesto) para avisar o começo e o fim de cada parte.",
+    "Combine com antecedência o tempo de uso do tablet e mostre com um relógio de areia ou temporizador visual.",
+    "Elogie o esforço e a participação de forma específica e próxima ao momento da ação.",
+    "Converse com a família sobre a rotina da criança e combine estratégias parecidas em casa e na escola."
+   ]
+  },
+  {
+   "publico": "Crianças que ainda não falam ou usam comunicação alternativa",
+   "titulo": "Comunicação alternativa e ampliada (pranchas)",
+   "ideias": [
+    "Monte pranchas de comunicação com figuras e palavras escritas das atividades: SIM, NÃO, MAIS, ACABOU, as letras do nome, os bichos, as comidas, os brinquedos.",
+    "Coloque em cada figura a palavra escrita embaixo: a prancha também é um ótimo material de leitura para toda a turma.",
+    "Nas rodas, ofereça escolhas com duas ou três figuras e espere com calma a resposta da criança, por gesto, olhar, apontar ou som.",
+    "Nas brincadeiras de letras, a criança pode apontar a letra na prancha, entregar a letra móvel ou tocar na tela.",
+    "Use as pranchas com toda a turma, para que os colegas aprendam a conversar com a criança.",
+    "Nas parlendas e cantigas, combine gestos e partes que a criança pode marcar com um instrumento ou um movimento.",
+    "Valorize todas as formas de comunicação e não obrigue a criança a falar.",
+    "Planeje com a família, o AEE e a fonoaudiologia, quando houver, o vocabulário das pranchas e como usá-las em casa."
+   ]
+  }
+ ],
+ "observacao": {
+  "instrucoes": "Use esta ficha para acompanhar cada criança ao longo do trabalho com as letras, em momentos variados: na roda, nas brincadeiras, nos jogos da tela e nas produções. Observe a criança no seu dia a dia, sem situação de prova, e marque a frequência com que cada comportamento aparece. Registre também falas, escritas e desenhos, com data, pois eles mostram como as hipóteses da criança mudam. A ficha não serve para dar nota nem para comparar crianças: ela ajuda a professora a planejar as próximas propostas e a conversar com as famílias sobre o percurso de cada uma. Preencha ao menos duas vezes por semestre e lembre que cada criança tem o seu tempo.",
+  "escala": [
+   "Ainda não",
+   "Às vezes",
+   "Com frequência"
+  ],
+  "blocos": [
+   {
+    "campo": "EO",
+    "titulo": "O eu, o outro e o nós",
+    "itens": [
+     {
+      "texto": "Reconhece o próprio nome e demonstra orgulho dele.",
+      "codigo": "EI03EO02"
+     },
+     {
+      "texto": "Procura o próprio crachá e realiza a chamada com autonomia.",
+      "codigo": "EI03EO02"
+     },
+     {
+      "texto": "Ajuda os colegas a encontrar seus nomes e letras e aceita ajuda.",
+      "codigo": "EI03EO03"
+     },
+     {
+      "texto": "Conta ideias e descobertas sobre as letras para o grupo.",
+      "codigo": "EI03EO04"
+     },
+     {
+      "texto": "Demonstra respeito por famílias, nomes e jeitos de viver diferentes do seu.",
+      "codigo": "EI03EO06"
+     }
+    ]
+   },
+   {
+    "campo": "CG",
+    "titulo": "Corpo, gestos e movimentos",
+    "itens": [
+     {
+      "texto": "Forma letras com o corpo, sozinho ou com colegas.",
+      "codigo": "EI03CG03"
+     },
+     {
+      "texto": "Caminha sobre letras no chão, controlando o corpo e seguindo o traçado.",
+      "codigo": "EI03CG02"
+     },
+     {
+      "texto": "Manipula letras móveis, pesca letras e monta palavras com cuidado.",
+      "codigo": "EI03CG05"
+     },
+     {
+      "texto": "Traça letras com o dedo em areia, farinha ou na tela.",
+      "codigo": "EI03CG05"
+     },
+     {
+      "texto": "Acompanha parlendas e cantigas com gestos e movimentos.",
+      "codigo": "EI03CG01"
+     }
+    ]
+   },
+   {
+    "campo": "TS",
+    "titulo": "Traços, sons, cores e formas",
+    "itens": [
+     {
+      "texto": "Modela, pinta ou faz colagens de letras, explorando diferentes materiais.",
+      "codigo": "EI03TS02"
+     },
+     {
+      "texto": "Desenha para registrar palavras, histórias e descobertas.",
+      "codigo": "EI03TS02"
+     },
+     {
+      "texto": "Usa instrumentos e objetos sonoros para marcar o ritmo de cantigas e parlendas.",
+      "codigo": "EI03TS01"
+     },
+     {
+      "texto": "Percebe diferenças de sons (forte e fraco, longo e curto) nas brincadeiras de escuta.",
+      "codigo": "EI03TS03"
+     }
+    ]
+   },
+   {
+    "campo": "EF",
+    "titulo": "Escuta, fala, pensamento e imaginação",
+    "itens": [
+     {
+      "texto": "Identifica a primeira letra do próprio nome e de palavras conhecidas.",
+      "codigo": "EI03EF09"
+     },
+     {
+      "texto": "Percebe rimas e palavras que começam com o mesmo som.",
+      "codigo": "EI03EF02"
+     },
+     {
+      "texto": "Acompanha com o dedo um texto que sabe de cor e localiza palavras nele.",
+      "codigo": "EI03EF07"
+     },
+     {
+      "texto": "Escolhe e folheia livros, tentando identificar palavras conhecidas.",
+      "codigo": "EI03EF03"
+     },
+     {
+      "texto": "Reconta histórias ouvidas, respeitando a sequência dos fatos.",
+      "codigo": "EI03EF04"
+     },
+     {
+      "texto": "Escreve o nome e outras palavras do seu jeito, mostrando hipóteses sobre a escrita.",
+      "codigo": "EI03EF09"
+     }
+    ]
+   },
+   {
+    "campo": "ET",
+    "titulo": "Espaços, tempos, quantidades, relações e transformações",
+    "itens": [
+     {
+      "texto": "Separa letras iguais e diferentes de um modelo.",
+      "codigo": "EI03ET05"
+     },
+     {
+      "texto": "Agrupa nomes e figuras pela primeira letra.",
+      "codigo": "EI03ET05"
+     },
+     {
+      "texto": "Compara letras parecidas (como E e F, M e N), percebendo as diferenças.",
+      "codigo": "EI03ET01"
+     },
+     {
+      "texto": "Conta as letras de uma palavra e compara nomes compridos e curtos.",
+      "codigo": "EI03ET07"
+     },
+     {
+      "texto": "Identifica o que vem antes e depois na rotina, nas histórias e nas letras de uma palavra.",
+      "codigo": "EI03ET07"
+     }
+    ]
+   }
+  ]
+ },
+ "familias": {
+  "intro": "A família é parceira essencial no encontro da criança com as letras. Não é preciso ensinar a ler nem fazer lição: o que mais ajuda é conversar, ler junto, brincar com as palavras e mostrar que a escrita está em toda parte, no nome, nas embalagens, nas placas da rua, nas listas e nos recados. Cada criança tem o seu tempo, e a curiosidade dela é o melhor ponto de partida.",
+  "dicas": [
+   "Leia para a criança todos os dias, mesmo que por poucos minutos: livros, revistas, receitas ou o que houver em casa.",
+   "Mostre o nome da criança escrito em letra de forma maiúscula e brinque de encontrar as letras dele em outros lugares.",
+   "Converse muito: conte como foi o seu dia, pergunte como foi o dela e escute com atenção.",
+   "Cante cantigas e diga parlendas do seu tempo de criança; elas ajudam a perceber os sons das palavras.",
+   "Valorize as tentativas de escrita da criança, mesmo que não estejam como as de um adulto. Elas mostram o que ela está pensando sobre a escrita.",
+   "Aproveite as situações do dia a dia: ler a lista do mercado, procurar letras nas embalagens, ler placas no caminho.",
+   "Brinque de rimas e de palavras que começam igual: “Bola, bota, boné... o que mais começa com BO?”",
+   "Combine um tempo curto para o uso de telas e, quando possível, jogue junto com a criança, conversando sobre o que aparece."
+  ],
+  "porTrilha": [
+   {
+    "trilha": "trilha",
+    "ideia": "Caça ao nome: escrevam o nome da criança num papel e procurem, em embalagens e revistas, letras iguais às do nome para recortar ou apontar."
+   },
+   {
+    "trilha": "familia",
+    "ideia": "Conversa sobre a família: contem à criança a história do nome dela e de outras pessoas da casa, e escrevam juntos o nome de cada um num papel para colar na geladeira."
+   },
+   {
+    "trilha": "escola",
+    "ideia": "Caminho da escola: no trajeto entre casa e escola, procurem placas, letreiros e nomes de lojas e conversem sobre o que está escrito."
+   },
+   {
+    "trilha": "bichos",
+    "ideia": "Bicho escondido: um diz uma adivinha sobre um bicho (“Tenho oito patas e faço teia”) e o outro adivinha. Depois, troquem de lugar."
+   },
+   {
+    "trilha": "comidas",
+    "ideia": "Lista de compras: façam juntos a lista do mercado ou da feira. A criança desenha ou escreve do seu jeito e ajuda a conferir os itens na hora da compra."
+   },
+   {
+    "trilha": "brincar",
+    "ideia": "Brincadeira de antigamente: ensinem à criança uma brincadeira do tempo de vocês, como amarelinha, pião ou passa-anel, e escrevam juntos o nome dela num papel."
+   },
+   {
+    "trilha": "roda",
+    "ideia": "Roda em casa: cantem juntos uma cantiga de roda que vocês conhecem e inventem novos gestos para ela."
+   },
+   {
+    "trilha": "parlendas",
+    "ideia": "Parlenda da família: digam juntos parlendas como “Dedo mindinho” e “Uni, duni, tê” e perguntem a avós e tios quais parlendas eles conhecem."
+   },
+   {
+    "trilha": "contos",
+    "ideia": "Hora do conto: contem uma história tradicional na hora de dormir e peçam que a criança conte de novo do jeito dela, com bonecos ou brinquedos."
+   },
+   {
+    "trilha": "festa",
+    "ideia": "Cartão surpresa: façam juntos um cartão ou bilhete para alguém da família, com desenho e o nome da criança como assinatura."
+   }
+  ],
+  "bilhete": "Queridas famílias,\n\nNas próximas semanas, nossa turma vai viver o mundo “Brincando com as Letras”. Vamos brincar com o nome de cada criança, com palavras da família, da escola, dos bichos, das comidas e das brincadeiras, e também com cantigas, parlendas, contos e festas.\n\nNa Educação Infantil, as crianças se aproximam da escrita brincando: reconhecem o próprio nome, descobrem a primeira letra, percebem rimas, escutam histórias e escrevem do seu jeito. Ninguém precisa sair lendo agora. Cada criança tem o seu tempo, e todas as tentativas são valiosas.\n\nVocês podem ajudar muito: leiam juntos, conversem, cantem, mostrem as letras do dia a dia e valorizem o que a criança escreve e desenha. De vez em quando, vamos mandar uma brincadeira simples para fazer em casa.\n\nSe a sua família souber uma cantiga, uma parlenda ou uma brincadeira do seu tempo de criança, conte para nós! Ela pode fazer parte do nosso trabalho.\n\nContamos com vocês.\n\nCom carinho,\nA professora / o professor"
+ },
+ "brincadeiras": [
+  {
+   "titulo": "Caminho da letra",
+   "comoBrincar": "Faça uma letra grande no chão com fita crepe. As crianças caminham sobre ela uma de cada vez, dizendo o nome da letra, e variam o jeito de andar: na ponta dos pés, de lado, bem devagar.",
+   "materiais": "Fita crepe ou giz para o chão.",
+   "codigo": "EI03CG02"
+  },
+  {
+   "titulo": "Pescaria das letras",
+   "comoBrincar": "Coloque letras com clipes numa bacia ou num tecido azul. Com varinhas de ímã, cada criança pesca uma letra e procura se ela está no seu nome, com o crachá na mão.",
+   "materiais": "Letras de papel grosso com clipes, varinhas com ímã, bacia ou tecido azul, crachás.",
+   "codigo": "EI03CG05"
+  },
+  {
+   "titulo": "Bingo das letras",
+   "comoBrincar": "Cada criança recebe uma cartela com letras. A professora sorteia e mostra uma letra; quem tiver a igual cobre com tampinha. A turma comemora junta quando as cartelas ficam completas, sem vencedor.",
+   "materiais": "Cartelas com letras, tampinhas, saquinho para sorteio.",
+   "codigo": "EI03ET05"
+  },
+  {
+   "titulo": "Letra no corpo",
+   "comoBrincar": "Mostre uma letra simples (T, L, X, O). Sozinhas, em duplas ou em trios, as crianças formam a letra com o corpo. Depois, um grupo forma uma letra e os outros adivinham.",
+   "materiais": "Cartões com letras grandes; câmera para fotografar (opcional).",
+   "codigo": "EI03CG03"
+  },
+  {
+   "titulo": "Quem começa igual?",
+   "comoBrincar": "Em roda, a professora diz uma palavra (BOLA) e cada criança tenta dizer outra que comece com o mesmo som (BOTA, BONECA, BIA). Vale ajuda dos colegas e de figuras.",
+   "materiais": "Figuras de apoio (opcional).",
+   "codigo": "EI03EF02"
+  },
+  {
+   "titulo": "Palmas dos pedacinhos",
+   "comoBrincar": "A turma fala o nome de cada criança batendo uma palma para cada pedacinho (MA-RI-A). Depois, comparam: que nome tem mais palmas? Repitam com nomes de bichos e comidas.",
+   "materiais": "Nenhum; um tambor é opcional.",
+   "codigo": "EI03EF02"
+  },
+  {
+   "titulo": "Caixa misteriosa das letras",
+   "comoBrincar": "Coloque letras de lixa ou de madeira numa caixa com um furo. A criança põe a mão, sente a letra sem olhar e tenta descobrir qual é; depois, tira e confere com o painel do alfabeto.",
+   "materiais": "Caixa com furo, letras de lixa, madeira ou EVA.",
+   "codigo": "EI03ET01"
+  },
+  {
+   "titulo": "Telefone sem fio das rimas",
+   "comoBrincar": "Em roda, uma criança fala uma palavra no ouvido da próxima, que passa adiante. A última diz em voz alta e a turma procura uma palavra que rime com ela.",
+   "materiais": "Nenhum.",
+   "codigo": "EI03EF02"
+  },
+  {
+   "titulo": "Letras da natureza",
+   "comoBrincar": "No pátio, as crianças recolhem folhas, gravetos e pedrinhas já caídos no chão e montam a inicial do próprio nome. No fim, fotografam e devolvem os materiais ao lugar.",
+   "materiais": "Elementos naturais recolhidos do chão; câmera (opcional).",
+   "codigo": "EI03TS02"
+  },
+  {
+   "titulo": "Correio da turma",
+   "comoBrincar": "Monte uma caixa de correio na sala. As crianças fazem desenhos e bilhetes para os colegas, escrevem o nome de quem vai receber do seu jeito, com ajuda dos crachás, e um carteiro do dia entrega as cartas.",
+   "materiais": "Caixa de papelão, papel, lápis, crachás.",
+   "codigo": "EI03EF09"
+  }
+ ],
+ "projetos": [
+  {
+   "titulo": "Abecedário vivo da turma",
+   "duracao": "6 semanas",
+   "ideia": "A turma constrói, aos poucos, um grande abecedário com palavras do seu próprio mundo: nomes dos colegas, bichos do jardim, comidas preferidas, brincadeiras e personagens dos contos. Cada letra ganha palavras, desenhos, fotos e objetos, e o abecedário fica na altura das crianças como fonte de consulta. O projeto junta letras, artes, ciências, matemática e movimento.",
+   "etapas": [
+    "Roda de conversa: o que a gente já sabe sobre as letras? Registro das ideias das crianças.",
+    "Escolha de uma ou duas letras por semana, começando pelas iniciais dos nomes da turma.",
+    "Pesquisa de palavras com a letra: na sala, no pátio, em casa, nos livros e nos jogos das trilhas.",
+    "Produção das ilustrações com desenho, pintura, colagem e modelagem; a professora escreve as palavras à vista das crianças.",
+    "Brincadeiras com o abecedário: caça à letra, bingo, letra no corpo e contagem de palavras por letra.",
+    "Exposição do abecedário para as famílias, com as crianças apresentando suas letras."
+   ],
+   "produtoFinal": "Painel do abecedário vivo da turma, com palavras, desenhos e fotos, apresentado em uma exposição para as famílias.",
+   "campos": [
+    "EF",
+    "TS",
+    "ET",
+    "CG",
+    "EO"
+   ]
+  },
+  {
+   "titulo": "Feira das brincadeiras e cantigas",
+   "duracao": "5 semanas",
+   "ideia": "A turma investiga com as famílias brincadeiras, cantigas de roda e parlendas tradicionais, aprende a brincar com elas, registra os textos em cartazes e organiza uma feira em que cada grupo apresenta e ensina uma brincadeira. O projeto valoriza as culturas das famílias, envolve escuta, fala, leitura de textos de memória, música, movimento e organização de listas e placas.",
+   "etapas": [
+    "Pesquisa com as famílias: que brincadeiras, cantigas e parlendas vocês conheciam na infância?",
+    "Rodas para conhecer e brincar com o que as famílias mandaram; a professora registra os textos em cartazes.",
+    "Leitura dos cartazes acompanhando com o dedo e localizando palavras conhecidas.",
+    "Produção de instrumentos de sucata, brinquedos simples e placas com os nomes das brincadeiras.",
+    "Organização da feira: lista do que cada grupo vai levar, convites para as famílias e ensaio.",
+    "Feira das brincadeiras, com as crianças ensinando as brincadeiras aos convidados."
+   ],
+   "produtoFinal": "Feira das brincadeiras e cantigas, com placas e convites feitos pelas crianças, e um caderno coletivo com os textos pesquisados.",
+   "campos": [
+    "EO",
+    "EF",
+    "CG",
+    "TS",
+    "ET"
+   ]
+  }
+ ]
+}

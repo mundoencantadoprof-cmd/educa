@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M95 62q0-26 13-44l7 4q-12 18-12 40z" fill="#A86A3C"/>
+<path d="M106 36q24-26 62-18q-4 36-40 40q-14 0-22-22z" fill="#3FA535"/>
+<path d="M108 38q24 0 52-16M128 32q2 10-2 18M144 26q4 8 2 16" fill="none" stroke-width="3"/>
+<path d="M96 40q-20-6-22-20q8 6 14 0" fill="none" stroke-width="3"/>
+<circle cx="100" cy="160" r="18" fill="#8752C8"/><circle class="brilho" cx="94" cy="153" r="4" fill="#fff" stroke="none"/><circle cx="116" cy="132" r="18" fill="#8752C8"/><circle class="brilho" cx="110" cy="125" r="4" fill="#fff" stroke="none"/><circle cx="84" cy="132" r="18" fill="#8752C8"/><circle class="brilho" cx="78" cy="125" r="4" fill="#fff" stroke="none"/><circle cx="132" cy="104" r="18" fill="#8752C8"/><circle class="brilho" cx="126" cy="97" r="4" fill="#fff" stroke="none"/><circle cx="100" cy="104" r="18" fill="#8752C8"/><circle class="brilho" cx="94" cy="97" r="4" fill="#fff" stroke="none"/><circle cx="68" cy="104" r="18" fill="#8752C8"/><circle class="brilho" cx="62" cy="97" r="4" fill="#fff" stroke="none"/><circle cx="148" cy="76" r="18" fill="#8752C8"/><circle class="brilho" cx="142" cy="69" r="4" fill="#fff" stroke="none"/><circle cx="116" cy="76" r="18" fill="#8752C8"/><circle class="brilho" cx="110" cy="69" r="4" fill="#fff" stroke="none"/><circle cx="84" cy="76" r="18" fill="#8752C8"/><circle class="brilho" cx="78" cy="69" r="4" fill="#fff" stroke="none"/><circle cx="52" cy="76" r="18" fill="#8752C8"/><circle class="brilho" cx="46" cy="69" r="4" fill="#fff" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M136 168 C172 168 178 130 160 118 C152 112 146 122 154 128 C164 136 156 156 134 154" fill="#F7A823"/>
+<ellipse cx="100" cy="148" rx="44" ry="40" fill="#F7A823"/>
+<ellipse cx="100" cy="155" rx="24" ry="26" fill="#FFE7C2"/>
+<ellipse cx="80" cy="184" rx="15" ry="9" fill="#F7A823"/><ellipse cx="120" cy="184" rx="15" ry="9" fill="#F7A823"/>
+<path d="M76 182 L76 188 M84 182 L84 188 M116 182 L116 188 M124 182 L124 188" fill="none" stroke-width="2.5"/>
+<path d="M58 70 L54 22 L90 46Z" fill="#F7A823"/><path d="M62 60 L60 34 L80 48Z" fill="#F48AA8" stroke-width="3"/>
+<path d="M142 70 L146 22 L110 46Z" fill="#F7A823"/><path d="M138 60 L140 34 L120 48Z" fill="#F48AA8" stroke-width="3"/>
+<ellipse cx="100" cy="82" rx="52" ry="44" fill="#F7A823"/>
+<path d="M88 40 L90 54 M100 38 L100 54 M112 40 L110 54" fill="none" stroke-width="3.5"/>
+<path d="M48 78 L60 80 M48 92 L60 90 M152 78 L140 80 M152 92 L140 90" fill="none" stroke-width="3.5"/>
+<ellipse class="tinta" cx="80" cy="80" rx="9" ry="12" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="76.85" cy="75.2" rx="3.42" ry="3.42" fill="#fff" stroke="none" transform="rotate(0 76.85 75.2)"/><ellipse class="brilho" cx="82.7" cy="84.2" rx="1.6199999999999999" ry="1.6199999999999999" fill="#fff" stroke="none" transform="rotate(0 82.7 84.2)"/><ellipse class="tinta" cx="120" cy="80" rx="9" ry="12" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="116.85" cy="75.2" rx="3.42" ry="3.42" fill="#fff" stroke="none" transform="rotate(0 116.85 75.2)"/><ellipse class="brilho" cx="122.7" cy="84.2" rx="1.6199999999999999" ry="1.6199999999999999" fill="#fff" stroke="none" transform="rotate(0 122.7 84.2)"/><ellipse class="sombra" cx="68" cy="100" rx="8" ry="5" fill="#EE4F7B" opacity=".45" stroke="none"/><ellipse class="sombra" cx="132" cy="100" rx="8" ry="5" fill="#EE4F7B" opacity=".45" stroke="none"/>
+<path d="M94 96 L106 96 L100 103Z" fill="#EE4F7B" stroke-width="3"/>
+<path class="tinta" d="M100 103 Q94 112 87 106 M100 103 Q106 112 113 106" fill="none" stroke="#1B2A5E" stroke-width="3"/>
+<path d="M84 102 L50 98 M84 108 L52 112 M116 102 L150 98 M116 108 L148 112" fill="none" stroke-width="2.5"/>
+<ellipse class="brilho" cx="68" cy="52" rx="4" ry="8" fill="#fff" stroke="none" transform="rotate(-30 68 52)"/>
+</g>
+</svg>

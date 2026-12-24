@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="100" cy="176" rx="88" ry="16" fill="#FFFFFF"/>
+<ellipse cx="100" cy="174" rx="70" ry="10" fill="#E3ECF7" stroke-width="3"/>
+<path d="M30 40h140q8 0 8 8v114q0 8-8 8h-140q-8 0-8-8v-114q0-8 8-8z" fill="#F7A823"/>
+<path class="sombra" d="M170 40q8 0 8 8v114q0 8-8 8h-6v-130z" fill="#E08E1B" stroke="none"/>
+<rect x="38" y="46" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="38" y="76" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="38" y="106" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="38" y="136" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="70" y="46" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="70" y="76" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="70" y="106" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="70" y="136" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="102" y="46" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="102" y="76" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="102" y="106" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="102" y="136" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="134" y="46" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="134" y="76" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="134" y="106" width="24" height="22" rx="4" fill="#E08E1B"/><rect x="134" y="136" width="24" height="22" rx="4" fill="#E08E1B"/>
+<path d="M52 44q20-14 46-10q30-4 50 8q6 12-2 20q-6 6-6 20q0 10-6 10q-6 0-6-12q0-8-8-6q-6 2-6 14q0 8-6 8q-6 0-6-10q0-10-10-12q-14-2-20 4q-8 4-12-2q-4-10 6-14q-12-6-8-18z" fill="#C2652A"/>
+<path d="M82 30h36q4 0 4 4v18q0 4-4 4h-36q-4 0-4-4v-18q0-4 4-4z" fill="#FFE27A"/>
+<circle class="brilho" cx="88" cy="36" r="3" fill="#fff" stroke="none"/><circle class="brilho" cx="66" cy="50" r="3" fill="#fff" stroke="none"/><circle class="brilho" cx="134" cy="52" r="3" fill="#fff" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(-4 -12) scale(1.06)">
+<path d="M62 128 C60 146 58 152 54 160 C58 166 72 166 78 162 C76 150 76 142 80 130Z" fill="#2E8A2A"/><path d="M120 128 C120 146 118 150 116 158 C120 164 134 164 138 160 C136 150 136 140 140 128Z" fill="#2E8A2A"/>
+<path d="M84 128 C82 146 80 156 76 164 C80 170 98 170 104 166 C102 154 102 144 106 130Z" fill="#3FA535"/><path d="M84 160 L84 168 M92 161 L92 169 M100 160 L100 167" fill="none" stroke-width="2.5"/>
+<path d="M144 126 C144 144 142 152 138 162 C142 168 160 168 166 164 C162 152 162 140 166 124Z" fill="#3FA535"/><path d="M146 158 L146 166 M154 159 L154 167 M162 158 L162 165" fill="none" stroke-width="2.5"/>
+<path d="M172 104 C186 92 194 70 182 58 C176 54 172 62 176 66 C182 74 172 92 160 98Z" fill="#3FA535"/>
+<path d="M14 116 C12 104 26 98 46 98 L64 96 C70 80 90 78 96 92 C120 88 150 90 170 102 C178 108 176 124 160 132 C130 146 90 146 66 138 L46 134 C26 134 14 128 14 116Z" fill="#3FA535"/>
+<path d="M62 134 C90 146 132 144 160 130 C150 142 100 150 62 134Z" fill="#8BD45A"/>
+<path d="M93 92 L100 82 L107 93" fill="#8BD45A" stroke-width="3"/><path d="M109 93.28 L116 83.6 L123 94.92" fill="#8BD45A" stroke-width="3"/><path d="M125 94.56 L132 85.2 L139 96.84" fill="#8BD45A" stroke-width="3"/><path d="M141 95.84 L148 86.8 L155 98.76" fill="#8BD45A" stroke-width="3"/>
+<path d="M16 118 C30 124 50 124 66 120" fill="none" stroke-width="3.5"/>
+<path d="M20 121 L24 128 L28 121" fill="#fff" stroke-width="2.5"/><path d="M30 121.4 L34 128 L38 121.4" fill="#fff" stroke-width="2.5"/><path d="M40 121.8 L44 128 L48 121.8" fill="#fff" stroke-width="2.5"/><path d="M50 122.2 L54 128 L58 122.2" fill="#fff" stroke-width="2.5"/>
+<circle cx="80" cy="88" r="15" fill="#fff"/><ellipse class="tinta" cx="82" cy="89" rx="7" ry="9" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="79.55" cy="85.4" rx="2.66" ry="2.66" fill="#fff" stroke="none" transform="rotate(0 79.55 85.4)"/><ellipse class="brilho" cx="84.1" cy="92.15" rx="1.26" ry="1.26" fill="#fff" stroke="none" transform="rotate(0 84.1 92.15)"/>
+<ellipse class="tinta" cx="22" cy="104" rx="3" ry="2" fill="#1B2A5E"/>
+
+<ellipse class="sombra" cx="64" cy="116" rx="7" ry="4" fill="#EE4F7B" opacity=".45" stroke="none"/><ellipse class="brilho" cx="40" cy="104" rx="8" ry="3" fill="#fff" stroke="none" transform="rotate(-5 40 104)"/>
+</g>
+</g>
+</svg>
