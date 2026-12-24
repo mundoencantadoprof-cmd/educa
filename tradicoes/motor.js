@@ -8,7 +8,12 @@ const embaralhar=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const sortear=a=>a[Math.floor(Math.random()*a.length)];
 const espera=ms=>new Promise(r=>setTimeout(r,ms));
 const calmo=()=>window.Mundo?window.Mundo.calmo():matchMedia('(prefers-reduced-motion: reduce)').matches;
-function fig(nome,cls){const d=el('div',{class:'fig '+(cls||''),html:D[nome]||D.caixa});return d}
+/* Arte final: ilustrações em img/<nome>.webp (Canva). Sem imagem, usa o desenho SVG. */
+const IMG=new Set(['bau','boi','boitata','boto','caracol','chuva','ciranda','cordel','galinha','gato','iara','lua','pente','tata']); /* as que faltam chegam do Canva e entram aqui */
+const COR_GORRO={gorroVermelho:'',gorroVerde:'hue-rotate(115deg) saturate(.9)',gorroAzul:'hue-rotate(215deg) saturate(1.1)'};
+const imgDe=nome=>{const n=nome in COR_GORRO?'gorro':nome;return IMG.has(n)?'img/'+n+'.webp':null};
+function htmlDe(nome){const src=imgDe(nome);if(!src)return D[nome]||D.caixa;const f=COR_GORRO[nome];return `<img src="${src}" alt="" draggable="false" decoding="async"${f?` style="filter:${f}"`:''}>`}
+function fig(nome,cls){const d=el('div',{class:'fig '+(cls||''),html:htmlDe(nome)});return d}
 
 /* ---------- guardado neste aparelho ---------- */
 const guarda={get(k,d){try{const v=localStorage.getItem('bau:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('bau:'+k,JSON.stringify(v))}catch(e){}}};
@@ -272,9 +277,9 @@ J.ouvir=async(palco,cfg,api)=>{
 
 /* Quebra-cabeça (2x2 ou 3x3) */
 J.quebra=async(palco,cfg,api)=>{
-  const svg=D[cfg.figura];const n=cfg.lado||2,lado=120/n,total=n*n;let feitos=0,erros=0;
+  const svg=D[cfg.figura],src=imgDe(cfg.figura);const n=cfg.lado||2,lado=120/n,total=n*n;let feitos=0,erros=0;
   const vb=Array.from({length:total},(_,k)=>[(k%n)*lado,Math.floor(k/n)*lado]);
-  const pedaco=k=>svg.replace(/viewBox="[^"]*"/,`viewBox="${vb[k][0]} ${vb[k][1]} ${lado} ${lado}"`).replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ');
+  const pedaco=k=>src?`<div class="fatia" style="background-image:url(${src});background-size:${n*100}% ${n*100}%;background-position:${n>1?(k%n)/(n-1)*100:0}% ${n>1?Math.floor(k/n)/(n-1)*100:0}%"></div>`:svg.replace(/viewBox="[^"]*"/,`viewBox="${vb[k][0]} ${vb[k][1]} ${lado} ${lado}"`).replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ');
   const tam=n===2?'clamp(100px,17vw,160px)':'clamp(74px,12vw,112px)';
   const tab=el('div',{class:'tabuleiro',style:`grid-template-columns:repeat(${n},${tam})`});const pecas=el('div',{class:'pecas',style:`grid-template-columns:repeat(${n===2?2:3},${n===2?'clamp(90px,14vw,140px)':'clamp(64px,10vw,100px)'})`});
   const alvos=vb.map((_,k)=>{const a=el('div',{class:'alvo','data-k':k,'aria-label':'Lugar '+(k+1)},el('div',{class:'fantasma',html:pedaco(k)}));tab.append(a);return a});
@@ -296,7 +301,7 @@ J.adivinha=async(palco,cfg,api)=>{
     const cab=el('div',{class:'adiv'},fig('caixa'),el('p',{class:'kid'},q.texto));
     const g=el('div',{class:'grade',style:`grid-template-columns:repeat(${q.opcoes.length},clamp(96px,22vw,190px))`});
     embaralhar(q.opcoes).forEach(([n,rot])=>{const c=el('button',{class:'carta com-nome nova',type:'button','aria-label':rot},fig(n),el('span',{class:'nome'},rot));
-      c.onclick=async()=>{if(g.dataset.trava)return;if(n===q.certa){g.dataset.trava=1;c.classList.add('certo');cab.querySelector('.fig').innerHTML=D[n];api.acerto();await api.dizer(q.acerto,true);r++;api.pontos(r,lista.length);if(r<lista.length)rodada();else api.fim(erros)}
+      c.onclick=async()=>{if(g.dataset.trava)return;if(n===q.certa){g.dataset.trava=1;c.classList.add('certo');cab.querySelector('.fig').innerHTML=htmlDe(n);api.acerto();await api.dizer(q.acerto,true);r++;api.pontos(r,lista.length);if(r<lista.length)rodada();else api.fim(erros)}
         else{erros++;c.classList.remove('errado');void c.offsetWidth;c.classList.add('errado');api.erro();api.dizer(q.pista||'Hum, pense de novo. Escute outra vez!')}};g.append(c)});
     palco.append(cab,g);
     await api.dizer((r===0&&cfg.fala?cfg.fala+' ':'')+'O que é, o que é? '+q.texto);
@@ -369,5 +374,5 @@ J.tocar=async(palco,cfg,api)=>{
   api.dizer(cfg.fala||'Toque nos instrumentos e faça a sua música!');
 };
 
-window.BAU={el,fig,espera,embaralhar,sortear,guarda,nomeCrianca,progresso,estrelasDe,salvarEstrelas,totalEstrelas,falar,calar,tocar,plim,somAcerto,somErro,alternarSom,somLigado:()=>window.__bauSom,nivel:()=>(window.Mundo&&window.Mundo.pre2&&window.Mundo.pre2())?1:(window.Mundo?0:guarda.get('nivel',0)),calmo,confete,ESTRELA,JOGOS:J,ctx};
+window.BAU={el,fig,htmlDe,imgDe,espera,embaralhar,sortear,guarda,nomeCrianca,progresso,estrelasDe,salvarEstrelas,totalEstrelas,falar,calar,tocar,plim,somAcerto,somErro,alternarSom,somLigado:()=>window.__bauSom,nivel:()=>(window.Mundo&&window.Mundo.pre2&&window.Mundo.pre2())?1:(window.Mundo?0:guarda.get('nivel',0)),calmo,confete,ESTRELA,JOGOS:J,ctx};
 })();

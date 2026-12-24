@@ -22,7 +22,7 @@ addEventListener('mundo:mudou',e=>{if(e.detail&&e.detail.tipo==='ajustes'){atual
 addEventListener('storage',()=>{atualizarTopo()});
 
 /* ---------- personagens ---------- */
-const tatas=[$('#cabTata'),$('#jTata')];tatas.forEach(t=>t.innerHTML=D.tata);
+const tatas=[$('#cabTata'),$('#jTata')];tatas.forEach(t=>t.innerHTML=B.htmlDe('tata'));
 function alegre(t){t.classList.remove('hum');t.classList.add('feliz');setTimeout(()=>t.classList.remove('feliz'),1400)}
 function pensativo(t){t.classList.remove('feliz');void t.offsetWidth;t.classList.add('hum');setTimeout(()=>t.classList.remove('hum'),700)}
 const nome=B.nomeCrianca().split(' ')[0];
@@ -118,7 +118,7 @@ function terminar(i,erros,msg){
   const a=ATIVIDADES[i];const est=erros<=1?3:erros<=4?2:1;
   salvarEstrelas(ID,chave(a),est);atualizarTopo();
   let nova=false;
-  if(M)try{nova=M.terminei(a.id,{titulo:a.titulo,figurinha:{id:'tradicoes-'+a.id,svg:D[a.fig],nome:a.titulo},descoberta:'Brinquei de '+a.titulo+' no Baú das Tradições!'})}catch(e){}
+  if(M)try{nova=M.terminei(a.id,{titulo:a.titulo,figurinha:Object.assign({id:'tradicoes-'+a.id,nome:a.titulo},B.imgDe(a.fig)?{img:'/tradicoes/'+B.imgDe(a.fig)}:{svg:D[a.fig]}),descoberta:'Brinquei de '+a.titulo+' no Baú das Tradições!'})}catch(e){}
   confete(70);plim([523,659,784,1046]);
   const palco=$('#palco');palco.innerHTML='';
   const prox=i+1<ATIVIDADES.length?i+1:-1;
