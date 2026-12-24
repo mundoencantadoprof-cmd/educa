@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true"><g stroke="#1B2A5E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18 190C26 172 46 166 58 176C64 162 84 158 94 172C104 160 126 160 134 174C146 164 168 168 182 190Z" fill="#9CCBEF"/>
+<path d="M58 176q-4 8 4 10M94 172q-4 8 4 10M134 174q-4 8 4 10" stroke-width="2.5" fill="none"/>
+<path d="M92 80C86 62 94 50 108 46C104 56 106 64 112 70Z" fill="#2490D6"/>
+<path d="M74 152C62 154 50 164 48 178C62 174 70 168 78 160C80 172 88 180 100 184C100 172 94 160 84 152Z" fill="#2490D6"/>
+<path d="M72 152C66 110 92 62 132 44C152 34 174 40 180 58C182 66 186 70 190 73C195 77 192 84 184 84C172 86 162 90 152 100C128 122 108 144 90 162Z" fill="#2490D6"/>
+<path d="M184 84C172 86 162 90 152 100C128 122 108 144 90 162L82 156C100 132 124 106 146 88C158 80 172 78 184 84Z" fill="#9CCBEF"/>
+<path d="M136 104C138 120 132 130 120 136C124 124 124 114 124 108Z" fill="#2490D6"/>
+<g fill="#9CCBEF" stroke-width="2.5"><circle cx="40" cy="160" r="4"/><circle cx="30" cy="172" r="3"/><circle cx="112" cy="156" r="3.5"/><circle cx="118" cy="146" r="2.5"/><circle cx="56" cy="148" r="2.5"/></g>
+<path d="M132 46C126 58 126 70 130 82L137 81C134 70 135 60 140 50Z" fill="#F7A823" stroke-width="3"/>
+<g transform="rotate(-28 152 44)"><rect x="132" y="34" width="40" height="20" rx="9" fill="#F7A823"/><rect x="137" y="38" width="14" height="12" rx="5" fill="#9CCBEF" stroke-width="2.5"/><rect x="153" y="38" width="14" height="12" rx="5" fill="#9CCBEF" stroke-width="2.5"/></g>
+<circle class="brilho" cx="142" cy="47" r="2" fill="#fff" stroke="none"/><circle class="brilho" cx="156" cy="39" r="2" fill="#fff" stroke="none"/>
+<circle class="tinta" cx="162" cy="64" r="7" fill="#1B2A5E"/><circle class="brilho" cx="164.5" cy="61.3" r="2.7" fill="#fff" stroke="none"/><circle class="brilho" cx="159.8" cy="66.8" r="1.1" fill="#fff" stroke="none"/>
+<path class="tinta" d="M156 52q6-3 12 0" fill="none" stroke-width="2.8"/>
+<path class="tinta" d="M162 80Q174 84 186 78" fill="none" stroke-width="3"/>
+<ellipse class="sombra" cx="154" cy="76" rx="5.5" ry="3.8" fill="#F7A1C0" stroke="none"/>
+<path class="brilho" d="M98 92Q106 74 120 62" stroke="#fff" fill="none" stroke-width="3" opacity=".7"/>
+</g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M161.2 90.3L190.0 100.0L161.2 109.7z" fill="#FFD23F"/><path d="M157.9 122.2L177.9 145.0L148.2 139.0z" fill="#F7A823"/><path d="M139.0 148.2L145.0 177.9L122.2 157.9z" fill="#FFD23F"/><path d="M109.7 161.2L100.0 190.0L90.3 161.2z" fill="#F7A823"/><path d="M77.8 157.9L55.0 177.9L61.0 148.2z" fill="#FFD23F"/><path d="M51.8 139.0L22.1 145.0L42.1 122.2z" fill="#F7A823"/><path d="M38.8 109.7L10.0 100.0L38.8 90.3z" fill="#FFD23F"/><path d="M42.1 77.8L22.1 55.0L51.8 61.0z" fill="#F7A823"/><path d="M61.0 51.8L55.0 22.1L77.8 42.1z" fill="#FFD23F"/><path d="M90.3 38.8L100.0 10.0L109.7 38.8z" fill="#F7A823"/><path d="M122.2 42.1L145.0 22.1L139.0 51.8z" fill="#FFD23F"/><path d="M148.2 61.0L177.9 55.0L157.9 77.8z" fill="#F7A823"/>
+<circle cx="100" cy="100" r="60" fill="#FFD23F"/>
+<path class="sombra" d="M140 56a60 60 0 0 1 -60 101a60 60 0 0 0 60 -101z" fill="#F7C21E" stroke="none"/>
+<circle class="brilho" cx="72" cy="66" r="7" fill="#fff" stroke="none"/><circle class="brilho" cx="62" cy="80" r="3.5" fill="#fff" stroke="none"/>
+<g class="tinta"><ellipse cx="80" cy="92" rx="7" ry="9" fill="#1B2A5E" stroke="none"/></g><circle class="brilho" cx="82.5" cy="88.4" r="2.7" fill="#fff" stroke="none"/><g class="tinta"><ellipse cx="120" cy="92" rx="7" ry="9" fill="#1B2A5E" stroke="none"/></g><circle class="brilho" cx="122.5" cy="88.4" r="2.7" fill="#fff" stroke="none"/>
+<ellipse cx="68" cy="114" rx="10" ry="6" fill="#EE4F7B" opacity=".45" stroke="none"/><ellipse cx="132" cy="114" rx="10" ry="6" fill="#EE4F7B" opacity=".45" stroke="none"/>
+<path d="M80 116q20 22 40 0z" fill="#EE4F7B" stroke-width="3.5"/>
+</g>
+</svg>

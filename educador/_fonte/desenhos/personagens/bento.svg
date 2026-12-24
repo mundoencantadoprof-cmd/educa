@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true"><ellipse class="sombra" cx="100" cy="186" rx="46" ry="7" fill="#1B2A5E" opacity=".14" stroke="none"/><g stroke="#1B2A5E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="80" cy="176" rx="16" ry="9" fill="#A86A3C"/><ellipse cx="120" cy="176" rx="16" ry="9" fill="#A86A3C"/>
+<ellipse cx="80" cy="177" rx="7" ry="4" fill="#E8B48A" stroke-width="2.5"/><ellipse cx="120" cy="177" rx="7" ry="4" fill="#E8B48A" stroke-width="2.5"/>
+<path d="M100 98C70 98 58 124 60 148C62 168 80 176 100 176C120 176 138 168 140 148C142 124 130 98 100 98Z" fill="#A86A3C"/>
+<path d="M100 172C80 160 64 146 64 128C64 116 72 108 82 108C90 108 96 112 100 120C104 112 110 108 118 108C128 108 136 116 136 128C136 146 120 160 100 172Z" fill="#EE4F7B"/>
+<path d="M100 162C84 152 72 140 72 128C72 120 77 115 83 115C90 115 95 120 100 128C105 120 110 115 117 115C123 115 128 120 128 128C128 140 116 152 100 162Z" fill="none" stroke-width="2" stroke-dasharray="3 5"/>
+<ellipse class="brilho" cx="80" cy="122" rx="5" ry="3.5" fill="#fff" stroke="none" transform="rotate(-30 80 122)"/>
+<path d="M66 110C54 124 56 144 74 148C84 150 94 146 96 138C92 132 82 132 78 130C72 126 72 118 74 112Z" fill="#A86A3C"/><g transform="translate(200 0) scale(-1 1)"><path d="M66 110C54 124 56 144 74 148C84 150 94 146 96 138C92 132 82 132 78 130C72 126 72 118 74 112Z" fill="#A86A3C"/></g>
+<path d="M88 138q2 4 0 8M112 138q-2 4 0 8" stroke-width="2" fill="none"/>
+<circle cx="66" cy="42" r="14" fill="#A86A3C"/><circle cx="66" cy="42" r="7" fill="#E8B48A" stroke-width="2.5"/>
+<circle cx="134" cy="42" r="14" fill="#A86A3C"/><circle cx="134" cy="42" r="7" fill="#E8B48A" stroke-width="2.5"/>
+<ellipse cx="100" cy="68" rx="40" ry="35" fill="#A86A3C"/>
+<ellipse cx="100" cy="84" rx="18" ry="13" fill="#E8B48A"/>
+<path class="tinta" d="M75 68Q82 58 89 68" fill="none" stroke-width="3.5"/><path class="tinta" d="M111 68Q118 58 125 68" fill="none" stroke-width="3.5"/>
+<path class="tinta" d="M93 77Q100 73 107 77Q104 83 100 83Q96 83 93 77Z" fill="#1B2A5E" stroke-width="2.5"/>
+<path class="tinta" d="M100 83v3M92 87Q96 93 100 87Q104 93 108 87" fill="none" stroke-width="2.8"/>
+<ellipse class="sombra" cx="70" cy="80" rx="6" ry="4" fill="#F7A1C0" stroke="none"/><ellipse class="sombra" cx="130" cy="80" rx="6" ry="4" fill="#F7A1C0" stroke="none"/>
+<path d="M92 38q4-6 8-2q4-6 8 0" stroke-width="2.5" fill="none"/>
+</g></svg>

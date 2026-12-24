@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M100 24 L123.5 77.6 L181.8 83.4 L138 122.4 L150.5 179.6 L100 150 L49.5 179.6 L62 122.4 L18.2 83.4 L76.5 77.6Z" fill="#FFD23F" stroke-width="6"/>
+<path class="sombra" d="M100 110 L100 24 L123.5 77.6 L181.8 83.4 L138 122.4 L150.5 179.6 L100 150Z" fill="#F7A823" opacity="0.75" stroke="none"/>
+<path d="M100 24 L123.5 77.6 L181.8 83.4 L138 122.4 L150.5 179.6 L100 150 L49.5 179.6 L62 122.4 L18.2 83.4 L76.5 77.6Z" fill="none" stroke-width="6"/>
+<ellipse class="tinta" cx="86" cy="104" rx="7" ry="9" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="83.55" cy="100.4" rx="2.66" ry="2.66" fill="#fff" stroke="none" transform="rotate(0 83.55 100.4)"/><ellipse class="brilho" cx="88.1" cy="107.15" rx="1.26" ry="1.26" fill="#fff" stroke="none" transform="rotate(0 88.1 107.15)"/><ellipse class="tinta" cx="114" cy="104" rx="7" ry="9" fill="#1B2A5E" stroke-width="2"/><ellipse class="brilho" cx="111.55" cy="100.4" rx="2.66" ry="2.66" fill="#fff" stroke="none" transform="rotate(0 111.55 100.4)"/><ellipse class="brilho" cx="116.1" cy="107.15" rx="1.26" ry="1.26" fill="#fff" stroke="none" transform="rotate(0 116.1 107.15)"/><ellipse class="sombra" cx="74" cy="120" rx="8" ry="5" fill="#EE4F7B" opacity=".45" stroke="none"/><ellipse class="sombra" cx="126" cy="120" rx="8" ry="5" fill="#EE4F7B" opacity=".45" stroke="none"/>
+<path class="tinta" d="M90 122 Q100 132 110 122" fill="none" stroke="#1B2A5E" stroke-width="3.5"/>
+<ellipse class="brilho" cx="74" cy="64" rx="3" ry="8" fill="#fff" stroke="none" transform="rotate(20 74 64)"/>
+<path d="M30 40 L33 48 L41 51 L33 54 L30 62 L27 54 L19 51 L27 48Z" fill="#FFD23F" stroke-width="3"/>
+<path d="M170 168 L172 174 L178 176 L172 178 L170 184 L168 178 L162 176 L168 174Z" fill="#FFD23F" stroke-width="3"/>
+</g>
+</svg>

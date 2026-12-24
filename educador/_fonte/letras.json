@@ -1,0 +1,5277 @@
+{
+ "trilha": {
+  "title": "Trilha do Meu Nome",
+  "F": [
+   {
+    "n": 1,
+    "t": "A primeira letra do meu nome",
+    "e": 2,
+    "c": [
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EO02"
+    ],
+    "j": "inicial",
+    "m": "Crachás com o nome em letra bastão maiúscula (com foto, no começo do ano) e letras móveis.",
+    "p": [
+     "Em roda, entregue os crachás. Cada criança localiza o seu.",
+     "Peça que passem o dedo sobre a primeira letra do nome.",
+     "Espalhe letras móveis no centro da roda. Cada criança procura a sua inicial e a coloca sobre o crachá."
+    ],
+    "q": [
+     "Onde começa o seu nome?",
+     "Você conhece essa letra? Alguém mais tem uma igual?"
+    ],
+    "a": "Retire a foto do crachá. Depois, proponha montar o nome inteiro com letras móveis, usando o crachá como modelo.",
+    "o": "Localiza o próprio nome sem a foto? Aponta a inicial do lado certo, o começo da escrita?"
+   },
+   {
+    "n": 2,
+    "t": "A letra dos meus amigos",
+    "e": 3,
+    "c": [
+     "EO",
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EO03",
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "amigos",
+    "m": "Fichas com os nomes de todas as crianças da turma.",
+    "p": [
+     "Coloque os nomes no chão, no centro da roda.",
+     "Faça uma pergunta por vez e convide uma criança a apontar a resposta.",
+     "Juntem os nomes que começam com a mesma letra, formando grupos."
+    ],
+    "q": [
+     "Quem começa com A?",
+     "Qual é a letra da Maria?",
+     "João e Júlia começam com a mesma letra?"
+    ],
+    "a": "Montem um cartaz de colunas com as iniciais da turma e descubram qual letra tem mais nomes.",
+    "o": "Compara as iniciais de dois nomes? Reconhece o nome de algum colega?"
+   },
+   {
+    "n": 3,
+    "t": "Caça à letra",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "caca",
+    "m": "Cartazes, livros, calendário, embalagens vazias, lista de nomes e uma “lupa” de papel-cartão.",
+    "p": [
+     "Escolha com a turma uma letra já conhecida e mostre-a em tamanho grande.",
+     "Com as lupas, as crianças procuram a letra pela sala.",
+     "Cada achado é mostrado para o grupo e marcado com um adesivo removível."
+    ],
+    "q": [
+     "Onde mais essa letra aparece?",
+     "O que você acha que está escrito aqui?"
+    ],
+    "a": "Proponha a caçada em casa, com a família: trazer uma embalagem ou um recorte com a letra da semana.",
+    "o": "Diferencia letras de desenhos e de números? Reconhece a letra em tamanhos e cores diferentes?"
+   },
+   {
+    "n": 4,
+    "t": "Encontre a letra igual",
+    "e": 4,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03ET01"
+    ],
+    "j": "igual",
+    "m": "Uma letra grande, que serve de modelo, e várias letras móveis misturadas.",
+    "p": [
+     "Apresente a letra modelo e deixe as crianças observarem o formato.",
+     "Espalhe as letras móveis.",
+     "As crianças separam todas as que são iguais ao modelo."
+    ],
+    "q": [
+     "Essa é igual ou diferente? Como você sabe?",
+     "Ela tem pontas ou é redondinha?"
+    ],
+    "a": "Inclua letras de formato parecido com o do modelo (O e Q, M e N, E e F) para afinar a observação.",
+    "o": "Usa o formato da letra para decidir, e não a cor ou o tamanho?"
+   },
+   {
+    "n": 5,
+    "t": "Letra e imagem",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF09"
+    ],
+    "j": "imagem",
+    "m": "Uma letra grande e três ou quatro figuras de palavras muito conhecidas que começam com ela.",
+    "p": [
+     "Mostre a letra e as figuras, por exemplo B com bola, banana e borboleta.",
+     "Fale cada palavra devagar, chamando a atenção para o começo.",
+     "Brinquem de inventar outras palavras que começam do mesmo jeito."
+    ],
+    "q": [
+     "O que você escuta no comecinho de “bola”?",
+     "Que outra palavra começa assim?"
+    ],
+    "a": "Misture uma figura intrusa, como gato, e peça que descubram qual não combina.",
+    "o": "Percebe que palavras diferentes podem começar com o mesmo som?"
+   },
+   {
+    "n": 6,
+    "t": "Caixa das letras",
+    "e": 5,
+    "c": [
+     "EF",
+     "ET",
+     "EO"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03EF09",
+     "EI03EO02"
+    ],
+    "j": "caixa",
+    "m": "Caixa decorada com letras móveis dentro e o painel do alfabeto na parede, na altura das crianças.",
+    "p": [
+     "Cada criança retira uma letra da caixa, sem olhar.",
+     "Ela vai até o painel do alfabeto e procura uma letra igual.",
+     "Se reconhecer a letra, pode dizer o nome dela. Se não, a turma ajuda."
+    ],
+    "q": [
+     "Onde ela está no painel?",
+     "Você sabe o nome dessa letra? Ela aparece no nome de alguém?"
+    ],
+    "a": "Depois de achar a letra, a criança procura um crachá que comece com ela.",
+    "o": "Encontra a letra no painel pelo formato? Já nomeia algumas letras?"
+   },
+   {
+    "n": 7,
+    "t": "Alfabeto ilustrado da turma",
+    "e": 6,
+    "c": [
+     "EF",
+     "TS",
+     "EO"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03TS02",
+     "EI03EO03"
+    ],
+    "j": "alfabeto",
+    "m": "Papel kraft ou cartolinas, letras grandes, fotos, desenhos e recortes.",
+    "p": [
+     "Construam o painel aos poucos, uma ou duas letras por semana.",
+     "Para cada letra, a turma escolhe palavras do seu dia a dia: A de Ana, B de bola, C de casa, D de dado.",
+     "As crianças desenham ou colam as figuras; a professora escreve a palavra à vista de todos."
+    ],
+    "q": [
+     "Que palavra vamos colocar na letra B?",
+     "Tem alguém da turma nessa letra?"
+    ],
+    "a": "Deixe o painel sempre ao alcance e volte a ele nas outras atividades, como fonte de consulta.",
+    "o": "Sugere palavras para as letras? Consulta o painel por conta própria?"
+   },
+   {
+    "n": 8,
+    "t": "Bingo visual das letras",
+    "e": 4,
+    "c": [
+     "ET",
+     "EO"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03EO03"
+    ],
+    "j": "bingo",
+    "m": "Cartelas com 4 a 6 letras (de preferência letras dos nomes da turma), tampinhas e letras grandes para sortear.",
+    "p": [
+     "Cada criança recebe uma cartela e tampinhas.",
+     "Sorteie uma letra e mostre-a, sem pressa.",
+     "Quem tiver a letra igual cobre com a tampinha. A turma comemora junta quando as cartelas ficam completas."
+    ],
+    "q": [
+     "Você tem essa letra? Mostre para o colega ao lado."
+    ],
+    "a": "Diga o nome da letra antes de mostrá-la e dê um tempo para as crianças procurarem só pela escuta.",
+    "o": "Espera a vez e acompanha o jogo? Compara a letra sorteada com as da cartela?"
+   },
+   {
+    "n": 9,
+    "t": "Modelando letras",
+    "e": 2,
+    "c": [
+     "TS",
+     "CG"
+    ],
+    "b": [
+     "EI03TS02",
+     "EI03CG05"
+    ],
+    "j": "pintar",
+    "m": "Massinha, barbante, palitos de sorvete ou peças de encaixe, além do crachá como modelo.",
+    "p": [
+     "Cada criança observa a inicial do seu nome no crachá.",
+     "Com o material escolhido, ela forma a letra.",
+     "Organizem uma exposição das letras modeladas, cada uma ao lado do crachá."
+    ],
+    "q": [
+     "Sua letra tem linhas retas, curvas ou as duas?",
+     "De quantos palitos você precisou?"
+    ],
+    "a": "Proponha modelar a inicial de um amigo e entregar de presente.",
+    "o": "Percebe as partes que formam a letra: retas, curvas, quantidade de traços?"
+   },
+   {
+    "n": 10,
+    "t": "Letra escondida",
+    "e": 5,
+    "c": [
+     "CG",
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03CG02",
+     "EI03EF09",
+     "EI03EO04"
+    ],
+    "j": "caca",
+    "m": "Letras grandes de papel-cartão ou EVA.",
+    "p": [
+     "Esconda as letras pela sala ou pelo pátio antes de as crianças chegarem.",
+     "As crianças procuram, e cada uma traz uma letra para a roda.",
+     "Cada criança mostra o que achou e conversa com o grupo sobre a letra."
+    ],
+    "q": [
+     "Que letra você encontrou?",
+     "Tem essa letra no seu nome? E no nome de um amigo?"
+    ],
+    "a": "Dê pistas de lugar: “está perto de algo que começa com M”.",
+    "o": "Compara a letra encontrada com o crachá? Conta para o grupo o que descobriu?"
+   },
+   {
+    "n": 11,
+    "t": "Pescaria das letras",
+    "e": 4,
+    "c": [
+     "CG",
+     "ET"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03ET05"
+    ],
+    "j": "pescaria",
+    "m": "Letras com clipe, varinhas com ímã, uma bacia ou caixa para ser a lagoa e os crachás.",
+    "p": [
+     "Cada criança pesca uma letra.",
+     "Com o crachá na outra mão, compara a letra pescada com as letras do nome.",
+     "Se a letra estiver no nome, fica com ela; se não, devolve para a lagoa."
+    ],
+    "q": [
+     "Tem essa letra no seu nome?",
+     "Em que lugar do nome ela aparece?"
+    ],
+    "a": "No Pré 2, pescar até completar todas as letras do próprio nome.",
+    "o": "Compara letra por letra com o crachá? Percebe quando a letra se repete no nome?"
+   },
+   {
+    "n": 12,
+    "t": "História + letra",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF04",
+     "EI03EF08",
+     "EI03EF09"
+    ],
+    "j": "historia",
+    "m": "Um livro de história conhecido da turma e a ficha com o nome de um personagem.",
+    "p": [
+     "Leia a história e conversem sobre ela.",
+     "Escolham um personagem, por exemplo LOBO. Escreva o nome à vista das crianças e destaque a inicial.",
+     "Procurem nomes da turma e palavras do painel que comecem com a mesma letra."
+    ],
+    "q": [
+     "Quem aparece na história?",
+     "Quem da turma começa com a mesma letra do lobo?"
+    ],
+    "a": "Peça que as crianças recontem a história usando as figuras e o nome do personagem.",
+    "o": "Reconta partes da história? Relaciona a inicial do personagem a outros nomes?"
+   },
+   {
+    "n": 13,
+    "t": "Colagem da minha letra",
+    "e": 2,
+    "c": [
+     "TS",
+     "CG"
+    ],
+    "b": [
+     "EI03TS02",
+     "EI03CG05"
+    ],
+    "j": "pintar",
+    "m": "A inicial de cada criança em tamanho grande, cola, papel picado, lã, folhas secas e sementes.",
+    "p": [
+     "Entregue a letra e deixe a criança contorná-la com o dedo.",
+     "Ela preenche a letra com os materiais que escolher.",
+     "Monte um varal com as letras e os nomes."
+    ],
+    "q": [
+     "Por onde você vai começar?",
+     "Que material combina com a sua letra?"
+    ],
+    "a": "Usem materiais recolhidos no pátio, como folhas e gravetos caídos.",
+    "o": "Respeita o contorno da letra? Faz escolhas próprias de material e de cor?"
+   },
+   {
+    "n": 14,
+    "t": "Caminho da letra",
+    "e": 2,
+    "c": [
+     "CG"
+    ],
+    "b": [
+     "EI03CG02",
+     "EI03CG03"
+    ],
+    "j": null,
+    "m": "Fita adesiva colorida para fazer uma letra bem grande no chão.",
+    "p": [
+     "Faça a letra no chão com a fita.",
+     "As crianças caminham sobre o contorno, uma de cada vez, dizendo o nome da letra.",
+     "Variem o jeito de andar: na ponta dos pés, de lado, pulando, bem devagar."
+    ],
+    "q": [
+     "Onde a letra começa? Onde ela termina?",
+     "O caminho tem curva?"
+    ],
+    "a": "Faça duas letras e peça que cada criança escolha a que tem no nome.",
+    "o": "Equilibra-se sobre a linha? Nomeia a letra enquanto caminha?"
+   },
+   {
+    "n": 15,
+    "t": "Qual é igual?",
+    "e": 4,
+    "c": [
+     "ET"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03ET01"
+    ],
+    "j": "igual",
+    "m": "Tiras com uma sequência de letras (por exemplo A – M – A – B – A), a letra modelo e tampinhas.",
+    "p": [
+     "Mostre a letra modelo.",
+     "A criança coloca uma tampinha sobre cada letra igual ao modelo.",
+     "Contem juntos quantas tampinhas foram usadas."
+    ],
+    "q": [
+     "Quantas letras iguais você achou?",
+     "Por que esta aqui não é igual?"
+    ],
+    "a": "Aumente a tira e use letras de formato parecido.",
+    "o": "Percorre a tira inteira antes de terminar? Justifica a escolha?"
+   },
+   {
+    "n": 16,
+    "novo": 1,
+    "t": "Chamada com crachás",
+    "e": 1,
+    "c": [
+     "EO",
+     "EF"
+    ],
+    "b": [
+     "EI03EO02",
+     "EI03EF03"
+    ],
+    "j": "cracha",
+    "m": "Crachás de toda a turma e um quadro de presença (“Quem veio hoje?”).",
+    "p": [
+     "Todos os dias, espalhe os crachás sobre uma mesa ou no chão.",
+     "Cada criança procura o seu e o coloca no quadro de presença.",
+     "Leiam juntos os nomes de quem veio e de quem faltou."
+    ],
+    "q": [
+     "Como você sabe que esse é o seu nome?",
+     "De quem é este crachá que sobrou?"
+    ],
+    "a": "Um ajudante do dia entrega os crachás dos colegas.",
+    "o": "Reconhece o próprio nome entre os outros? Em que pistas se apoia: a foto, a primeira letra, o tamanho do nome?"
+   },
+   {
+    "n": 17,
+    "novo": 1,
+    "t": "Quantas letras tem o meu nome?",
+    "e": 3,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET07",
+     "EI03ET01"
+    ],
+    "j": null,
+    "m": "Crachás e tampinhas ou blocos de montar.",
+    "p": [
+     "Cada criança coloca uma tampinha embaixo de cada letra do seu nome.",
+     "Empilhem as tampinhas e comparem as torres.",
+     "Organizem os nomes do mais curto para o mais comprido."
+    ],
+    "q": [
+     "Quem tem o nome mais comprido? E o mais curto?",
+     "Alguém tem a mesma quantidade de letras que você?"
+    ],
+    "a": "Registrem em um cartaz os nomes com 3 letras, com 4 letras, com 5 letras e assim por diante.",
+    "o": "Faz a correspondência de uma tampinha para cada letra? Compara quantidades?"
+   },
+   {
+    "n": 18,
+    "novo": 1,
+    "t": "Letra no corpo",
+    "e": 5,
+    "c": [
+     "CG",
+     "EO"
+    ],
+    "b": [
+     "EI03CG03",
+     "EI03EO03"
+    ],
+    "j": null,
+    "m": "Espaço livre, colchonetes e uma câmera ou celular para fotografar.",
+    "p": [
+     "Mostre uma letra grande e simples, como T, L, X ou O.",
+     "Sozinhas, em duplas ou em trios, as crianças formam a letra com o corpo.",
+     "Fotografe e monte um alfabeto de corpos da turma."
+    ],
+    "q": [
+     "Como podemos fazer essa letra com o corpo?",
+     "De quantos amigos precisamos?"
+    ],
+    "a": "Cada grupo cria uma letra e os outros adivinham qual é.",
+    "o": "Combina com os colegas como montar a letra? Observa o modelo para ajustar a posição?"
+   },
+   {
+    "n": 19,
+    "novo": 1,
+    "t": "Letras da natureza",
+    "e": 5,
+    "c": [
+     "ET",
+     "TS"
+    ],
+    "b": [
+     "EI03ET01",
+     "EI03TS02"
+    ],
+    "j": null,
+    "m": "Gravetos, folhas secas, pedrinhas e sementes recolhidos do chão do pátio.",
+    "p": [
+     "No pátio, recolham materiais que já estão no chão, sem arrancar plantas.",
+     "Cada criança monta a inicial do seu nome com o que recolheu.",
+     "Observem juntos: os gravetos servem para as linhas retas. E para as curvas, o que funciona melhor?"
+    ],
+    "q": [
+     "Que material você usou para a parte redonda?",
+     "Sua letra ficou grande ou pequena?"
+    ],
+    "a": "Fotografem as letras e devolvam os materiais ao lugar de onde vieram.",
+    "o": "Compara as propriedades dos materiais: reto, curvo, grande, pequeno?"
+   },
+   {
+    "n": 20,
+    "novo": 1,
+    "t": "Brincadeira cantada dos nomes",
+    "e": 6,
+    "c": [
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EO03"
+    ],
+    "j": null,
+    "m": "Cantigas de roda que incluem o nome das crianças e os crachás.",
+    "p": [
+     "Cantem uma cantiga em que o nome de cada criança entra na letra.",
+     "Quando o nome é cantado, a criança levanta o crachá.",
+     "Brinquem de inventar frases em que tudo começa igual: “Bia gosta de bola, banana e...”."
+    ],
+    "q": [
+     "Que palavra começa igual ao seu nome?",
+     "Vamos inventar uma frase engraçada para o Davi?"
+    ],
+    "a": "Registrem as frases inventadas em um cartaz, com desenhos das crianças.",
+    "o": "Brinca com o som inicial das palavras? Sugere palavras que começam igual?"
+   }
+  ],
+  "BNCC": {
+   "EI03EO02": "Agir de maneira independente, com confiança em suas capacidades, reconhecendo suas conquistas e limitações.",
+   "EI03EO03": "Ampliar as relações interpessoais, desenvolvendo atitudes de participação e cooperação.",
+   "EI03EO04": "Comunicar suas ideias e sentimentos a pessoas e grupos diversos.",
+   "EI03CG02": "Demonstrar controle e adequação do uso de seu corpo em brincadeiras e jogos, escuta e reconto de histórias, atividades artísticas, entre outras possibilidades.",
+   "EI03CG03": "Criar movimentos, gestos, olhares e mímicas em brincadeiras, jogos e atividades artísticas como dança, teatro e música.",
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET01": "Estabelecer relações de comparação entre objetos, observando suas propriedades.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças.",
+   "EI03ET07": "Relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: curiosidade pela escrita, escuta de histórias e hipóteses sobre o que está escrito, sempre a partir do nome próprio."
+   ],
+   "EO": [
+    "O eu, o outro e o nós",
+    "c1",
+    "O nome faz parte da identidade. Ao reconhecer o seu nome e o dos colegas, a criança se percebe como alguém do grupo."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "A letra também se aprende com o corpo: caminhar sobre ela, pescar, modelar, traçar com o dedo."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "Na colagem, na pintura e na modelagem, a criança explora a letra como forma e como traço."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "Comparar, classificar e contar letras: igual e diferente, mais e menos, nome comprido e nome curto."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "Meu nome",
+    "Reconhecer o próprio nome",
+    "c1"
+   ],
+   [
+    2,
+    "Minha letra",
+    "Reconhecer a letra inicial do nome",
+    "c2"
+   ],
+   [
+    3,
+    "Os nomes dos amigos",
+    "Perceber letras nos nomes dos colegas",
+    "c3"
+   ],
+   [
+    4,
+    "Letras iguais",
+    "Encontrar letras iguais",
+    "c4"
+   ],
+   [
+    5,
+    "Outras letras",
+    "Conhecer aos poucos outras letras",
+    "c5"
+   ],
+   [
+    6,
+    "Letras e palavras",
+    "Associar letras a palavras muito conhecidas",
+    "c6"
+   ]
+  ]
+ },
+ "familia": {
+  "title": "Minha Família",
+  "F": [
+   {
+    "n": 1,
+    "t": "Quem faz parte da família?",
+    "e": 1,
+    "c": [
+     "EO",
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EO06",
+     "EI03EF01",
+     "EI03CG03"
+    ],
+    "j": "quem",
+    "h": "Oralidade, diversidade e vocabulário.",
+    "tela": "Aparecem personagens diferentes: mulheres, homens, avós, crianças, bebê e bichos de estimação. A criança escolhe quem vai morar na casa e monta uma família. Depois, monta outra, bem diferente da primeira.",
+    "m": "Bonecos, fantoches de palito ou figuras recortadas de pessoas de idades e aparências variadas; uma caixa de papelão para ser a casa.",
+    "p": [
+     "Em roda, apresente os bonecos e deixe as crianças nomearem cada um do jeito delas.",
+     "Cada criança escolhe quem vai morar na casa de papelão e apresenta a família que montou.",
+     "Brinquem de casinha com as famílias criadas, trocando os papéis."
+    ],
+    "q": [
+     "Quem mora nesta casa?",
+     "Quem cuida de quem nesta família?",
+     "Todas as famílias são iguais?"
+    ],
+    "a": "Leia um livro de literatura infantil sobre famílias diferentes e compare com as famílias montadas pela turma.",
+    "o": "Nomeia as pessoas (mãe, vovô, bebê)? Aceita que as famílias dos colegas sejam diferentes da sua?"
+   },
+   {
+    "n": 2,
+    "t": "Minha família",
+    "e": 1,
+    "c": [
+     "ET",
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03ET06",
+     "EI03EF01",
+     "EI03EO04"
+    ],
+    "j": "minha",
+    "h": "Identidade e linguagem.",
+    "tela": "A criança escolhe um desenho para ser ela mesma e, depois, personagens para representar as pessoas importantes da sua família. Tudo fica em um retrato, guardado no aparelho.",
+    "m": "Papel, giz de cera ou lápis de cor; se possível, uma foto da família trazida de casa.",
+    "p": [
+     "Peça que cada criança desenhe as pessoas importantes da sua família.",
+     "Em roda, quem quiser mostra o desenho e conta quem são as pessoas.",
+     "Escreva, na frente da criança, o que ela ditar sobre o desenho."
+    ],
+    "q": [
+     "Quem você desenhou?",
+     "O que vocês gostam de fazer juntos?",
+     "Quem mora com você? Quem cuida de você?"
+    ],
+    "a": "Monte um mural “Nossas famílias” com os desenhos e as legendas ditadas pelas crianças.",
+    "o": "Fala sobre a própria família com confiança? Usa palavras de parentesco (mãe, tio, avó)?"
+   },
+   {
+    "n": 3,
+    "t": "Quem é quem?",
+    "e": 2,
+    "c": [
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EO06"
+    ],
+    "j": "quemE",
+    "h": "Escuta e associação.",
+    "tela": "A voz diz uma palavra, por exemplo “vovó”. A criança procura a personagem entre três ou quatro figuras. Depois do toque, a palavra aparece escrita embaixo.",
+    "m": "Cartões com figuras de pessoas da família (mãe, pai, vovó, vovô, irmã, irmão, bebê).",
+    "p": [
+     "Espalhe os cartões no centro da roda.",
+     "Diga uma palavra e convide uma criança a pegar o cartão correspondente.",
+     "Converse sobre os outros jeitos de chamar aquela pessoa: vó, vovó, nona, mainha, painho."
+    ],
+    "q": [
+     "Como você chama a sua avó?",
+     "Quem aqui tem irmão ou irmã?"
+    ],
+    "a": "Diga adivinhas: “É a mãe da minha mãe. Quem é?”.",
+    "o": "Associa a palavra ouvida à figura? Conhece mais de um jeito de nomear a mesma pessoa?"
+   },
+   {
+    "n": 4,
+    "t": "Palavra e personagem",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF03",
+     "EI03EF09"
+    ],
+    "j": "palavra",
+    "h": "Associação entre imagem, fala e escrita.",
+    "tela": "Cada personagem aparece com a palavra escrita embaixo (VOVÓ, PAI, BEBÊ). Ao tocar, a voz pronuncia a palavra. Depois, a criança junta três palavras com as personagens.",
+    "m": "Cartões com figura e palavra em letra bastão maiúscula; uma segunda cópia só das palavras.",
+    "p": [
+     "Mostre cada cartão e leia a palavra passando o dedo embaixo das letras.",
+     "Entregue as palavras soltas e peça que as crianças coloquem cada uma sobre o cartão igual.",
+     "Deixem os cartões expostos na sala, como um cartaz de palavras da família."
+    ],
+    "q": [
+     "Onde está escrito “vovó”? Como você sabe?",
+     "Essa palavra começa com que letra?"
+    ],
+    "a": "Retire as figuras e deixe só as palavras, para a criança tentar reconhecer algumas.",
+    "o": "Percebe que a palavra escrita representa a palavra falada? Usa a primeira letra como pista?"
+   },
+   {
+    "n": 5,
+    "t": "Descubra a primeira letra",
+    "e": 3,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "primeira",
+    "h": "Reconhecimento da letra inicial.",
+    "tela": "Aparece a palavra MÃE com a personagem. A voz diz “mãe começa com M” e a criança escolhe a letra M entre três letras. Nas últimas rodadas, a voz só pergunta, e as letras são mais parecidas.",
+    "m": "Cartões das palavras da família e letras móveis.",
+    "p": [
+     "Mostre a palavra e fale devagar, alongando o comecinho.",
+     "Peça que as crianças passem o dedo sobre a primeira letra.",
+     "Cada criança procura, nas letras móveis, a letra igual e a coloca sobre o cartão."
+    ],
+    "q": [
+     "Onde começa a palavra?",
+     "Tem alguém na turma com o nome começando com essa letra?"
+    ],
+    "a": "Compare duas palavras: PAI e VOVÓ começam com a mesma letra?",
+    "o": "Aponta a primeira letra do lado esquerdo, o começo da escrita?"
+   },
+   {
+    "n": 6,
+    "t": "Caça à letra",
+    "e": 3,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03EF07"
+    ],
+    "j": "caca",
+    "h": "Discriminação visual.",
+    "tela": "“Encontre a letra M de mãe.” As letras ficam espalhadas pelo cenário da casa, no quarto, no banheiro, na sala, na cozinha e no telhado. A criança toca nas três letras iguais. Os móveis também falam o nome deles.",
+    "m": "Letras de papel escondidas pela sala; uma “lupa” de papel-cartão; embalagens, livros e calendário.",
+    "p": [
+     "Escolha uma letra já conhecida, como o M de mãe, e mostre-a em tamanho grande.",
+     "Com as lupas, as crianças procuram a letra escondida pela sala.",
+     "Cada achado é mostrado ao grupo e comparado com o modelo."
+    ],
+    "q": [
+     "Onde mais essa letra aparece?",
+     "Essa é igual ou só parecida?"
+    ],
+    "a": "Proponha a caçada em casa, com a família: trazer uma embalagem ou um recorte com a letra.",
+    "o": "Diferencia a letra procurada de outras de formato parecido (M e N, P e R)?"
+   },
+   {
+    "n": 7,
+    "t": "Quem começa igual?",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF09"
+    ],
+    "j": "igual",
+    "h": "Consciência fonológica inicial.",
+    "tela": "A palavra MÃE fica no centro, com figuras em volta: mala, macaco, bola e gato. A criança toca nas que começam com o mesmo som. A voz confirma: “mala começa com M, igual a mãe”.",
+    "m": "Figuras de objetos e animais conhecidos; um cartão com a palavra MÃE (ou PAI, VOVÓ).",
+    "p": [
+     "Fale o nome de cada figura com a turma.",
+     "Pergunte quais começam igual à palavra do cartão.",
+     "Juntem as figuras que começam igual e inventem outras palavras com o mesmo começo."
+    ],
+    "q": [
+     "O que você escuta no comecinho de “mala”?",
+     "“Bola” começa igual a “mãe”?"
+    ],
+    "a": "Brinquem de “Lá vai a barquinha carregada de…” com palavras que começam com o mesmo som.",
+    "o": "Percebe que palavras diferentes podem começar com o mesmo som?"
+   },
+   {
+    "n": 8,
+    "t": "Complete a palavra",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "completa",
+    "h": "Composição da palavra.",
+    "tela": "Aparecem a personagem e a palavra sem a primeira letra (_ÃE). A criança arrasta, ou toca, a letra M entre três opções para completar a palavra.",
+    "m": "Cartões com a palavra sem a primeira letra e letras móveis ou tampinhas com letras.",
+    "p": [
+     "Mostre a figura e diga a palavra.",
+     "Mostre o cartão incompleto e pergunte qual letra está faltando.",
+     "A criança escolhe a letra e completa a palavra; a turma lê junto."
+    ],
+    "q": [
+     "Qual letra está faltando?",
+     "E se eu colocar outra letra, fica a mesma palavra?"
+    ],
+    "a": "Esconda outra letra da palavra, como a última.",
+    "o": "Escolhe a letra pelo som do começo, pelo formato ou ao acaso?"
+   },
+   {
+    "n": 9,
+    "t": "Monte a palavra",
+    "e": 4,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "monta",
+    "h": "Sequência das letras.",
+    "tela": "Aparecem a palavra modelo (PAI, CASA, VOVÓ) e as letras embaralhadas. A criança arrasta ou toca nas letras para montar a palavra. Na última rodada há letras a mais.",
+    "m": "Cartões com as palavras e letras móveis.",
+    "p": [
+     "Entregue o cartão modelo e as letras da palavra, embaralhadas.",
+     "A criança monta a palavra embaixo do modelo, comparando letra por letra.",
+     "Leiam juntos, passando o dedo da esquerda para a direita."
+    ],
+    "q": [
+     "Qual letra vem primeiro? E depois?",
+     "Tem alguma letra que aparece duas vezes?"
+    ],
+    "a": "Vire o modelo para baixo depois que a criança olhar bem, e desvire para conferir.",
+    "o": "Respeita a ordem das letras? Começa pela esquerda?"
+   },
+   {
+    "n": 10,
+    "t": "Letras perdidas",
+    "e": 4,
+    "c": [
+     "ET",
+     "CG"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03CG05"
+    ],
+    "j": "perdidas",
+    "h": "Reconhecimento de letras.",
+    "tela": "As letras de CASA estão escondidas atrás dos móveis de uma casa. A criança toca nos móveis para procurar e coloca cada letra achada no lugar dela, na palavra. Alguns móveis escondem surpresas.",
+    "m": "Letras da palavra escondidas pela sala ou em uma caixa com tampinhas; cartão com a palavra em letras vazadas.",
+    "p": [
+     "Conte que as letras da palavra CASA fugiram e se esconderam.",
+     "As crianças procuram as letras.",
+     "Cada letra achada é colocada sobre a letra igual, no cartão."
+    ],
+    "q": [
+     "Que letra você achou?",
+     "Onde ela fica na palavra?"
+    ],
+    "a": "Esconda também letras que não são da palavra, para a criança separar.",
+    "o": "Reconhece a letra achada e encontra o lugar dela na palavra?"
+   },
+   {
+    "n": 11,
+    "t": "Qual palavra é igual?",
+    "e": 5,
+    "c": [
+     "ET"
+    ],
+    "b": [
+     "EI03ET05",
+     "EI03ET01"
+    ],
+    "j": "iguais",
+    "h": "Memória e comparação visual.",
+    "tela": "O modelo mostra CASA. Entre as opções CASA, GATO e BOLA, a criança toca na palavra igual. As rodadas seguintes trazem palavras mais parecidas, como VOVÓ e VOVÔ, MÃE e MÃO.",
+    "m": "Pares de cartões com palavras (dois de cada) e alguns cartões de palavras parecidas.",
+    "p": [
+     "Mostre um cartão modelo.",
+     "Espalhe três ou quatro cartões e peça que achem o igual.",
+     "Comparem letra por letra, apontando com o dedo."
+    ],
+    "q": [
+     "Como você sabe que é igual?",
+     "O que é diferente nesta outra?"
+    ],
+    "a": "Jogue memória com os pares de palavras.",
+    "o": "Compara a palavra inteira ou só a primeira letra?"
+   },
+   {
+    "n": 12,
+    "t": "Palavra grande ou pequena?",
+    "e": 5,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET01",
+     "EI03ET07",
+     "EI03EF02"
+    ],
+    "j": "tamanho",
+    "h": "Percepção da extensão das palavras.",
+    "tela": "Duas palavras aparecem como trens de letras, por exemplo VÓ e FAMÍLIA. A criança compara e toca na maior ou na menor; os vagões são contados. A última rodada compara BOI e FORMIGA.",
+    "m": "Cartões com palavras curtas e compridas; tampinhas ou blocos de montar.",
+    "p": [
+     "Falem as duas palavras batendo uma palma para cada pedacinho.",
+     "Coloquem uma tampinha embaixo de cada letra.",
+     "Comparem as fileiras: qual ficou mais comprida?"
+    ],
+    "q": [
+     "Qual palavra demora mais para falar?",
+     "O boi é grande. A palavra BOI é grande?"
+    ],
+    "a": "Comparem os nomes das crianças: quem tem o nome mais comprido da turma?",
+    "o": "Separa o tamanho da palavra do tamanho do objeto que ela nomeia?"
+   },
+   {
+    "n": 13,
+    "t": "Meu nome e minha família",
+    "e": 6,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET06",
+     "EI03EF09"
+    ],
+    "j": "nomes",
+    "h": "Escrita significativa.",
+    "tela": "Com a ajuda de um adulto, a criança escreve os nomes das pessoas da sua família, tocando nas letras ou digitando. Os nomes ficam guardados só no aparelho.",
+    "m": "Bilhete para as famílias pedindo os nomes das pessoas que moram com a criança; tiras de papel.",
+    "p": [
+     "Com os nomes enviados pelas famílias, escreva cada um em uma tira, na frente da criança.",
+     "A criança copia do jeito dela ou monta com letras móveis.",
+     "Cada uma apresenta os nomes da sua família na roda."
+    ],
+    "q": [
+     "Como se chama a sua mãe? E o seu avô?",
+     "Qual desses nomes é o mais comprido?"
+    ],
+    "a": "Peça que a criança escreva, do jeito dela, um bilhete ou um convite para alguém da família.",
+    "o": "Reconhece o nome de algum familiar? Arrisca-se a escrever do seu jeito?"
+   },
+   {
+    "n": 14,
+    "t": "Letras da minha família",
+    "e": 6,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "letras",
+    "h": "Relação entre nome e letra.",
+    "tela": "O jogo mostra os crachás com os nomes cadastrados e destaca a letra inicial de cada um. A criança descobre a primeira letra, compara com a do seu nome e acha o crachá que começa com uma letra.",
+    "m": "Tiras com os nomes dos familiares e o crachá da criança.",
+    "p": [
+     "Cada criança circula a primeira letra dos nomes da sua família.",
+     "Compare com o crachá: alguém da família começa com a mesma letra que você?",
+     "Montem um cartaz da turma com as letras iniciais das famílias."
+    ],
+    "q": [
+     "Qual é a letra da sua mãe?",
+     "Quem na sua família tem a letra igual à sua?"
+    ],
+    "a": "Procure, nos nomes da família, todas as letras que também estão no nome da criança.",
+    "o": "Relaciona cada nome à sua letra inicial? Compara as iniciais de dois nomes?"
+   },
+   {
+    "n": 15,
+    "t": "Álbum da família",
+    "e": 6,
+    "c": [
+     "TS",
+     "ET",
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03TS02",
+     "EI03ET06",
+     "EI03EF06",
+     "EI03EO03"
+    ],
+    "j": "album",
+    "h": "Linguagem, identidade e escrita.",
+    "tela": "O álbum tem uma página para a criança, uma para cada pessoa da família e uma com todos juntos, com os nomes escritos. A criança vira as páginas e enfeita cada uma com figurinhas.",
+    "m": "Folhas dobradas e grampeadas, fotos ou desenhos, lápis de cor e cola.",
+    "p": [
+     "Cada criança monta o seu álbum: uma página para cada pessoa.",
+     "Ela desenha ou cola a foto e escreve o nome, com apoio do modelo.",
+     "Organize uma roda de leitura dos álbuns, em duplas."
+    ],
+    "q": [
+     "Quem está nesta página?",
+     "O que você quer escrever sobre essa pessoa?"
+    ],
+    "a": "Escreva, como escriba, uma frase ditada pela criança em cada página.",
+    "o": "Conta a história da família com as suas palavras? Escreve os nomes com apoio do modelo?"
+   },
+   {
+    "n": 16,
+    "t": "História das famílias",
+    "e": 6,
+    "c": [
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EO06",
+     "EI03EO01",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta, vocabulário e respeito às diferentes famílias.",
+    "tela": "Uma pequena história apresenta famílias diferentes: a da Bia, a do Téo, a da Lara, a do Davi e a da Nina. A criança toca nas personagens e nos objetos para ouvir as palavras. Depois, responde a uma pergunta e conta sobre a sua família.",
+    "m": "Livros de literatura infantil sobre famílias; fantoches ou bonecos.",
+    "p": [
+     "Leia a história e mostre as ilustrações com calma.",
+     "Converse sobre as famílias que aparecem.",
+     "As crianças recontam a história com os fantoches."
+    ],
+    "q": [
+     "Com quem o Téo mora? E a Nina?",
+     "O que todas essas famílias têm de parecido?"
+    ],
+    "a": "Criem juntos uma página nova da história, com uma família inventada pela turma.",
+    "o": "Reconta partes da história? Fala das diferenças entre as famílias com respeito?"
+   }
+  ],
+  "BNCC": {
+   "EI03EO01": "Demonstrar empatia pelos outros, percebendo que as pessoas têm diferentes sentimentos, necessidades e maneiras de pensar e agir.",
+   "EI03EO03": "Ampliar as relações interpessoais, desenvolvendo atitudes de participação e cooperação.",
+   "EI03EO04": "Comunicar suas ideias e sentimentos a pessoas e grupos diversos.",
+   "EI03EO06": "Manifestar interesse e respeito por diferentes culturas e modos de vida.",
+   "EI03CG03": "Criar movimentos, gestos, olhares e mímicas em brincadeiras, jogos e atividades artísticas como dança, teatro e música.",
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF06": "Produzir suas próprias histórias orais e escritas (escrita espontânea), em situações com função social significativa.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET01": "Estabelecer relações de comparação entre objetos, observando suas propriedades.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças.",
+   "EI03ET06": "Relatar fatos importantes sobre seu nascimento e desenvolvimento, a história dos seus familiares e da sua comunidade.",
+   "EI03ET07": "Relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: falar sobre a família, ouvir histórias e levantar hipóteses sobre como se escrevem as palavras que a criança mais usa."
+   ],
+   "EO": [
+    "O eu, o outro e o nós",
+    "c1",
+    "A família é o primeiro grupo da criança. Ao falar da sua e conhecer as dos colegas, ela constrói identidade e aprende a respeitar modos de vida diferentes."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Arrastar, encaixar e montar as letras com as mãos; brincar de casinha e de faz de conta com o corpo inteiro."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "No álbum e nos retratos, a criança desenha, cola e enfeita para contar quem é a sua família."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "Contar a história da família, comparar palavras, classificar letras e contar quantas letras cada palavra tem."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "Minha família",
+    "Falar sobre a família e as pessoas importantes",
+    "c1"
+   ],
+   [
+    2,
+    "Palavras da família",
+    "Ouvir e reconhecer as palavras da família",
+    "c2"
+   ],
+   [
+    3,
+    "A primeira letra",
+    "Perceber a letra e o som do começo das palavras",
+    "c3"
+   ],
+   [
+    4,
+    "Montando palavras",
+    "Montar palavras com as letras, usando o modelo",
+    "c4"
+   ],
+   [
+    5,
+    "Comparando palavras",
+    "Comparar palavras: iguais, diferentes, grandes e pequenas",
+    "c5"
+   ],
+   [
+    6,
+    "Nomes e histórias",
+    "Escrever os nomes da família e ouvir histórias",
+    "c6"
+   ]
+  ]
+ },
+ "escola": {
+  "title": "Minha Escola",
+  "F": [
+   {
+    "n": 1,
+    "t": "O caminho da escola",
+    "e": 1,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF07",
+     "EI03ET07"
+    ],
+    "j": "caminho",
+    "h": "Relato do percurso, sequência dos lugares e leitura de placas.",
+    "tela": "A criança escolhe como vai para a escola (a pé, de carro, de ônibus, de bicicleta, de van ou de moto) e segue um mapa, de casa até a escola, tocando nos lugares na ordem em que aparecem: padaria, praça, mercado e escola. Cada lugar ganha uma etiqueta com o seu nome. Depois ela olha o sinal para decidir a hora de atravessar na faixa, acha a placa em que está escrito ESCOLA e põe os lugares na ordem do caminho.",
+    "m": "Papel grande e canetas; caixas ou blocos para os lugares; bonecos ou carrinhos.",
+    "p": [
+     "Em roda, cada criança conta como vem para a escola e com quem.",
+     "Façam um passeio pelo quarteirão, ou olhem pelo portão, e listem o que há perto da escola. Leiam juntos as placas e os letreiros.",
+     "Montem no chão o caminho de uma criança: a casa, os lugares por onde ela passa e a escola. Um boneco faz o percurso enquanto a turma conta: primeiro, depois, no fim."
+    ],
+    "q": [
+     "O que você vê no caminho para a escola?",
+     "O que vem logo depois da sua casa? E antes da escola?",
+     "Onde a gente atravessa a rua? Com quem?"
+    ],
+    "a": "Cada criança desenha o seu caminho de casa até a escola e dita para o adulto o nome dos lugares. Com a turma, façam um gráfico de como cada um vem para a escola.",
+    "o": "Conta o percurso usando primeiro, depois e no fim? Percebe placas e letreiros como escrita? Sabe que se atravessa na faixa, com um adulto?"
+   },
+   {
+    "n": 2,
+    "t": "Arrume a mochila",
+    "e": 1,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03ET05"
+    ],
+    "j": "mochila",
+    "h": "Vocabulário da escola e classificação.",
+    "tela": "Aparecem objetos misturados: lápis, caderno, livro e lanche, mas também um sapo, uma cama, a lua. A criança arrasta ou toca só no que vai dentro da mochila. Cada objeto diz o seu nome.",
+    "m": "Uma mochila de verdade e objetos variados, alguns da escola e outros não.",
+    "p": [
+     "Em roda, mostre os objetos um a um e nomeiem juntos.",
+     "Cada criança escolhe um objeto e decide: vai ou não vai na mochila?",
+     "No fim, confiram o que ficou dentro e o que ficou fora."
+    ],
+    "q": [
+     "Para que serve este objeto?",
+     "Por que a cama não vai para a escola?"
+    ],
+    "a": "Façam com a turma uma lista ilustrada do material da mochila.",
+    "o": "Nomeia os objetos da escola? Explica a sua escolha?"
+   },
+   {
+    "n": 3,
+    "t": "Hora da chamada",
+    "e": 1,
+    "c": [
+     "EO",
+     "EF"
+    ],
+    "b": [
+     "EI03EO03",
+     "EI03EF03"
+    ],
+    "j": "chamada",
+    "h": "Reconhecimento do próprio nome e dos nomes dos colegas.",
+    "tela": "A professora chama um nome e a criança procura o crachá entre três ou quatro. A criança chamada aparece no quadro “Quem veio hoje?”. Na última rodada, o nome chamado é o da própria criança.",
+    "m": "Fichas com os nomes da turma e um quadro “Quem veio hoje?”.",
+    "p": [
+     "Espalhe as fichas dos nomes no centro da roda.",
+     "Chame um nome por vez: a criança chamada acha a sua ficha e a coloca no quadro.",
+     "Contem juntos quantos vieram e quantos faltaram."
+    ],
+    "q": [
+     "Como você sabe que este é o seu nome?",
+     "Qual nome começa igual ao seu?"
+    ],
+    "a": "Um ajudante do dia faz a chamada, entregando as fichas aos colegas.",
+    "o": "Acha o próprio nome sem ajuda? Reconhece o nome de algum colega?"
+   },
+   {
+    "n": 4,
+    "t": "O dia na escola",
+    "e": 1,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET07",
+     "EI03EF01"
+    ],
+    "j": "rotina",
+    "h": "Sequência temporal: primeiro, antes, depois.",
+    "tela": "O quadro da rotina mostra os momentos do dia (chegada, roda, lanche, parque, saída). A criança coloca os cartões na mesma ordem e depois responde o que vem antes e o que vem depois.",
+    "m": "Cartões com desenhos e palavras dos momentos do dia da sua turma.",
+    "p": [
+     "Monte com a turma o quadro da rotina do dia.",
+     "A cada momento que termina, uma criança vira o cartão.",
+     "No fim do dia, recontem a rotina olhando o quadro."
+    ],
+    "q": [
+     "O que a gente já fez hoje?",
+     "O que vem depois do lanche?"
+    ],
+    "a": "Retire um cartão e pergunte qual está faltando.",
+    "o": "Usa “antes”, “depois” e “primeiro” para falar do dia?"
+   },
+   {
+    "n": 5,
+    "t": "Etiquetas da sala",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF03",
+     "EI03EF09"
+    ],
+    "j": "etiquetas",
+    "h": "Associação entre palavra falada, objeto e palavra escrita.",
+    "tela": "A voz pergunta “onde está o livro?”. A criança toca no objeto dentro da sala desenhada, e uma etiqueta com a palavra fica colada nele.",
+    "m": "Tiras de papel, caneta grossa e fita adesiva.",
+    "p": [
+     "Escolham com a turma os lugares e objetos que vão ganhar etiqueta.",
+     "Escreva cada palavra na frente das crianças, em letra bastão.",
+     "As crianças colam a etiqueta no lugar certo."
+    ],
+    "q": [
+     "O que está escrito aqui? Como você descobriu?",
+     "Qual etiqueta é a mais comprida?"
+    ],
+    "a": "Troque duas etiquetas de lugar e peça que a turma descubra o engano.",
+    "o": "Usa o lugar e a primeira letra como pistas para “ler” a etiqueta?"
+   },
+   {
+    "n": 6,
+    "t": "Estojo das letras",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "estojo",
+    "h": "Reconhecimento da letra inicial.",
+    "tela": "Aparecem um objeto e a palavra (LIVRO). No estojo há lápis com letras: a criança pega o lápis da primeira letra da palavra. Nas últimas rodadas, as letras são parecidas.",
+    "m": "Cartões com figura e palavra; lápis ou palitos com letras coladas.",
+    "p": [
+     "Mostre o cartão e fale a palavra devagar.",
+     "A criança procura o lápis com a primeira letra.",
+     "Juntem os objetos que começam com a mesma letra."
+    ],
+    "q": [
+     "Com que letra começa?",
+     "Quem da turma tem essa letra no nome?"
+    ],
+    "a": "Procurem pela sala outras palavras que começam com a mesma letra.",
+    "o": "Aponta a primeira letra do lado esquerdo? Diferencia letras parecidas?"
+   },
+   {
+    "n": 7,
+    "t": "Palavra com palmas",
+    "e": 3,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03ET07"
+    ],
+    "j": "palmas",
+    "h": "Consciência silábica: as palavras têm pedacinhos.",
+    "tela": "A criança toca nas mãos uma vez para cada pedacinho da palavra (MO-CHI-LA), ouvindo cada parte. Depois, diz quantas palmas bateu.",
+    "m": "Nenhum. Podem usar tambor, chocalho ou bambolês no chão.",
+    "p": [
+     "Falem uma palavra devagar, batendo uma palma para cada pedacinho.",
+     "Repitam pulando ou andando: um passo para cada pedacinho.",
+     "Comparem duas palavras: qual tem mais palmas?"
+    ],
+    "q": [
+     "Quantas palmas tem o seu nome?",
+     "Qual palavra é mais comprida de falar?"
+    ],
+    "a": "Agrupem os nomes da turma pelo número de palmas.",
+    "o": "Separa a palavra em pedacinhos ao falar? Conta as palmas?"
+   },
+   {
+    "n": 8,
+    "t": "Qual rima?",
+    "e": 3,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03ET05"
+    ],
+    "j": "rimas",
+    "h": "Consciência fonológica: palavras que terminam igual.",
+    "tela": "Aparece uma palavra da escola (COLA) e três desenhos. A criança toca no que rima (BOLA). A voz fala as duas palavras e o final igual aparece destacado.",
+    "m": "Figuras de palavras que rimam; parlendas e cantigas.",
+    "p": [
+     "Recitem uma parlenda e parem antes da palavra que rima.",
+     "As crianças completam com a rima.",
+     "Brinquem de achar o par de cada figura."
+    ],
+    "q": [
+     "O que você escuta no final de “cola” e de “bola”?",
+     "Que outra palavra termina assim?"
+    ],
+    "a": "Inventem rimas com os nomes da turma.",
+    "o": "Percebe o final igual das palavras? Inventa rimas, mesmo sem sentido?"
+   },
+   {
+    "n": 9,
+    "t": "Palavra no quadro",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "quadro",
+    "h": "Sequência das letras, com apoio do modelo.",
+    "tela": "A palavra está escrita no quadro (GIZ, COLA, LIVRO). A criança arrasta ou toca nas letras para montar a palavra igual. Na última rodada há letras a mais.",
+    "m": "Letras móveis ou de ímã e cartões com as palavras.",
+    "p": [
+     "Escreva a palavra no quadro e leia com a turma.",
+     "As crianças montam a palavra com as letras móveis, olhando o modelo.",
+     "Leiam juntos, passando o dedo da esquerda para a direita."
+    ],
+    "q": [
+     "Qual letra vem primeiro?",
+     "Tem alguma letra do seu nome nesta palavra?"
+    ],
+    "a": "Cubra o modelo depois que a criança olhar bem e descubra para conferir.",
+    "o": "Respeita a ordem das letras? Começa pela esquerda?"
+   },
+   {
+    "n": 10,
+    "t": "Escreva com giz",
+    "e": 4,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "giz",
+    "h": "Coordenação do traço e forma das letras.",
+    "tela": "No quadro aparece uma letra pontilhada: primeiro a inicial do nome da criança, depois outras. Ela cobre a letra passando o dedo, com giz de várias cores.",
+    "m": "Giz de lousa no chão do pátio, areia, tinta ou massinha.",
+    "p": [
+     "Desenhe uma letra bem grande no chão.",
+     "As crianças caminham sobre ela e depois a cobrem com giz.",
+     "Repitam na areia, com o dedo."
+    ],
+    "q": [
+     "Essa letra tem linha reta ou curva?",
+     "Em que nome da turma ela aparece?"
+    ],
+    "a": "Deixe a criança escrever o nome do jeito dela, com giz, no chão.",
+    "o": "Controla o traço dentro de um caminho? Reconhece a letra que traçou?"
+   },
+   {
+    "n": 11,
+    "t": "Calendário da turma",
+    "e": 5,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03ET07"
+    ],
+    "j": "calendario",
+    "h": "O calendário como texto; comparação de palavras; sequência dos dias.",
+    "tela": "O calendário mostra os cinco dias de aula. A criança acha a palavra igual à do cartão (TERÇA; depois QUINTA, parecida com QUARTA), descobre que dia vem depois e conta os dias.",
+    "m": "Calendário grande da sala e cartões com os dias da semana.",
+    "p": [
+     "Todos os dias, marquem juntos o dia no calendário.",
+     "Uma criança procura o cartão do dia e o coloca no lugar.",
+     "Conversem sobre o que tem na escola naquele dia."
+    ],
+    "q": [
+     "Que dia é hoje? E amanhã?",
+     "Quantos dias faltam para a sexta?"
+    ],
+    "a": "Marquem no calendário os aniversários e os passeios da turma.",
+    "o": "Sabe para que serve o calendário? Compara as palavras dos dias?"
+   },
+   {
+    "n": 12,
+    "t": "Lista do lanche",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "lista",
+    "h": "A lista como texto que serve para lembrar; leitura com apoio.",
+    "tela": "A lista tem três alimentos. Na primeira rodada, cada linha tem figura e palavra; na segunda, só a palavra, que a criança pode ouvir ao tocar. Ela coloca na lancheira só o que está na lista.",
+    "m": "Papel grande e caneta; embalagens ou figuras de alimentos.",
+    "p": [
+     "Combine com a turma um lanche coletivo.",
+     "Escreva a lista do que precisa, com as crianças ditando.",
+     "No dia, confiram a lista, marcando cada item que chegou."
+    ],
+    "q": [
+     "O que está escrito nesta linha?",
+     "Para que serve uma lista?"
+    ],
+    "a": "Cada criança faz a sua lista, com desenhos e escrita do jeito dela.",
+    "o": "Entende que a lista guarda uma informação? Usa pistas para “ler”?"
+   },
+   {
+    "n": 13,
+    "t": "Combinados da turma",
+    "e": 5,
+    "c": [
+     "EO"
+    ],
+    "b": [
+     "EI03EO07",
+     "EI03EO04"
+    ],
+    "j": "combinados",
+    "h": "Convivência, respeito e fala sobre sentimentos.",
+    "tela": "Aparece uma atitude (guardar os brinquedos, empurrar o colega) e a criança decide se é um bom combinado. Os bons vão para o cartaz da turma; os outros ganham uma fala do que fazer no lugar.",
+    "m": "Cartolina, canetas e desenhos das crianças.",
+    "p": [
+     "Na roda, converse sobre o que ajuda a turma a brincar e aprender junto.",
+     "Escrevam os combinados com as palavras das crianças.",
+     "Cada criança ilustra um combinado; todos assinam o cartaz."
+    ],
+    "q": [
+     "O que a gente pode fazer quando alguém pega o nosso brinquedo?",
+     "Como você se sente quando alguém grita?"
+    ],
+    "a": "Retomem o cartaz quando houver um conflito, para a turma pensar em uma saída.",
+    "o": "Fala do que sente? Propõe saídas para um conflito sem bater ou gritar?"
+   },
+   {
+    "n": 14,
+    "t": "Biblioteca da escola",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF03",
+     "EI03EF08"
+    ],
+    "j": "biblioteca",
+    "h": "Escolha de livros pela capa, pelo título e pelas ilustrações.",
+    "tela": "O Téo pede um livro (“o livro do gato”). Nas primeiras rodadas, as capas têm desenho e título; depois, só o título, com a pista da primeira letra. Ao tocar, a capa mostra o desenho.",
+    "m": "Livros de literatura infantil ao alcance das crianças.",
+    "p": [
+     "Mostre algumas capas e pergunte sobre o que cada livro deve ser.",
+     "Cada criança escolhe um livro e explica por quê.",
+     "Leia um dos escolhidos e confiram as hipóteses."
+    ],
+    "q": [
+     "Sobre o que você acha que é este livro?",
+     "Onde está escrito o título?"
+    ],
+    "a": "Organizem um empréstimo semanal, com a ficha do nome de cada criança.",
+    "o": "Escolhe livros olhando a capa e as figuras? Aponta onde está o título?"
+   },
+   {
+    "n": 15,
+    "t": "Um dia na escola",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta de história, vocabulário e reconto na ordem.",
+    "tela": "A história acompanha a Nina da chegada à saída: sala, lanche, parquinho e biblioteca. A criança toca nas figuras para ouvir as palavras, depois coloca quatro cartões na ordem da história e conta sobre a sua escola.",
+    "m": "Livros sobre a escola; fantoches; papel para desenhar.",
+    "p": [
+     "Leia a história e converse sobre cada cena.",
+     "As crianças recontam, olhando as ilustrações.",
+     "Cada uma desenha a parte de que mais gostou."
+    ],
+    "q": [
+     "O que aconteceu primeiro? E no fim?",
+     "Do que você mais gosta na nossa escola?"
+    ],
+    "a": "Escrevam juntos a história de um dia da turma, com a professora como escriba.",
+    "o": "Reconta os fatos na ordem? Relaciona a história com o seu dia?"
+   },
+   {
+    "n": 16,
+    "t": "Minha carteirinha",
+    "e": 6,
+    "c": [
+     "EF",
+     "EO"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EO02"
+    ],
+    "j": "carteirinha",
+    "h": "Identidade e escrita do nome próprio.",
+    "tela": "A criança escolhe um desenho para ser ela, com opção de óculos e cadeira de rodas, e o nome da turma. A carteirinha aparece pronta, com o desenho, o nome e a turma.",
+    "m": "Cartões de papel, lápis de cor e o crachá com o nome.",
+    "p": [
+     "Cada criança desenha o próprio rosto no cartão.",
+     "Ela copia o nome do crachá, do jeito que conseguir.",
+     "A turma escolhe um símbolo para a carteirinha."
+    ],
+    "q": [
+     "Quais são as letras do seu nome?",
+     "O que você já sabe fazer sozinho na escola?"
+    ],
+    "a": "Usem a carteirinha na biblioteca da sala, para o empréstimo de livros.",
+    "o": "Escreve o nome com apoio do modelo? Reconhece as suas conquistas?"
+   }
+  ],
+  "BNCC": {
+   "EI03EO02": "Agir de maneira independente, com confiança em suas capacidades, reconhecendo suas conquistas e limitações.",
+   "EI03EO03": "Ampliar as relações interpessoais, desenvolvendo atitudes de participação e cooperação.",
+   "EI03EO04": "Comunicar suas ideias e sentimentos a pessoas e grupos diversos.",
+   "EI03EO07": "Usar estratégias pautadas no respeito mútuo para lidar com conflitos nas interações com crianças e adultos.",
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças.",
+   "EI03ET07": "Relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: as palavras e os textos que circulam no caminho e na escola (as placas da rua, a chamada, as etiquetas, o calendário, a lista, o cartaz, os livros) e os sons das palavras (pedacinhos e rimas)."
+   ],
+   "EO": [
+    "O eu, o outro e o nós",
+    "c1",
+    "A escola é o lugar do grupo: a chamada, os combinados e a carteirinha ajudam a criança a se ver como parte da turma e a cuidar da convivência."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Arrastar, encaixar, bater palmas e traçar com giz: a mão e o corpo também aprendem a escrita."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "No quadro de giz, a criança explora o traço e a forma das letras com liberdade."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "O caminho de casa até a escola organiza o espaço, e a rotina e o calendário organizam o tempo: primeiro, antes, depois, quantos dias. Classificar e contar aparecem em várias brincadeiras."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "Chegando na escola",
+    "Contar o caminho de casa até a escola e falar sobre os colegas e a rotina",
+    "c1"
+   ],
+   [
+    2,
+    "Palavras da sala",
+    "Reconhecer as palavras escritas na sala e a primeira letra",
+    "c2"
+   ],
+   [
+    3,
+    "Sons das palavras",
+    "Perceber os pedacinhos e as rimas das palavras",
+    "c3"
+   ],
+   [
+    4,
+    "No quadro de giz",
+    "Montar palavras e traçar letras",
+    "c4"
+   ],
+   [
+    5,
+    "Textos da escola",
+    "Conhecer o calendário, a lista e o cartaz de combinados",
+    "c5"
+   ],
+   [
+    6,
+    "Biblioteca e histórias",
+    "Escolher livros, ouvir histórias e escrever o nome",
+    "c6"
+   ]
+  ]
+ },
+ "bichos": {
+  "title": "Bichos do Jardim",
+  "F": [
+   {
+    "n": 1,
+    "t": "Quem mora no jardim?",
+    "e": 1,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03ET03"
+    ],
+    "j": "quem",
+    "h": "Vocabulário dos bichos e observação.",
+    "tela": "Aparece o jardim da Nina, com nove bichos espalhados: na lagoa, no arbusto, nas flores, na árvore. A voz pergunta onde está um deles. Quando a criança toca no bicho certo, ele ganha uma etiqueta com o nome.",
+    "m": "Lupa, pote transparente com furinhos, papel e lápis de cor. Um canteiro, um vaso ou o pátio da escola.",
+    "p": [
+     "Combinem os cuidados: olhar sem machucar e devolver cada bicho ao lugar.",
+     "Passeiem pelo pátio ou jardim procurando bichos pequenos: debaixo de folhas, nas flores, na terra.",
+     "Na roda, cada criança conta o que viu, e a turma faz uma lista dos bichos encontrados."
+    ],
+    "q": [
+     "Que bicho você encontrou? Onde ele estava?",
+     "Como ele é? O que estava fazendo?"
+    ],
+    "a": "Façam um mural “Bichos do nosso jardim”, com desenhos das crianças e etiquetas com os nomes.",
+    "o": "Nomeia os bichos? Descreve o que observou? Faz perguntas?"
+   },
+   {
+    "n": 2,
+    "t": "Que som é esse?",
+    "e": 1,
+    "c": [
+     "TS",
+     "EF"
+    ],
+    "b": [
+     "EI03TS03",
+     "EI03EF01"
+    ],
+    "j": "som",
+    "h": "Escuta atenta e discriminação de sons.",
+    "tela": "Toca a voz de um bicho (zum zum, croac, cri cri, miau, au au, piu piu) e aparecem três desenhos. A criança toca em quem faz aquele som e pode ouvir de novo quantas vezes quiser.",
+    "m": "A própria voz. Opcional: gravações de sons de bichos.",
+    "p": [
+     "De olhos fechados, a turma escuta os sons do pátio por um minuto e conta o que ouviu.",
+     "Um adulto imita a voz de um bicho, e as crianças adivinham. Depois, trocam os papéis.",
+     "Brinquem de “bicho forte e bicho fraco”: o mesmo som bem alto e bem baixinho."
+    ],
+    "q": [
+     "Que som é mais fino: o do passarinho ou o do sapo?",
+     "Que bicho canta de noite?"
+    ],
+    "a": "Montem uma “orquestra do jardim”: cada grupo é um bicho e canta quando o regente aponta.",
+    "o": "Reconhece e imita os sons? Percebe diferenças entre alto e baixo, fino e grosso?"
+   },
+   {
+    "n": 3,
+    "t": "Adivinha quem é",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "adivinha",
+    "h": "Escuta de um texto com pistas e levantamento de hipóteses.",
+    "tela": "A Nina fala uma adivinha, como “Ando bem devagar e levo a minha casa nas costas. Quem sou eu?”. A criança escolhe entre três bichos. Ao acertar, aparecem o desenho e o nome.",
+    "m": "Cartões com desenhos de bichos, uma caixa ou saco.",
+    "p": [
+     "Leia uma adivinha devagar, uma pista de cada vez.",
+     "As crianças dizem o que pensam e por quê: que pista ajudou?",
+     "Uma criança tira um cartão sem mostrar e dá pistas para a turma descobrir."
+    ],
+    "q": [
+     "Qual pista ajudou você a descobrir?",
+     "Que outra pista a gente pode dar sobre esse bicho?"
+    ],
+    "a": "Façam um livro de adivinhas da turma: o adulto escreve as pistas ditadas, e a resposta fica escondida atrás de uma aba.",
+    "o": "Escuta até o fim? Explica como chegou à resposta? Consegue dar pistas sem dizer o nome?"
+   },
+   {
+    "n": 4,
+    "t": "Flor da letra",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "flor",
+    "h": "Reconhecimento da letra inicial.",
+    "tela": "Aparecem um bicho com o nome escrito e quatro flores, cada uma com uma letra. A criança toca na flor da primeira letra do nome. Nas últimas rodadas, as letras são parecidas.",
+    "m": "Flores de papel com letras no miolo, cartões com desenhos e nomes de bichos.",
+    "p": [
+     "Espalhe as flores no chão, como um jardim.",
+     "Mostre um cartão e fale o nome do bicho, alongando o comecinho.",
+     "A criança leva o bicho até a flor da primeira letra do nome dele."
+    ],
+    "q": [
+     "Com que letra começa?",
+     "Quem da turma tem o nome começando com essa letra?"
+    ],
+    "a": "Cada criança faz a flor da letra do seu nome, e a turma monta o jardim dos nomes.",
+    "o": "Aponta a primeira letra do lado esquerdo? Diferencia letras parecidas?"
+   },
+   {
+    "n": 5,
+    "t": "Começa igual",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03ET05"
+    ],
+    "j": "igual",
+    "h": "Consciência do som inicial (aliteração).",
+    "tela": "A voz fala o nome de um bicho, como FORMIGA, e aparecem três desenhos. A criança toca no que começa igual (FOLHA). As palavras só aparecem depois do toque, porque a brincadeira é de ouvido.",
+    "m": "Figuras de bichos e de objetos, uma caixa.",
+    "p": [
+     "Fale duas palavras alongando o comecinho: “sssapo, sssapato”.",
+     "As crianças dizem se começam igual ou diferente.",
+     "Cada uma tira uma figura da caixa e procura outra que comece igual."
+    ],
+    "q": [
+     "Sapo e sapato começam igual? E sapo e gato?",
+     "Que outra palavra começa como o seu nome?"
+    ],
+    "a": "Inventem frases engraçadas em que tudo começa igual: “o sapo sapeca sobe no sofá”.",
+    "o": "Percebe pelo ouvido quando duas palavras começam igual? Arrisca outras palavras?"
+   },
+   {
+    "n": 6,
+    "t": "Memória dos bichos",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "memoria",
+    "h": "Reconhecimento global de palavras e relação entre figura e nome.",
+    "tela": "Cartas viradas para baixo. Na primeira rodada, os pares são iguais (desenho e nome nas duas cartas). Na segunda, uma carta tem o desenho e a outra tem só o nome. A voz fala o bicho a cada carta virada.",
+    "m": "Jogo da memória de papelão: cartas com o desenho e cartas com o nome dos bichos.",
+    "p": [
+     "Apresente as cartas abertas e leia os nomes com a turma.",
+     "Virem as cartas e joguem em duplas.",
+     "A cada par, a criança mostra a carta do nome e diz o que acha que está escrito."
+    ],
+    "q": [
+     "Como você sabe que aqui está escrito sapo?",
+     "Com que letra começa esta carta?"
+    ],
+    "a": "As crianças fazem novas cartas com outros bichos e, se quiserem, com os nomes da turma.",
+    "o": "Usa a primeira letra como pista para ler? Lembra onde viu a palavra?"
+   },
+   {
+    "n": 7,
+    "t": "Pulos do sapo",
+    "e": 3,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03ET07"
+    ],
+    "j": "pulos",
+    "h": "Consciência silábica: os pedacinhos das palavras.",
+    "tela": "O sapo pula nas folhas da lagoa, um pulo para cada pedacinho da palavra (BOR-BO-LE-TA). Cada folha mostra o pedacinho e a voz fala. Depois, a criança diz quantos pulos o sapo deu.",
+    "m": "Bambolês ou círculos de giz no chão.",
+    "p": [
+     "Desenhe quatro “folhas” em fila no chão.",
+     "A criança fala o nome de um bicho, pulando uma folha a cada pedacinho.",
+     "A turma conta os pulos e compara: qual nome foi mais longe?"
+    ],
+    "q": [
+     "Quantos pulos tem o seu nome?",
+     "Qual palavra tem mais pulos: sapo ou borboleta?"
+    ],
+    "a": "Separem figuras de bichos em caixas de um, dois, três e quatro pulos.",
+    "o": "Separa a palavra em pedacinhos ao falar? Conta os pulos? Percebe que bicho pequeno pode ter nome comprido?"
+   },
+   {
+    "n": 8,
+    "t": "Rima no jardim",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "rima",
+    "h": "Consciência de rimas em versos.",
+    "tela": "Aparece um versinho de duas linhas com a última palavra faltando: “A abelha faz o mel e voa pelo…”. A criança escolhe o desenho que completa a rima (CÉU). A voz lê o versinho inteiro.",
+    "m": "Cantigas, parlendas e quadrinhas de bichos conhecidas da turma.",
+    "p": [
+     "Cante ou recite com a turma até todos saberem de cor.",
+     "Recite de novo, parando antes da palavra que rima, para as crianças completarem.",
+     "Troquem a palavra final por outra que também rime e riam do resultado."
+    ],
+    "q": [
+     "Que palavra combina com mel? E com janela?",
+     "Essas duas terminam igual?"
+    ],
+    "a": "Criem com a turma versinhos novos para os bichos do jardim e registrem num cartaz.",
+    "o": "Completa rimas de ouvido? Percebe quando duas palavras terminam igual?"
+   },
+   {
+    "n": 9,
+    "t": "Fila das formigas",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "fila",
+    "h": "Sequência das letras na palavra, com apoio de modelo.",
+    "tela": "A palavra está escrita numa placa. Cada formiga carrega uma letra, e a criança arruma a fila para escrever igual: SAPO, GRILO, ABELHA. Na última rodada há formigas com letras a mais.",
+    "m": "Letras móveis e tiras com os nomes dos bichos.",
+    "p": [
+     "Mostre a tira com a palavra e leia com a turma.",
+     "A criança monta a palavra igual, com as letras móveis, logo abaixo da tira.",
+     "Leiam juntos passando o dedo, da esquerda para a direita."
+    ],
+    "q": [
+     "Qual letra vem primeiro? E por último?",
+     "Tem alguma letra do seu nome nesta palavra?"
+    ],
+    "a": "Cubra o modelo depois de montar e veja se a criança percebe quando uma letra troca de lugar.",
+    "o": "Respeita a ordem das letras? Compara com o modelo antes de colocar?"
+   },
+   {
+    "n": 10,
+    "t": "A letra que voou",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "voou",
+    "h": "Análise da palavra escrita: cada letra tem o seu lugar.",
+    "tela": "A palavra aparece completa na placa e, embaixo, com uma letra faltando. Três borboletas carregam letras. A criança compara com a placa e escolhe a letra que voou: primeiro a do começo, depois outras.",
+    "m": "Tiras com nomes de bichos e pregadores de roupa.",
+    "p": [
+     "Mostre a tira e leia a palavra com a turma.",
+     "Esconda uma letra com o pregador.",
+     "As crianças descobrem qual letra sumiu e a procuram entre as letras móveis."
+    ],
+    "q": [
+     "Que letra está faltando? Como você descobriu?",
+     "A palavra continua a mesma sem essa letra?"
+    ],
+    "a": "Façam o mesmo com os nomes das crianças: que letra do nome sumiu?",
+    "o": "Compara letra por letra? Percebe a falta de uma letra no começo, no meio e no fim?"
+   },
+   {
+    "n": 11,
+    "t": "Rastro do caracol",
+    "e": 4,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "rastro",
+    "h": "Coordenação do traço e forma das letras.",
+    "tela": "Uma letra pontilhada aparece na folha: a inicial da criança e, depois, letras dos bichos. Ela passa o dedo, e o caracol deixa um rastro colorido. A barra mostra quanto falta para cobrir.",
+    "m": "Areia ou farinha em bandeja, tinta, cola colorida, barbante.",
+    "p": [
+     "Desenhe uma letra bem grande em papel pardo.",
+     "As crianças cobrem a letra com o dedo molhado na tinta ou colando barbante.",
+     "Passem o dedo no “rastro” já seco, dizendo o nome da letra."
+    ],
+    "q": [
+     "Essa letra tem linha reta ou curva?",
+     "Em que nome da turma ela aparece?"
+    ],
+    "a": "No pátio, risquem letras gigantes com giz e andem em cima delas, devagar como o caracol.",
+    "o": "Controla o traço dentro da letra? Reconhece a letra que traçou?"
+   },
+   {
+    "n": 12,
+    "t": "Ficha do bicho",
+    "e": 5,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET03",
+     "EI03EF07"
+    ],
+    "j": "ficha",
+    "h": "Texto informativo: buscar e registrar informações.",
+    "tela": "Aparece a ficha de um bicho, com foto, nome e um campo vazio: onde mora ou o que come. A criança escolhe o desenho que completa (o passarinho mora no NINHO; o sapo come MOSQUITO).",
+    "m": "Livros e revistas sobre bichos, fichas em branco com os campos NOME, MORA e COME.",
+    "p": [
+     "Escolham um bicho e levantem o que a turma já sabe sobre ele.",
+     "Procurem juntos em livros ou vídeos: onde mora? O que come?",
+     "O adulto escreve na ficha o que as crianças ditam, e elas desenham."
+    ],
+    "q": [
+     "Onde a gente pode descobrir o que esse bicho come?",
+     "O que você já sabia? O que aprendeu de novo?"
+    ],
+    "a": "Montem um fichário dos bichos do jardim, para consultar e mostrar às famílias.",
+    "o": "Diferencia o que sabe do que precisa pesquisar? Entende para que serve a ficha?"
+   },
+   {
+    "n": 13,
+    "t": "Versinho da Nina",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF03"
+    ],
+    "j": "verso",
+    "h": "Texto de memória: ajustar o falado ao escrito e localizar palavras.",
+    "tela": "Um versinho de quatro linhas aparece escrito, e a voz lê. A criança procura no texto a palavra pedida (JOANINHA, DEDINHO, ASAS), comparando com o cartão “Procure”. Tocar em outra palavra faz a voz ler o que está escrito.",
+    "m": "O versinho escrito em cartaz, em letra bastão, e tiras com as palavras.",
+    "p": [
+     "Recitem o versinho várias vezes, até a turma saber de cor.",
+     "Leia apontando cada palavra no cartaz.",
+     "Entregue uma tira com uma palavra: a criança procura no cartaz onde ela está."
+    ],
+    "q": [
+     "Onde começa o versinho? Onde termina?",
+     "Que palavra aparece nesta linha?"
+    ],
+    "a": "Recortem o versinho em linhas e deixem que as crianças montem na ordem.",
+    "o": "Acompanha o texto com o dedo? Usa a primeira letra e o tamanho da palavra para achar?"
+   },
+   {
+    "n": 14,
+    "t": "Um dia no jardim",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta de história, sequência e reconto.",
+    "tela": "Uma história em seis páginas mostra o dia da joaninha Nina: ela encontra a formiga, a abelha, o sapo, a borboleta, o caracol e o grilo. A criança vira as páginas, toca nas figuras para ouvir as palavras e, depois, coloca os bichos na ordem em que apareceram.",
+    "m": "Fantoches ou figuras dos bichos em palitos.",
+    "p": [
+     "Conte a história usando as figuras.",
+     "Peça que as crianças recontem, colocando os bichos na ordem.",
+     "Conversem: e se a Nina encontrasse outro bicho? Como a história mudaria?"
+    ],
+    "q": [
+     "Quem a Nina encontrou primeiro? E por último?",
+     "Como termina a história?"
+    ],
+    "a": "A turma inventa um novo dia da Nina, e o adulto registra a história ditada.",
+    "o": "Reconta na ordem? Usa palavras como primeiro, depois e no fim?"
+   },
+   {
+    "n": 15,
+    "t": "Meu bichinho",
+    "e": 6,
+    "c": [
+     "TS",
+     "EF"
+    ],
+    "b": [
+     "EI03TS02",
+     "EI03EF09"
+    ],
+    "j": "meubicho",
+    "h": "Criação, autoria e escrita do nome.",
+    "tela": "A criança inventa um bichinho de jardim: escolhe a cor, o desenho das costas (pintinhas, listras ou estrelas) e se ele tem asas. Depois escolhe um nome e recebe um cartão com o bichinho, o nome dele e o nome de quem inventou.",
+    "m": "Massinha, sucata, papel, tinta, palitos.",
+    "p": [
+     "Cada criança cria o seu bicho com o material que escolher.",
+     "Ela inventa um nome e conta onde ele mora e o que come.",
+     "O adulto ajuda a escrever a etiqueta com o nome do bicho e o nome do autor."
+    ],
+    "q": [
+     "Como é o seu bicho? O que ele sabe fazer?",
+     "Com que letra começa o nome dele?"
+    ],
+    "a": "Organizem uma exposição “Bichos inventados”, com etiquetas e uma visita das famílias.",
+    "o": "Faz escolhas e explica? Reconhece o próprio nome como autor? Arrisca escrever o nome do bicho?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03TS03": "Reconhecer as qualidades do som (intensidade, duração, altura e timbre), utilizando-as em suas produções sonoras e ao ouvir músicas e sons.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET03": "Identificar e selecionar fontes de informações, para responder a questões sobre a natureza, seus fenômenos, sua conservação.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças.",
+   "EI03ET07": "Relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: os sons das palavras (o comecinho, os pedacinhos e as rimas), o nome escrito dos bichos e os textos que falam deles (a adivinha, o versinho, a ficha e a história)."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Arrastar as letras e traçar com o dedo: a mão acompanha o que o ouvido e o olho descobrem."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "A voz de cada bicho é um som para ouvir e comparar. No fim da trilha, a criança inventa e desenha o seu próprio bichinho."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "O jardim é lugar de observar e perguntar: quem mora ali, o que come, onde vive. Comparar e classificar aparecem em várias brincadeiras, e a ordem dos acontecimentos aparece na história."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "No jardim",
+    "Observar, ouvir e falar sobre os bichos",
+    "c1"
+   ],
+   [
+    2,
+    "O nome dos bichos",
+    "Reconhecer o nome escrito e o som do comecinho",
+    "c2"
+   ],
+   [
+    3,
+    "Sons das palavras",
+    "Perceber os pedacinhos e as rimas",
+    "c3"
+   ],
+   [
+    4,
+    "Letras e palavras",
+    "Montar palavras, achar a letra que falta e traçar",
+    "c4"
+   ],
+   [
+    5,
+    "Textos dos bichos",
+    "Conhecer a ficha e o versinho",
+    "c5"
+   ],
+   [
+    6,
+    "Histórias e invenções",
+    "Ouvir e recontar uma história e inventar um bichinho",
+    "c6"
+   ]
+  ]
+ },
+ "comidas": {
+  "title": "Da Feira para Casa",
+  "F": [
+   {
+    "n": 1,
+    "t": "Da feira para casa",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF07"
+    ],
+    "j": "caminho",
+    "h": "Relato do trajeto, sequência dos lugares e leitura de placas.",
+    "tela": "A criança escolhe como levar as compras (sacola, carrinho ou cesta) e segue um mapa, da feira até a casa, tocando nos lugares na ordem em que aparecem: padaria, sorveteria, praça e casa. Cada lugar ganha uma etiqueta com o nome. Depois ela acha a placa em que está escrito FEIRA e põe os lugares na ordem do caminho.",
+    "m": "Papel grande e canetas; caixas ou blocos para os lugares; um boneco e uma sacolinha.",
+    "p": [
+     "Em roda, cada criança conta onde a família compra as comidas e como leva as compras para casa.",
+     "Montem no chão o caminho da feira (ou do mercado) até a casa de uma criança, com os lugares por onde ela passa.",
+     "Um boneco faz o percurso enquanto a turma conta: primeiro, depois, no fim."
+    ],
+    "q": [
+     "O que você vê no caminho da feira até a sua casa?",
+     "O que vem logo depois da feira? E antes da sua casa?",
+     "Que placas e letreiros você já viu na rua?"
+    ],
+    "a": "Cada criança desenha o seu caminho e dita para o adulto o nome dos lugares. Se possível, façam um passeio até uma feira ou um mercado perto da escola.",
+    "o": "Conta o trajeto usando primeiro, depois e no fim? Percebe placas e letreiros como escrita?"
+   },
+   {
+    "n": 2,
+    "t": "Na barraca da feira",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "feira",
+    "h": "Vocabulário das comidas e nome escrito.",
+    "tela": "Aparece a feira, com três barracas: frutas, legumes e coisas do sítio. A voz pergunta onde está uma comida. Quando a criança toca na comida certa, ela ganha uma plaquinha com o nome.",
+    "m": "Frutas e legumes de verdade ou de brinquedo, caixotes, plaquinhas de papel.",
+    "p": [
+     "Montem uma barraca de feira na sala.",
+     "Nomeiem juntos cada comida e escrevam as plaquinhas: o adulto escreve, as crianças ditam.",
+     "Brinquem de feirante e freguês: “Quero uma banana, por favor!”"
+    ],
+    "q": [
+     "De qual destas comidas você gosta? Qual você nunca provou?",
+     "Como é a casca? E por dentro?"
+    ],
+    "a": "Façam uma degustação de frutas e registrem em um cartaz as preferidas da turma, com desenhos.",
+    "o": "Nomeia as comidas? Descreve cor, forma e sabor? Percebe que a plaquinha traz o nome?"
+   },
+   {
+    "n": 3,
+    "t": "O que é, o que é?",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "adivinha",
+    "h": "Escuta de um texto com pistas e levantamento de hipóteses.",
+    "tela": "O Chico fala uma adivinha, como “Sou cor de laranja, cresço debaixo da terra, e o coelho me adora. Quem sou eu?”. A criança escolhe entre três comidas. Ao acertar, aparecem o desenho e o nome.",
+    "m": "Uma caixa surpresa (ou saco de pano) com frutas e legumes.",
+    "p": [
+     "Leia uma adivinha devagar, uma pista de cada vez.",
+     "As crianças dizem o que pensam e por quê.",
+     "Uma criança põe a mão na caixa, sem olhar, e dá pistas do que está sentindo para a turma descobrir."
+    ],
+    "q": [
+     "Qual pista ajudou você a descobrir?",
+     "Que outra pista a gente pode dar sobre essa comida?"
+    ],
+    "a": "Façam um livro de adivinhas de comidas: o adulto escreve as pistas ditadas, e a resposta fica escondida atrás de uma aba.",
+    "o": "Escuta até o fim? Explica como chegou à resposta? Dá pistas sem dizer o nome?"
+   },
+   {
+    "n": 4,
+    "t": "De onde vem?",
+    "e": 1,
+    "c": [
+     "ET",
+     "EF"
+    ],
+    "b": [
+     "EI03ET03",
+     "EI03EF01"
+    ],
+    "j": "onde",
+    "h": "Origem dos alimentos: observar, perguntar e buscar informação.",
+    "tela": "Aparece uma comida, e a voz pergunta de onde ela vem. A criança escolhe entre três desenhos: a maçã nasce na árvore, a cenoura cresce na horta, o ovo vem da galinha, o leite vem da vaca, o mel é feito pelas abelhas.",
+    "m": "Sementes de feijão ou de alface, potes, terra; livros e vídeos sobre a origem dos alimentos.",
+    "p": [
+     "Levantem o que a turma já sabe: de onde vem o leite? E o ovo?",
+     "Plantem feijão ou alface e acompanhem o crescimento.",
+     "Procurem em livros o que ainda não sabem e registrem com desenhos."
+    ],
+    "q": [
+     "O que nasce na árvore? E debaixo da terra?",
+     "Como o leite chega até a nossa casa?"
+    ],
+    "a": "Montem um painel “De onde vem a nossa comida”, ligando cada alimento ao lugar de origem.",
+    "o": "Relaciona alimentos à origem? Diferencia o que sabe do que precisa pesquisar?"
+   },
+   {
+    "n": 5,
+    "t": "Cesta das letras",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "cesta",
+    "h": "Reconhecimento da letra inicial.",
+    "tela": "Aparecem uma comida, com o nome escrito, e três cestas, cada uma com uma letra. A criança arrasta a comida (ou toca na cesta) para a cesta da primeira letra do nome. Nas últimas rodadas, as letras são parecidas.",
+    "m": "Cestas ou caixas com letras, figuras ou embalagens de comidas.",
+    "p": [
+     "Coloque três cestas no chão, cada uma com uma letra.",
+     "Mostre uma figura e fale o nome, alongando o comecinho.",
+     "A criança põe a figura na cesta da primeira letra."
+    ],
+    "q": [
+     "Com que letra começa?",
+     "Quem da turma tem o nome começando com essa letra?"
+    ],
+    "a": "Façam a “feira do alfabeto”: uma comida para cada letra que a turma conseguir lembrar.",
+    "o": "Aponta a primeira letra do lado esquerdo? Diferencia letras parecidas?"
+   },
+   {
+    "n": 6,
+    "t": "Lista da feira",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "lista",
+    "h": "A lista como texto: ler para lembrar.",
+    "tela": "Aparece a lista da feira. Na primeira rodada, cada linha tem o desenho e a palavra; na segunda, só as palavras. A criança toca nas linhas para ouvir e pega, entre várias comidas, só as que estão na lista.",
+    "m": "Papel e caneta para a lista; comidas de brinquedo ou figuras; uma sacola.",
+    "p": [
+     "Combinem o que vão “comprar” e escrevam a lista: as crianças ditam, o adulto escreve.",
+     "Uma criança é a compradora: confere a lista e pega os itens.",
+     "Risquem juntos cada item comprado."
+    ],
+    "q": [
+     "Para que serve a lista?",
+     "Como você sabe que aqui está escrito banana?"
+    ],
+    "a": "Antes de uma receita com a turma, escrevam juntos a lista dos ingredientes e levem para casa.",
+    "o": "Entende para que serve a lista? Usa a primeira letra ou o desenho como pista?"
+   },
+   {
+    "n": 7,
+    "t": "Palavra igual",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "igual",
+    "h": "Comparação de palavras parecidas, letra por letra.",
+    "tela": "Aparece um cartão com o desenho e a palavra, como BOLO. Embaixo, três plaquinhas só com palavras parecidas: BOLO, BOLA, BALA. A criança acha a plaquinha igual. Quando erra, a voz lê o que está escrito ali.",
+    "m": "Tiras com palavras parecidas (BOLO, BOLA, BALA; PÃO, MÃO) e letras móveis.",
+    "p": [
+     "Mostre duas tiras, lado a lado, e leia com a turma.",
+     "Comparem letra por letra: o que é igual? O que mudou?",
+     "Montem as duas palavras com letras móveis e troquem só uma letra."
+    ],
+    "q": [
+     "O que mudou de uma palavra para a outra?",
+     "Se eu trocar esta letra, continua escrito bolo?"
+    ],
+    "a": "Procurem nomes parecidos na turma (ANA e ANITA, LUCAS e LUCA) e comparem.",
+    "o": "Compara da esquerda para a direita? Percebe que uma letra muda a palavra?"
+   },
+   {
+    "n": 8,
+    "t": "Biscoitos de palavra",
+    "e": 3,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03CG05"
+    ],
+    "j": "massa",
+    "h": "Consciência silábica: os pedacinhos das palavras.",
+    "tela": "A criança toca na tigela, e sai um biscoito para cada pedacinho da palavra (BA-NA-NA). Cada biscoito mostra o pedacinho, e a voz fala. No fim, a voz repete a palavra inteira, pedacinho por pedacinho.",
+    "m": "Massinha de modelar ou massa de biscoito de verdade.",
+    "p": [
+     "Fale o nome de uma comida bem devagar.",
+     "A criança faz uma bolinha de massinha para cada pedacinho que fala.",
+     "Coloquem as bolinhas em fila e “leiam” juntos, tocando em cada uma."
+    ],
+    "q": [
+     "Que pedacinho vem primeiro em banana? E por último?",
+     "Pão tem pedacinho curto ou comprido?"
+    ],
+    "a": "Façam o mesmo com os nomes das crianças: cada uma faz as bolinhas do seu nome.",
+    "o": "Separa a palavra em pedacinhos ao falar? Faz um gesto para cada pedacinho?"
+   },
+   {
+    "n": 9,
+    "t": "Rima na panela",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "rima",
+    "h": "Consciência de rimas.",
+    "tela": "Aparece uma comida, como TOMATE, e três desenhos. A criança toca no que rima (ABACATE). As palavras só aparecem escritas depois do toque, com o final destacado, porque a brincadeira é de ouvido.",
+    "m": "Figuras de comidas e parlendas conhecidas (“Um, dois, feijão com arroz”).",
+    "p": [
+     "Recitem uma parlenda de comida até a turma saber de cor.",
+     "Parem antes da palavra que rima, para as crianças completarem.",
+     "Espalhem figuras e procurem pares que rimam: limão e melão, pipoca e tapioca."
+    ],
+    "q": [
+     "Tomate e abacate terminam igual? E tomate e uva?",
+     "O que mais rima com pão?"
+    ],
+    "a": "Inventem com a turma uma “receita maluca” só com palavras que rimam.",
+    "o": "Percebe quando duas palavras terminam igual? Arrisca outras rimas?"
+   },
+   {
+    "n": 10,
+    "t": "Potes da cozinha",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF09"
+    ],
+    "j": "rotulos",
+    "h": "Leitura de rótulos: a escrita no dia a dia.",
+    "tela": "Numa prateleira há potes iguais, cada um com um rótulo: ARROZ, FEIJÃO, SAL, CAFÉ. A voz pede um deles, e a criança procura pelo rótulo. Nas últimas rodadas há dois potes que começam com a mesma letra (FEIJÃO e FARINHA).",
+    "m": "Embalagens vazias e limpas trazidas de casa; potes e etiquetas.",
+    "p": [
+     "Espalhem as embalagens e conversem: o que é isto? Como você sabe?",
+     "Procurem palavras e letras conhecidas nos rótulos.",
+     "Montem um mercadinho e escrevam etiquetas para os potes da sala."
+    ],
+    "q": [
+     "Onde está escrito o nome do produto?",
+     "Tem alguma letra do seu nome neste rótulo?"
+    ],
+    "a": "Recortem rótulos conhecidos e façam um “livro das coisas que eu já sei ler”.",
+    "o": "Usa letras e outras marcas para reconhecer o rótulo? Olha além da primeira letra quando precisa?"
+   },
+   {
+    "n": 11,
+    "t": "Sopa de letrinhas",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "sopa",
+    "h": "Sequência das letras na palavra, com apoio de modelo.",
+    "tela": "A palavra está escrita num cartão, e as letras boiam na sopa. A criança pega as letras e monta a palavra igual: OVO, BOLO, SOPA. Na última rodada a sopa tem letras a mais.",
+    "m": "Macarrão de letrinhas cru (ou letras móveis) e tiras com palavras.",
+    "p": [
+     "Mostre a tira com a palavra e leia com a turma.",
+     "A criança procura as letras e monta a palavra igual, logo abaixo da tira.",
+     "Leiam juntos passando o dedo, da esquerda para a direita."
+    ],
+    "q": [
+     "Qual letra vem primeiro? E por último?",
+     "Tem letra repetida nesta palavra?"
+    ],
+    "a": "Com o macarrão de letrinhas, cada criança monta e cola o próprio nome.",
+    "o": "Respeita a ordem das letras? Compara com o modelo antes de colocar?"
+   },
+   {
+    "n": 12,
+    "t": "Letra na farinha",
+    "e": 4,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "farinha",
+    "h": "Coordenação do traço e forma das letras.",
+    "tela": "Uma letra pontilhada aparece numa bandeja de farinha: a inicial da criança e, depois, letras de comidas. Ela passa o dedo e deixa o traço. A barra mostra quanto falta para cobrir a letra.",
+    "m": "Bandeja com farinha, fubá ou areia; cartões com letras.",
+    "p": [
+     "Espalhe uma camada fina de farinha na bandeja.",
+     "Mostre o cartão da letra e trace no ar com a turma.",
+     "A criança traça a letra na farinha com o dedo; para apagar, é só balançar a bandeja."
+    ],
+    "q": [
+     "Essa letra tem linha reta ou curva?",
+     "Em que nome da turma ela aparece?"
+    ],
+    "a": "Façam letras com massa de pão ou de biscoito e levem ao forno.",
+    "o": "Controla o traço? Reconhece a letra que traçou?"
+   },
+   {
+    "n": 13,
+    "t": "Receita de salada de frutas",
+    "e": 5,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03CG04"
+    ],
+    "j": "receita",
+    "h": "Texto instrucional: ingredientes e modo de fazer.",
+    "tela": "Aparece a receita da salada de frutas. Primeiro, a lista dos ingredientes: a criança põe na tigela só as frutas da receita. Depois, o modo de fazer: ela coloca os cartões na ordem (lavar, cortar, misturar, comer).",
+    "m": "Frutas, tigela, colheres, facas sem ponta, a receita escrita em cartaz.",
+    "p": [
+     "Leiam a receita no cartaz: o que vem escrito primeiro? E depois?",
+     "Lavem as mãos e as frutas. As crianças cortam as frutas macias com ajuda.",
+     "Misturem, sirvam e comam juntos."
+    ],
+    "q": [
+     "Para que serve a receita?",
+     "O que acontece se a gente não lavar as frutas?"
+    ],
+    "a": "Cada criança leva a receita para casa e conta à família como fez.",
+    "o": "Reconhece as partes da receita? Segue a ordem? Lava as mãos antes de mexer com a comida?"
+   },
+   {
+    "n": 14,
+    "t": "Cardápio do dia",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "cardapio",
+    "h": "Localizar palavras em um texto conhecido.",
+    "tela": "Um quadro mostra o cardápio do dia, só com palavras: ARROZ, FEIJÃO, SALADA, OVO, SUCO. A criança procura a palavra pedida, comparando com o cartão “Procure”. Cada comida achada vai para a bandeja.",
+    "m": "O cardápio da escola escrito em cartaz, em letra bastão.",
+    "p": [
+     "Antes do almoço ou do lanche, leiam o cardápio do dia.",
+     "Peça que as crianças achem uma palavra: onde está escrito arroz?",
+     "Depois da refeição, confiram: o que estava no cardápio estava no prato?"
+    ],
+    "q": [
+     "Com que letra começa esta palavra?",
+     "Qual é a palavra mais comprida do cardápio?"
+    ],
+    "a": "A turma monta o cardápio de um piquenique, com desenhos e palavras.",
+    "o": "Usa a primeira letra e o tamanho da palavra para achar? Entende para que serve o cardápio?"
+   },
+   {
+    "n": 15,
+    "t": "A sopa do Chico",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta de história, sequência e reconto.",
+    "tela": "Uma história em seis páginas: o Chico vai à feira, compra legumes, lava e corta em casa, cozinha a sopa na panela e almoça com os amigos. A criança vira as páginas, toca nas figuras para ouvir as palavras e, depois, põe os cartões na ordem dos acontecimentos.",
+    "m": "Fantoches ou figuras em palitos; uma panela e legumes de brinquedo.",
+    "p": [
+     "Conte a história usando os objetos.",
+     "Peça que as crianças recontem, encenando cada parte.",
+     "Conversem: e se o Chico fizesse um bolo? O que ele compraria?"
+    ],
+    "q": [
+     "Aonde o Chico foi primeiro? E depois?",
+     "Como termina a história?"
+    ],
+    "a": "A turma inventa uma nova receita para o Chico, e o adulto registra a história ditada.",
+    "o": "Reconta na ordem? Usa palavras como primeiro, depois e no fim?"
+   },
+   {
+    "n": 16,
+    "t": "Minha pizza",
+    "e": 6,
+    "c": [
+     "TS",
+     "EF"
+    ],
+    "b": [
+     "EI03TS02",
+     "EI03EF09"
+    ],
+    "j": "pizza",
+    "h": "Criação, autoria e escrita do nome.",
+    "tela": "A criança monta a sua pizza, tocando nos ingredientes: queijo, tomate, milho, azeitona, cogumelo e manjericão. A voz fala cada um. Depois ela escolhe um nome para a pizza e recebe um cartão com a pizza, o nome, os ingredientes e o nome de quem fez.",
+    "m": "Pratos de papelão, papel colorido, cola, massinha.",
+    "p": [
+     "Cada criança monta a sua pizza de papel com os “ingredientes” que escolher.",
+     "Ela dá um nome à pizza e conta o que pôs.",
+     "O adulto ajuda a escrever o nome da pizza e o nome do autor."
+    ],
+    "q": [
+     "O que tem na sua pizza?",
+     "Com que letra começa o nome dela?"
+    ],
+    "a": "Montem a “pizzaria da turma”, com cardápio escrito e ilustrado pelas crianças.",
+    "o": "Faz escolhas e explica? Reconhece o próprio nome como autor? Arrisca escrever o nome da pizza?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG04": "Adotar hábitos de autocuidado relacionados a higiene, alimentação, conforto e aparência.",
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET03": "Identificar e selecionar fontes de informações, para responder a questões sobre a natureza, seus fenômenos, sua conservação.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: os nomes das comidas, os sons das palavras (pedacinhos e rimas) e os textos que circulam na feira e na cozinha (as placas, a lista, os rótulos, a receita, o cardápio e a história)."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Arrastar, encaixar e traçar com o dedo: a mão acompanha o que o ouvido e o olho descobrem. A receita traz também os cuidados de lavar as mãos e os alimentos."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "A criança traça letras na farinha e, no fim da trilha, inventa e monta a sua própria pizza."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "De onde vem cada comida antes de chegar à feira? A trilha convida a observar, perguntar e comparar. Não há atividades de contagem nesta trilha."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "Da feira para casa",
+    "Contar o trajeto e falar sobre as comidas",
+    "c1"
+   ],
+   [
+    2,
+    "Os nomes das comidas",
+    "Reconhecer o nome escrito e a primeira letra",
+    "c2"
+   ],
+   [
+    3,
+    "Sons das palavras",
+    "Perceber os pedacinhos e as rimas",
+    "c3"
+   ],
+   [
+    4,
+    "Letras e palavras",
+    "Ler rótulos, montar palavras e traçar letras",
+    "c4"
+   ],
+   [
+    5,
+    "Textos da cozinha",
+    "Conhecer a receita e o cardápio",
+    "c5"
+   ],
+   [
+    6,
+    "Histórias e invenções",
+    "Ouvir e recontar uma história e inventar uma pizza",
+    "c6"
+   ]
+  ]
+ },
+ "brincar": {
+  "title": "Brincadeira Preferida",
+  "F": [
+   {
+    "n": 1,
+    "t": "O caminho do parquinho",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF07"
+    ],
+    "j": "caminho",
+    "h": "Relato do trajeto, sequência dos lugares e leitura de placas.",
+    "tela": "A criança escolhe o brinquedo que vai levar (bola, pipa ou corda) e segue um mapa, de casa até o parque, tocando nos lugares na ordem em que aparecem: padaria, sorveteria, praça e parque. Depois acha a placa PARQUE entre outras que também começam com P e põe os lugares na ordem do caminho.",
+    "m": "Papel grande e canetas; caixas ou blocos para os lugares; um boneco.",
+    "p": [
+     "Em roda, cada criança conta onde gosta de brincar e como chega lá.",
+     "Montem no chão o caminho de casa até um parque, com os lugares por onde se passa.",
+     "Um boneco faz o percurso levando um brinquedo, enquanto a turma conta: primeiro, depois, no fim."
+    ],
+    "q": [
+     "Onde você gosta de brincar?",
+     "O que você vê no caminho até lá?",
+     "O que vem logo depois da padaria? E antes do parque?"
+    ],
+    "a": "Façam um passeio até um parquinho ou uma praça perto da escola e observem as placas do caminho.",
+    "o": "Conta o trajeto usando primeiro, depois e no fim? Percebe placas e letreiros como escrita?"
+   },
+   {
+    "n": 2,
+    "t": "No parquinho",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "parque",
+    "h": "Vocabulário dos brinquedos e nome escrito.",
+    "tela": "Aparece o parquinho, com balanço, escorregador, gangorra, balde, bola, corda, pipa e peteca. A voz pergunta onde está um brinquedo. Quando a criança toca no certo, ele ganha uma plaquinha com o nome.",
+    "m": "Brinquedos de verdade, plaquinhas de papel.",
+    "p": [
+     "No pátio ou no parque, nomeiem juntos cada brinquedo.",
+     "Escrevam plaquinhas: o adulto escreve, as crianças ditam.",
+     "Brinquem de “o que é que eu estou vendo?” com as plaquinhas."
+    ],
+    "q": [
+     "De qual brinquedo você mais gosta?",
+     "Como se brinca nele? Que cuidados a gente tem?"
+    ],
+    "a": "Façam um cartaz do parque da escola, com desenhos e os nomes dos brinquedos.",
+    "o": "Nomeia os brinquedos? Explica como se brinca? Percebe que a plaquinha traz o nome?"
+   },
+   {
+    "n": 3,
+    "t": "O que é, o que é?",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "adivinha",
+    "h": "Escuta de um texto com pistas e levantamento de hipóteses.",
+    "tela": "O Pipo fala uma adivinha sobre um brinquedo: bola, pipa, balanço, escorregador, pião, corda ou peteca. A criança escolhe entre três desenhos. Ao acertar, a palavra aparece escrita.",
+    "m": "Uma caixa-surpresa com brinquedos.",
+    "p": [
+     "Leia uma pista de cada vez, devagar.",
+     "As crianças levantam hipóteses e dizem por quê.",
+     "Depois de descobrir, conversem sobre qual pista ajudou mais."
+    ],
+    "q": [
+     "Qual pista ajudou você a descobrir?",
+     "Que outra pista você daria?"
+    ],
+    "a": "A turma inventa adivinhas de brinquedos e o adulto escreve num cartaz.",
+    "o": "Escuta até o fim? Usa as pistas para justificar a resposta?"
+   },
+   {
+    "n": 4,
+    "t": "Esconde-esconde",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "esconde",
+    "h": "Leitura de nomes próprios e comparação pela primeira letra.",
+    "tela": "Os amigos se escondem atrás de arbustos com o nome de cada um. A criança acha o arbusto pedido, e o amigo aparece. Primeiro os nomes começam com letras diferentes; depois aparecem dois nomes com a mesma primeira letra. No fim, ela acha o próprio nome.",
+    "m": "Cartões com os nomes da turma.",
+    "p": [
+     "Brinquem de esconde-esconde: cada criança se esconde com o cartão do próprio nome.",
+     "Quem procura lê o cartão para dizer quem achou.",
+     "Troquem os cartões e comparem nomes parecidos."
+    ],
+    "q": [
+     "Como você sabe que este é o seu nome?",
+     "Quais nomes começam com a mesma letra?"
+    ],
+    "a": "Use os cartões de nomes em outras brincadeiras da semana.",
+    "o": "Reconhece o próprio nome e o dos colegas? Usa a primeira letra e as outras letras para diferenciar nomes?"
+   },
+   {
+    "n": 5,
+    "t": "Amarelinha das letras",
+    "e": 2,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "amarelinha",
+    "h": "Primeira letra das palavras, com o corpo.",
+    "tela": "Aparece um brinquedo com o nome escrito e uma amarelinha com letras no lugar dos números. A criança toca na casa da primeira letra, e o Pipo pula até lá. No começo as letras são bem diferentes; depois aparecem letras parecidas.",
+    "m": "Giz para desenhar uma amarelinha no chão, com letras nas casas.",
+    "p": [
+     "Desenhe a amarelinha com letras.",
+     "O adulto fala uma palavra, e a criança pula até a casa da primeira letra.",
+     "Depois, a criança escolhe uma letra e fala uma palavra que comece com ela."
+    ],
+    "q": [
+     "Com que letra começa “bola”?",
+     "Quem da turma tem o nome começando com essa letra?"
+    ],
+    "a": "Deixe a amarelinha das letras desenhada no pátio para as crianças brincarem livremente.",
+    "o": "Identifica a primeira letra? Diferencia letras parecidas?"
+   },
+   {
+    "n": 6,
+    "t": "Caixa de brinquedos",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "caixa",
+    "h": "A lista como texto que serve para lembrar.",
+    "tela": "A criança ouve cada linha da lista dos brinquedos do passeio e põe na caixa só o que está escrito. Na primeira vez a lista tem desenhos; na segunda, só palavras.",
+    "m": "Papel, caneta, uma caixa e brinquedos.",
+    "p": [
+     "Antes de um passeio ou de ir ao pátio, escrevam a lista dos brinquedos.",
+     "As crianças ditam e o adulto escreve.",
+     "Na hora de sair, conferem item por item."
+    ],
+    "q": [
+     "Para que serve uma lista?",
+     "Como você sabe o que está escrito aqui?"
+    ],
+    "a": "Cada criança faz a lista dos seus brinquedos preferidos, com desenhos.",
+    "o": "Compreende a função da lista? Tenta localizar palavras conhecidas?"
+   },
+   {
+    "n": 7,
+    "t": "Pula-corda das palavras",
+    "e": 3,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03CG05"
+    ],
+    "j": "corda",
+    "h": "Segmentação oral em pedacinhos (sílabas).",
+    "tela": "A criança ouve o nome de um brinquedo e toca na corda: a cada pulo do Pipo aparece um pedacinho da palavra, e a voz fala o pedacinho. As palavras vão de bola até escorregador.",
+    "m": "Corda, ou apenas pular no lugar.",
+    "p": [
+     "Pulem corda falando os nomes dos brinquedos: um pulo para cada pedacinho.",
+     "Façam o mesmo com os nomes da turma.",
+     "Brinquem de falar a palavra “bem devagar”, sentindo os pedacinhos."
+    ],
+    "q": [
+     "Qual palavra tem muitos pedacinhos?",
+     "Qual tem poucos?"
+    ],
+    "a": "Cantem parlendas de pular corda que a turma conhece.",
+    "o": "Separa a palavra em pedacinhos com o corpo? Percebe palavras mais longas e mais curtas?"
+   },
+   {
+    "n": 8,
+    "t": "Rima no parquinho",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "rima",
+    "h": "Consciência de rimas.",
+    "tela": "A criança ouve o nome de um brinquedo e escolhe, entre três desenhos, o que rima com ele (peteca e boneca, pião e balão, carrinho e passarinho, bola e cola, castelo e martelo). A palavra só aparece depois do toque.",
+    "m": "Cartões com desenhos.",
+    "p": [
+     "Falem pares de palavras em voz alta, alongando o final.",
+     "Brinquem com parlendas e cantigas de roda.",
+     "Inventem rimas novas com os nomes dos brinquedos."
+    ],
+    "q": [
+     "O que rima com bola?",
+     "E com pipa?"
+    ],
+    "a": "Façam um varal de rimas com desenhos das crianças.",
+    "o": "Percebe o som final igual? Inventa rimas, mesmo com palavras inventadas?"
+   },
+   {
+    "n": 9,
+    "t": "Palavra igual",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "igual",
+    "h": "Comparação de palavras letra por letra.",
+    "tela": "A criança vê uma palavra com o desenho (bola, pipa, dado, carrinho, pião) e acha a plaquinha igual entre palavras parecidas, como CARRINHO, CARINHO e CAMINHO.",
+    "m": "Fichas com palavras parecidas.",
+    "p": [
+     "Mostre duas palavras parecidas e compare letra por letra.",
+     "Façam o mesmo com nomes parecidos da turma.",
+     "Brinquem de trocar uma letra e ver a palavra mudar."
+    ],
+    "q": [
+     "O que é igual? O que é diferente?",
+     "Que letra muda?"
+    ],
+    "a": "Jogo da memória com palavras parecidas.",
+    "o": "Compara as palavras da esquerda para a direita? Percebe que uma letra muda a palavra?"
+   },
+   {
+    "n": 10,
+    "t": "Caixas da brinquedoteca",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF09"
+    ],
+    "j": "etiquetas",
+    "h": "Leitura de etiquetas e comparação de palavras.",
+    "tela": "Na brinquedoteca, cada caixa tem uma etiqueta que diz o que tem dentro. A criança acha a caixa pedida; ao acertar, o brinquedo aparece. Nas últimas rodadas, duas etiquetas começam com a mesma letra.",
+    "m": "Caixas, etiquetas com nome e desenho, brinquedos.",
+    "p": [
+     "Ponham etiquetas nas caixas de brinquedos da sala.",
+     "Na hora de guardar, as crianças leem as etiquetas para achar a caixa certa.",
+     "Troquem as etiquetas de lugar e conversem: como saber o que tem dentro?"
+    ],
+    "q": [
+     "Como você sabe o que tem nesta caixa?",
+     "Que outras etiquetas você já viu?"
+    ],
+    "a": "Organizem a brinquedoteca da turma com etiquetas feitas pelas crianças.",
+    "o": "Usa a etiqueta para saber o conteúdo? Compara além da primeira letra?"
+   },
+   {
+    "n": 11,
+    "t": "Letras de massinha",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "massinha",
+    "h": "Montagem de palavras com apoio de um modelo.",
+    "tela": "A criança pega letras de massinha e monta a palavra do cartão (bola, pipa, corda), comparando letra por letra. Na última, há letras a mais.",
+    "m": "Massinha, cartões com palavras e com os nomes da turma.",
+    "p": [
+     "Cada criança modela as letras do próprio nome, olhando o cartão.",
+     "Montem palavras do parque com letras de massinha.",
+     "Comparem a palavra montada com o modelo."
+    ],
+    "q": [
+     "Qual letra vem agora?",
+     "Como você sabe?"
+    ],
+    "a": "Exponham os nomes de massinha numa mesa da sala.",
+    "o": "Segue a ordem do modelo? Localiza a letra certa?"
+   },
+   {
+    "n": 12,
+    "t": "Letra na areia",
+    "e": 4,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "areia",
+    "h": "Traçado de letras com o dedo.",
+    "tela": "A criança cobre uma letra passando o dedo na areia: a primeira letra do nome, depois B de bola, P de pipa ou C de corda. A barra mostra quanto falta.",
+    "m": "Tanque de areia, bandeja com areia ou farinha, giz.",
+    "p": [
+     "Desenhe a letra grande e a criança passa o dedo por cima.",
+     "No tanque de areia, cada criança escreve a primeira letra do nome.",
+     "Diga o nome da letra enquanto ela traça."
+    ],
+    "q": [
+     "Que letra é esta?",
+     "Onde mais você vê essa letra?"
+    ],
+    "a": "Escrevam letras e nomes com giz no chão do pátio.",
+    "o": "Acompanha a forma da letra? Reconhece e nomeia a letra?"
+   },
+   {
+    "n": 13,
+    "t": "Cantiga de roda",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "cantiga",
+    "h": "A cantiga como texto de memória: localizar palavras conhecidas.",
+    "tela": "Aparece a cantiga “Ciranda, cirandinha” (de domínio público) escrita em letra bastão. A criança acha as palavras CIRANDA, VAMOS, VOLTA (que começa com a mesma letra de VAMOS) e DAR, que rima com CIRANDAR.",
+    "m": "Cartaz com a cantiga em letra bastão.",
+    "p": [
+     "Cantem a cantiga em roda, de mãos dadas.",
+     "Mostrem o cartaz e leiam juntos, apontando cada palavra.",
+     "Procurem palavras: onde está escrito ciranda? E vamos?"
+    ],
+    "q": [
+     "Que palavras se repetem na cantiga?",
+     "Que palavras rimam?"
+    ],
+    "a": "Façam um caderno de cantigas da turma, ilustrado pelas crianças.",
+    "o": "Ajusta o que canta ao que está escrito? Localiza palavras conhecidas?"
+   },
+   {
+    "n": 14,
+    "t": "Bilhete para brincar",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "bilhete",
+    "h": "Escrita com uma função: chamar alguém para brincar.",
+    "tela": "A criança acha a palavra BRINCAR, escolhe um amigo e uma brincadeira e assina, encontrando o próprio nome. O bilhete aparece pronto: o nome do amigo, “VAMOS BRINCAR?”, a brincadeira e o nome dela.",
+    "m": "Papel, canetinhas.",
+    "p": [
+     "Cada criança dita para o adulto um bilhete chamando um colega para brincar.",
+     "Ela desenha a brincadeira e assina como sabe.",
+     "Entreguem os bilhetes e brinquem juntos."
+    ],
+    "q": [
+     "Para quem é o seu bilhete?",
+     "Do que vocês vão brincar?"
+    ],
+    "a": "Uma “caixa de correio” na sala para bilhetes entre colegas.",
+    "o": "Reconhece o próprio nome? Arrisca escrever? Percebe que escrevemos para alguém ler?"
+   },
+   {
+    "n": 15,
+    "t": "A pipa da Lara",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta, leitura das imagens e reconto.",
+    "tela": "A história da pipa da Lara, em seis páginas: o dia de vento, a pipa que sobe, que fica presa na árvore e que o vento solta. Depois, a criança põe cartões na ordem dos acontecimentos e conta com quem gosta de brincar.",
+    "m": "Livros sobre brincadeiras, uma pipa de papel.",
+    "p": [
+     "Leia a história mostrando as imagens.",
+     "Peça que as crianças recontem com as próprias palavras.",
+     "Façam pipas de papel (sem linha) para brincar no pátio."
+    ],
+    "q": [
+     "O que aconteceu primeiro?",
+     "Como terminou?",
+     "O que você faria se a sua pipa ficasse presa?"
+    ],
+    "a": "A turma inventa um novo final e o adulto escreve.",
+    "o": "Reconta em sequência? Usa palavras da história?"
+   },
+   {
+    "n": 16,
+    "t": "Minha brincadeira preferida",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "preferida",
+    "h": "Expressão de preferências e o próprio nome como autoria.",
+    "tela": "A criança escolhe a sua brincadeira preferida entre pipa, bola, amarelinha, corda, esconde-esconde e balanço. Depois acha o próprio nome e recebe um cartão com a brincadeira e o nome dela.",
+    "m": "Papel, lápis de cor, um cartaz grande.",
+    "p": [
+     "Cada criança desenha a sua brincadeira preferida.",
+     "Ela dita o nome da brincadeira para o adulto escrever.",
+     "Ela escreve o próprio nome como sabe e cola o desenho no cartaz da turma."
+    ],
+    "q": [
+     "Qual é a sua brincadeira preferida? Por quê?",
+     "Com quem você brinca?"
+    ],
+    "a": "Montem o cartaz “Nossas brincadeiras preferidas” e brinquem, a cada dia, a preferida de uma criança.",
+    "o": "Expressa preferências e explica? Reconhece o próprio nome como autor?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: os nomes dos brinquedos e das brincadeiras, os nomes dos amigos, os sons das palavras (pedacinhos e rimas) e os textos ligados ao brincar (as placas, a lista, as etiquetas, a cantiga de roda, o bilhete e a história)."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Pular, arrastar, encaixar e traçar com o dedo: a mão e o corpo acompanham o que o ouvido e o olho descobrem. A amarelinha e o pula-corda levam as letras e os pedacinhos para o movimento."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "A criança traça letras na areia e monta palavras com letras de massinha."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "A trilha trabalha a sequência do caminho e da história (primeiro, depois, no fim). Não há atividades de contagem nesta trilha: a amarelinha tem letras no lugar dos números."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "O caminho do parquinho",
+    "Ir até o parque e conversar sobre os brinquedos",
+    "c1"
+   ],
+   [
+    2,
+    "Os nomes das brincadeiras",
+    "Ler nomes, achar a primeira letra e usar uma lista",
+    "c2"
+   ],
+   [
+    3,
+    "Sons das palavras",
+    "Perceber os pedacinhos e as rimas",
+    "c3"
+   ],
+   [
+    4,
+    "Letras e palavras",
+    "Comparar, ler etiquetas, montar palavras e traçar letras",
+    "c4"
+   ],
+   [
+    5,
+    "Textos do brincar",
+    "Cantar uma cantiga de roda e escrever um bilhete",
+    "c5"
+   ],
+   [
+    6,
+    "Histórias e preferências",
+    "Ouvir e recontar uma história e contar a brincadeira preferida",
+    "c6"
+   ]
+  ]
+ },
+ "roda": {
+  "title": "Cantigas de Roda",
+  "F": [
+   {
+    "n": 1,
+    "t": "A caminho da roda",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF07"
+    ],
+    "j": "caminho",
+    "h": "Relato do trajeto e leitura de placas.",
+    "tela": "A criança escolhe um instrumento (chocalho, pandeiro ou sino), segue o mapa de casa até a praça, passando pela padaria, pelo mercado e pela escola, e acha a placa PRAÇA entre palavras que também começam com P.",
+    "m": "Instrumentos ou sucata, papel grande.",
+    "p": [
+     "Conversem sobre onde as crianças brincam de roda.",
+     "Desenhem o caminho até uma praça.",
+     "Leiam as placas do caminho."
+    ],
+    "q": [
+     "Onde você brinca de roda?",
+     "O que tem no caminho?"
+    ],
+    "a": "Um passeio até a praça mais próxima da escola.",
+    "o": "Conta o trajeto em ordem? Percebe as placas como escrita?"
+   },
+   {
+    "n": 2,
+    "t": "Que som é esse?",
+    "e": 1,
+    "c": [
+     "EF",
+     "TS"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "escute",
+    "h": "Discriminação auditiva e nomes dos instrumentos.",
+    "tela": "A criança ouve o som de um instrumento (tambor, chocalho, pandeiro, sino, flauta, apito) e escolhe qual é. O nome aparece depois do toque.",
+    "m": "Instrumentos de verdade ou feitos com sucata, um pano.",
+    "p": [
+     "Esconda os instrumentos atrás de um pano.",
+     "Toque um de cada vez: qual é?",
+     "Façam instrumentos com garrafas, latas e grãos."
+    ],
+    "q": [
+     "Que som parece chuva? E trovão?",
+     "Qual é o som mais forte?"
+    ],
+    "a": "Uma bandinha da turma.",
+    "o": "Distingue os sons? Nomeia os instrumentos?"
+   },
+   {
+    "n": 3,
+    "t": "Brinquedo escondido",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "sombra",
+    "h": "Escuta de pistas e brinquedos tradicionais.",
+    "tela": "Um brinquedo aparece só como sombra. A criança ouve uma pista e escolhe entre três brinquedos (pião, peteca, ioiô, bilboquê, cavalinho de pau, boneca). Ao acertar, a sombra se ilumina e o nome aparece.",
+    "m": "Brinquedos antigos, lanterna e lençol para teatro de sombras.",
+    "p": [
+     "Façam sombras dos brinquedos com a lanterna.",
+     "A turma adivinha pela forma e pelas pistas.",
+     "Pergunte às famílias que brinquedos tinham na infância."
+    ],
+    "q": [
+     "Como você descobriu?",
+     "Você conhece esse brinquedo?"
+    ],
+    "a": "Uma exposição de brinquedos das famílias.",
+    "o": "Usa as pistas e a forma? Conhece brinquedos tradicionais?"
+   },
+   {
+    "n": 4,
+    "t": "De mãos dadas",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "roda",
+    "h": "Leitura de nomes próprios na roda.",
+    "tela": "As crianças estão em roda na praça, cada uma com o nome. O Tico quer dar a mão para uma delas, e a criança acha o nome. Depois aparecem dois nomes com a mesma primeira letra e, no fim, o próprio nome.",
+    "m": "Cartões com os nomes da turma.",
+    "p": [
+     "Ponham os cartões no chão, em círculo.",
+     "Cada criança acha o seu nome para entrar na roda.",
+     "Troquem os cartões e procurem de novo."
+    ],
+    "q": [
+     "Como você achou o seu nome?",
+     "Que nomes começam igual?"
+    ],
+    "a": "Usem os cartões em todas as rodas da semana.",
+    "o": "Reconhece o próprio nome e o dos colegas?"
+   },
+   {
+    "n": 5,
+    "t": "Xilofone das letras",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "xilofone",
+    "h": "Primeira letra das palavras.",
+    "tela": "Aparece um brinquedo ou instrumento com o nome escrito, e um xilofone com uma letra em cada tecla. A criança toca a tecla da primeira letra; cada tecla faz uma nota.",
+    "m": "Xilofone ou garrafas com água em alturas diferentes, etiquetas com letras.",
+    "p": [
+     "Ponham uma letra em cada tecla.",
+     "O adulto fala uma palavra; a criança toca a tecla da primeira letra.",
+     "Inventem músicas tocando as letras do nome."
+    ],
+    "q": [
+     "Com que letra começa pião?",
+     "Que tecla tem a letra do seu nome?"
+    ],
+    "a": "O “xilofone dos nomes” da turma.",
+    "o": "Identifica a primeira letra? Diferencia letras parecidas?"
+   },
+   {
+    "n": 6,
+    "t": "Arrumando os brinquedos",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "prateleira",
+    "h": "Leitura de etiquetas e organização.",
+    "tela": "A criança guarda cada brinquedo na prateleira, levando-o até a etiqueta com o nome certo.",
+    "m": "Prateleira da sala, etiquetas com nome e desenho.",
+    "p": [
+     "Etiquetem os lugares dos brinquedos.",
+     "Na hora de guardar, a criança lê a etiqueta.",
+     "Troquem as etiquetas de lugar e confiram."
+    ],
+    "q": [
+     "Como você sabe onde vai a bola?",
+     "Que letra começa peteca?"
+    ],
+    "a": "Uma brinquedoteca com etiquetas feitas pela turma.",
+    "o": "Usa a etiqueta para organizar? Compara palavras?"
+   },
+   {
+    "n": 7,
+    "t": "A roda dos pedacinhos",
+    "e": 3,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03CG05"
+    ],
+    "j": "girar",
+    "h": "Segmentação oral em pedacinhos.",
+    "tela": "A criança ouve o nome de um brinquedo e toca no Tico: a roda gira um passo e mostra um pedacinho da palavra, que a voz fala.",
+    "m": "Espaço para a roda.",
+    "p": [
+     "Façam a roda e deem um passo para o lado a cada pedacinho.",
+     "Falem nomes de brinquedos e da turma.",
+     "Comparem palavras com poucos e muitos pedacinhos."
+    ],
+    "q": [
+     "Qual palavra fez a roda girar mais?",
+     "E o seu nome?"
+    ],
+    "a": "A roda dos nomes, no começo do dia.",
+    "o": "Separa a palavra em pedacinhos com o corpo?"
+   },
+   {
+    "n": 8,
+    "t": "O par que rima",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "rimapar",
+    "h": "Identificação de rimas entre pares.",
+    "tela": "Aparecem três pares de figuras. A criança ouve cada par e escolhe aquele que rima (pião e balão, boneca e peteca, sapo e pato, janela e panela, mão e pão).",
+    "m": "Cartões com figuras.",
+    "p": [
+     "Mostre pares de figuras e falem juntos.",
+     "Separem os pares que rimam.",
+     "Inventem versos com eles."
+    ],
+    "q": [
+     "Por que esse par rima?",
+     "O que rima com o seu nome?"
+    ],
+    "a": "Um jogo da memória de rimas.",
+    "o": "Percebe o som final? Explica a rima?"
+   },
+   {
+    "n": 9,
+    "t": "Palavra comprida, palavra curta",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF02"
+    ],
+    "j": "comprida",
+    "h": "Pensar sobre a palavra e não sobre o objeto (realismo nominal).",
+    "tela": "A criança compara duas palavras faladas (pião e bilboquê, bola e cavalinho, boi e formiguinha, sol e passarinho) e escolhe a mais comprida. Depois, as palavras aparecem escritas. O boi é grande, mas a palavra é curta!",
+    "m": "Figuras de coisas grandes e pequenas.",
+    "p": [
+     "Pergunte: qual palavra é maior, boi ou formiguinha?",
+     "Falem devagar, batendo palmas.",
+     "Escrevam as duas e comparem."
+    ],
+    "q": [
+     "O boi é grande. E a palavra boi?",
+     "Que palavra comprida você conhece?"
+    ],
+    "a": "Um varal de palavras curtas e compridas.",
+    "o": "Separa o tamanho da palavra do tamanho do objeto?"
+   },
+   {
+    "n": 10,
+    "t": "Portas das letras",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "portas",
+    "h": "Relação entre letra e palavra.",
+    "tela": "O Tico guardou brinquedos atrás de portinhas com letras. A criança abre a porta da letra pedida e encontra o brinquedo com o nome escrito.",
+    "m": "Caixa com portinhas de papel, figuras.",
+    "p": [
+     "Monte portinhas com letras.",
+     "Atrás de cada uma, ponha uma figura que começa com a letra.",
+     "A criança abre e lê o nome."
+    ],
+    "q": [
+     "O que você acha que tem atrás da porta do P?",
+     "Por quê?"
+    ],
+    "a": "Um calendário de portinhas com as letras dos nomes da turma.",
+    "o": "Antecipa palavras pela letra?"
+   },
+   {
+    "n": 11,
+    "t": "Blocos de montar",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "blocos",
+    "h": "Montagem de palavras com modelo.",
+    "tela": "A criança monta BOLA, PIPA e PETECA com blocos de letras, comparando com o cartão. Na última, há blocos a mais.",
+    "m": "Blocos com letras coladas.",
+    "p": [
+     "Mostre o cartão.",
+     "A criança monta a palavra com os blocos.",
+     "Comparem letra por letra."
+    ],
+    "q": [
+     "Qual bloco vem agora?",
+     "Que outra palavra dá para montar?"
+    ],
+    "a": "Montem os nomes da turma com blocos.",
+    "o": "Segue a ordem do modelo?"
+   },
+   {
+    "n": 12,
+    "t": "Letra de fita",
+    "e": 4,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "fita",
+    "h": "Traçado de letras com o corpo e o dedo.",
+    "tela": "A criança “dança” com uma fita colorida por cima de uma letra até cobri-la: a primeira letra do nome, P de pião, B de bola ou R de roda.",
+    "m": "Fitas presas em palitos, papel e giz.",
+    "p": [
+     "Desenhem letras grandes no ar com a fita.",
+     "Depois, tracem no papel.",
+     "Digam o nome da letra."
+    ],
+    "q": [
+     "Que letra você dançou?",
+     "Ela está no seu nome?"
+    ],
+    "a": "Uma apresentação de dança das letras.",
+    "o": "Acompanha a forma da letra?"
+   },
+   {
+    "n": 13,
+    "t": "A cantiga no cartaz",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "cartaz",
+    "h": "Localizar palavras num texto que se sabe de cor.",
+    "tela": "Aparece a cantiga “A roda do Tico”, escrita para esta atividade. A criança acha TICO, RODA, TAMBOR (entre palavras com T) e GIRA (que aparece duas vezes).",
+    "m": "Cartaz com uma cantiga em letra bastão.",
+    "p": [
+     "Cantem apontando as palavras.",
+     "Procurem palavras conhecidas.",
+     "Comparem palavras que começam igual."
+    ],
+    "q": [
+     "Onde está escrito roda?",
+     "Que palavra se repete?"
+    ],
+    "a": "Um caderno de cantigas da turma.",
+    "o": "Ajusta o que canta ao escrito? Localiza palavras?"
+   },
+   {
+    "n": 14,
+    "t": "Cantiga embaralhada",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF04"
+    ],
+    "j": "versos",
+    "h": "Ordem dos versos de uma cantiga.",
+    "tela": "Os versos de uma cantiga aparecem embaralhados em tiras. A criança ouve a cantiga e toca nas tiras na ordem em que se canta.",
+    "m": "Tiras de papel com versos.",
+    "p": [
+     "Cantem a cantiga.",
+     "Embaralhem as tiras.",
+     "Coloquem na ordem cantando."
+    ],
+    "q": [
+     "Qual verso vem primeiro?",
+     "Como você sabe?"
+    ],
+    "a": "Façam o mesmo com cantigas tradicionais da turma.",
+    "o": "Ordena os versos usando a memória e o texto?"
+   },
+   {
+    "n": 15,
+    "t": "Domingo na praça",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta de uma história e compreensão.",
+    "tela": "A história do Tico, que chama as crianças para a roda com o tambor. Depois, a criança responde perguntas escolhendo figuras e conta que cantiga gosta de cantar.",
+    "m": "Livros com cantigas e brincadeiras.",
+    "p": [
+     "Leia a história.",
+     "Façam perguntas sobre ela.",
+     "Brinquem de roda no pátio."
+    ],
+    "q": [
+     "O que as crianças levaram?",
+     "Que cantiga você sabe?"
+    ],
+    "a": "Um “domingo na praça” na escola, com as famílias.",
+    "o": "Compreende a história? Lembra detalhes?"
+   },
+   {
+    "n": 16,
+    "t": "Minha cantiga",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF09"
+    ],
+    "j": "minhacantiga",
+    "h": "Criação de versos com rima e autoria.",
+    "tela": "A criança escolhe um brinquedo (cada um com um verso que rima) e um instrumento, e assina como autora. Aparece o cartaz da cantiga com o nome dela.",
+    "m": "Papel, instrumentos.",
+    "p": [
+     "Apresente um modelo de verso com rima.",
+     "Cada criança troca o brinquedo.",
+     "Cantem juntos e assinem."
+    ],
+    "q": [
+     "Que brinquedo você escolheu?",
+     "Que palavra rimou?"
+    ],
+    "a": "O “cancioneiro da turma”.",
+    "o": "Brinca com rimas? Reconhece-se como autora?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central: escutar sons e palavras, perceber rimas e o tamanho das palavras, ler nomes, etiquetas e cantigas que a criança sabe de cor, ordenar versos e inventar uma cantiga."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "A roda leva as palavras para o corpo: passos para os pedacinhos, mãos dadas, dança com a fita para traçar letras."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "Sons de instrumentos, xilofone das letras e a dança da fita colorida."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "A criança compara o tamanho das palavras (não dos objetos) e classifica pela primeira letra. Não há atividades de contagem nesta trilha."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "A caminho da roda",
+    "Ir até a praça, escutar sons e descobrir brinquedos",
+    "c1"
+   ],
+   [
+    2,
+    "Nomes e letras",
+    "Ler nomes na roda, achar a primeira letra e ler etiquetas",
+    "c2"
+   ],
+   [
+    3,
+    "Sons das palavras",
+    "Pedacinhos, rimas e o tamanho das palavras",
+    "c3"
+   ],
+   [
+    4,
+    "Letras e palavras",
+    "Descobrir, montar e traçar letras",
+    "c4"
+   ],
+   [
+    5,
+    "Cantigas escritas",
+    "Ler e ordenar a cantiga que se sabe de cor",
+    "c5"
+   ],
+   [
+    6,
+    "Histórias e invenções",
+    "Ouvir uma história e inventar uma cantiga",
+    "c6"
+   ]
+  ]
+ },
+ "parlendas": {
+  "title": "Parlendas",
+  "F": [
+   {
+    "n": 1,
+    "t": "Corre, cutia!",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF07"
+    ],
+    "j": "caminho",
+    "h": "Uma parlenda como ponto de partida, o relato do trajeto e a leitura de uma placa.",
+    "tela": "Com a parlenda “Corre cutia”, a criança escolhe o que a Cutia vai levar para a tia (lenço, cesta ou flor) e segue um mapa até a casa da tia, passando pela feira, pela sorveteria e pela praça. Depois acha a placa TIA entre palavras muito parecidas (TIO, DIA).",
+    "m": "Papel grande, canetas, um bichinho de pelúcia.",
+    "p": [
+     "Falem juntos “Corre cutia” e conversem: quem a criança costuma visitar?",
+     "Montem no chão o caminho até a casa de um parente, com os lugares por onde se passa.",
+     "O bichinho faz o percurso enquanto a turma fala a parlenda."
+    ],
+    "q": [
+     "Quem você visita? Por onde passa?",
+     "O que é diferente entre TIA e TIO?"
+    ],
+    "a": "Cada criança desenha o caminho até a casa de alguém querido.",
+    "o": "Conta o trajeto em ordem? Compara palavras parecidas letra por letra?"
+   },
+   {
+    "n": 2,
+    "t": "Monte a cena",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "cena",
+    "h": "Escuta atenta de cada verso e vocabulário da parlenda.",
+    "tela": "A cena da parlenda “Corre cutia” começa vazia. A cada verso falado, a criança escolhe, entre três figuras, a que aparece na parlenda (a tia, a avó, o lencinho, o coração), e ela entra na cena com o nome escrito.",
+    "m": "Desenhos ou recortes das figuras da parlenda, um cartaz.",
+    "p": [
+     "Fale a parlenda devagar, um verso de cada vez.",
+     "A criança cola no cartaz a figura do verso.",
+     "No fim, a turma fala a parlenda olhando a cena montada."
+    ],
+    "q": [
+     "O que é cipó? E lencinho?",
+     "Quem aparece na parlenda?"
+    ],
+    "a": "Montem cenas de outras parlendas que a turma conhece.",
+    "o": "Identifica as palavras do verso? Pergunta o sentido de palavras desconhecidas?"
+   },
+   {
+    "n": 3,
+    "t": "Que parlenda é essa?",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "qual",
+    "h": "Reconhecimento de textos memorizados a partir do começo.",
+    "tela": "A criança ouve o primeiro verso de uma parlenda e escolhe o desenho que a representa. Ao acertar, a voz fala a parlenda inteira e o título aparece.",
+    "m": "Cartões com desenhos de várias parlendas.",
+    "p": [
+     "O adulto fala só o começo de uma parlenda.",
+     "As crianças descobrem qual é e continuam.",
+     "Peça às famílias que ensinem parlendas que conhecem."
+    ],
+    "q": [
+     "Como você descobriu?",
+     "Qual parlenda você sabe inteira?"
+    ],
+    "a": "Façam uma “caixa de parlendas” com cartões trazidos pelas famílias.",
+    "o": "Reconhece parlendas pelo começo? Recita de memória?"
+   },
+   {
+    "n": 4,
+    "t": "Uni, duni, tê",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "uni",
+    "h": "Uma parlenda de escolher e a leitura de nomes próprios.",
+    "tela": "A voz fala “Uni, duni, tê” enquanto o destaque passa pelas crianças da roda e para em uma delas. A criança acha o cartão com o nome da escolhida. Depois aparecem dois nomes com a mesma primeira letra e, no fim, o escolhido é ela mesma.",
+    "m": "Cartões com os nomes da turma.",
+    "p": [
+     "Usem “Uni, duni, tê” para escolher quem começa uma brincadeira.",
+     "Mostre os cartões de nomes: de quem é este?",
+     "Comparem nomes que começam com a mesma letra."
+    ],
+    "q": [
+     "Como você sabe que este é o nome dele?",
+     "Que nomes começam igual?"
+    ],
+    "a": "Usem a parlenda para escolher o ajudante do dia, mostrando o cartão do nome.",
+    "o": "Reconhece o próprio nome e o dos colegas? Usa as letras para diferenciar nomes?"
+   },
+   {
+    "n": 5,
+    "t": "Caça-letra",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "caca",
+    "h": "Identificação de letras dentro de palavras de um verso.",
+    "tela": "Aparece um verso de parlenda escrito com letras grandes (CORRE CUTIA, COMEU MINHOCA, QUE NEM PIPOCA, NA CASA DA TIA). A criança caça todas as letras pedidas, tocando em cada uma.",
+    "m": "Cartaz com um verso, lupas de papel, adesivos.",
+    "p": [
+     "Escolham uma letra e caçem no verso.",
+     "Marquem cada letra achada com um adesivo.",
+     "Procurem a mesma letra nos nomes da turma."
+    ],
+    "q": [
+     "Quantas formas diferentes de letra você vê?",
+     "Essa letra está no seu nome?"
+    ],
+    "a": "Façam uma “caça-letra” semanal com a letra de um nome da turma.",
+    "o": "Reconhece a letra pela forma? Diferencia letras parecidas?"
+   },
+   {
+    "n": 6,
+    "t": "Dedo mindinho",
+    "e": 2,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03CG05"
+    ],
+    "j": "dedo",
+    "h": "Parlenda de corpo: vocabulário e ritmo.",
+    "tela": "Aparece uma mão. A voz fala a parlenda “Dedo mindinho” e a criança toca em cada dedo: mindinho, seu vizinho, pai de todos, fura-bolo e mata-piolho. O nome aparece em cima do dedo.",
+    "m": "As próprias mãos!",
+    "p": [
+     "Fale a parlenda tocando nos dedos da criança.",
+     "Depois, ela toca nos seus dedos enquanto fala.",
+     "Inventem nomes novos para os dedos."
+    ],
+    "q": [
+     "Qual é o maior dedo? E o menor?",
+     "Por que será que chamam de fura-bolo?"
+    ],
+    "a": "Contornem a mão no papel e escrevam os nomes dos dedos.",
+    "o": "Acompanha o ritmo? Usa as palavras da parlenda?"
+   },
+   {
+    "n": 7,
+    "t": "Complete a rima",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "rima",
+    "h": "Rima e antecipação do final do verso.",
+    "tela": "A voz fala um verso e para antes da última palavra (Corre cutia, na casa da…). A criança escolhe, entre três desenhos, a palavra que rima e completa a parlenda.",
+    "m": "Cartões com desenhos.",
+    "p": [
+     "Fale o verso e pare antes do fim: a turma completa.",
+     "Troquem a última palavra por outra que rime.",
+     "Inventem versos que rimem com os nomes da turma."
+    ],
+    "q": [
+     "Que palavra combina com cutia?",
+     "O que rima com o seu nome?"
+    ],
+    "a": "Façam um varal de rimas da turma.",
+    "o": "Antecipa a rima? Percebe o som final igual?"
+   },
+   {
+    "n": 8,
+    "t": "Começa igual",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF09"
+    ],
+    "j": "comeco",
+    "h": "Consciência do som do começo das palavras (aliteração).",
+    "tela": "A criança ouve uma palavra (gato, boi, sol, pipoca, mato) e escolhe, entre três desenhos, o que começa com o mesmo som. A palavra só aparece depois do toque.",
+    "m": "Figuras e objetos.",
+    "p": [
+     "Fale uma palavra alongando o começo.",
+     "A turma procura na sala coisas que comecem igual.",
+     "Comparem com os nomes das crianças."
+    ],
+    "q": [
+     "O que começa como gato?",
+     "E como o seu nome?"
+    ],
+    "a": "Brinquem de “começa igual” na fila ou no lanche.",
+    "o": "Percebe o som do começo? Relaciona o som à letra?"
+   },
+   {
+    "n": 9,
+    "t": "Parlenda trocada",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF01"
+    ],
+    "j": "trocada",
+    "h": "Escuta atenta e humor com as palavras.",
+    "tela": "A Cutia fala uma parlenda com uma palavra trocada (Corre cutia, na casa da vaca!). A criança toca na figura da palavra errada, e o verso certo aparece escrito.",
+    "m": "Nenhum material especial.",
+    "p": [
+     "Fale uma parlenda conhecida trocando uma palavra.",
+     "A turma descobre o erro e corrige.",
+     "As crianças também trocam palavras para o adulto descobrir."
+    ],
+    "q": [
+     "Qual palavra estava errada?",
+     "Que outra palavra engraçada caberia aí?"
+    ],
+    "a": "Inventem versões engraçadas das parlendas preferidas.",
+    "o": "Percebe a troca? Recita a versão certa?"
+   },
+   {
+    "n": 10,
+    "t": "Cadê o toucinho?",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF09"
+    ],
+    "j": "cade",
+    "h": "Parlenda em corrente e leitura de palavras.",
+    "tela": "A voz fala a parlenda em corrente: cadê o toucinho? O gato comeu. Cadê o gato? Foi pro mato… A cada parte, a criança acha a palavra escrita (GATO, MATO, FOGO, ÁGUA, BOI), e a corrente de desenhos vai crescendo.",
+    "m": "Cartões com desenhos e palavras.",
+    "p": [
+     "Falem a parlenda devagar.",
+     "Montem a corrente no chão com os cartões.",
+     "Leiam juntos a corrente, apontando cada palavra."
+    ],
+    "q": [
+     "O que veio depois do gato?",
+     "Como você achou a palavra?"
+    ],
+    "a": "Façam um móbile da corrente da parlenda.",
+    "o": "Acompanha a sequência? Usa a primeira letra para achar a palavra?"
+   },
+   {
+    "n": 11,
+    "t": "Que letra falta?",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "falta",
+    "h": "Análise de palavras: qual letra completa a palavra.",
+    "tela": "Aparece uma palavra com uma letra faltando (G_TO, S_L, _IA, CU_IA). A criança escolhe, entre três letras, a que completa a palavra.",
+    "m": "Fichas com palavras e letras móveis.",
+    "p": [
+     "Escreva uma palavra conhecida sem uma letra.",
+     "A criança fala devagar e descobre a letra que falta.",
+     "Comecem pelos nomes da turma."
+    ],
+    "q": [
+     "Como você descobriu?",
+     "E se fosse outra letra, que palavra seria?"
+    ],
+    "a": "Jogo de “letra sumida” com os nomes da turma.",
+    "o": "Usa o som para escolher a letra? Compara com palavras conhecidas?"
+   },
+   {
+    "n": 12,
+    "t": "Memória da parlenda",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "memoria",
+    "h": "Relação entre desenho e palavra escrita.",
+    "tela": "Jogo da memória com seis cartas: três desenhos e as três palavras escritas. A criança vira duas cartas de cada vez e acha os pares de desenho e palavra.",
+    "m": "Cartas de desenho e cartas de palavra.",
+    "p": [
+     "Comecem com as cartas viradas para cima.",
+     "Depois, joguem com as cartas viradas.",
+     "A cada par, leiam a palavra juntos."
+    ],
+    "q": [
+     "Como você sabe que esta palavra é gato?",
+     "Que letra ajudou?"
+    ],
+    "a": "Cada criança faz um par de cartas para o jogo da turma.",
+    "o": "Usa letras para identificar a palavra? Lembra a posição das cartas?"
+   },
+   {
+    "n": 13,
+    "t": "Siga com o dedo",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "siga",
+    "h": "Direção da leitura: da esquerda para a direita, de cima para baixo.",
+    "tela": "Aparece uma parlenda que a criança sabe de cor (Uni, duni, tê; Sol e chuva). Ela toca nas palavras uma de cada vez, na ordem da leitura, e a voz fala cada uma.",
+    "m": "Cartaz com a parlenda em letra bastão.",
+    "p": [
+     "Falem a parlenda apontando cada palavra no cartaz.",
+     "A criança aponta enquanto a turma fala.",
+     "Percebam juntos: começamos aqui, terminamos ali."
+    ],
+    "q": [
+     "Onde começa a parlenda?",
+     "Onde termina?"
+    ],
+    "a": "Deixe o cartaz na sala para as crianças “lerem” sozinhas.",
+    "o": "Acompanha da esquerda para a direita? Ajusta a fala ao texto escrito?"
+   },
+   {
+    "n": 14,
+    "t": "Lendo a parlenda",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "ler",
+    "h": "Localizar palavras num texto conhecido de memória.",
+    "tela": "Aparece a parlenda “Galinha choca” escrita. A criança acha GALINHA, MINHOCA, PIPOCA e PULANDO (que começa com a mesma letra de PIPOCA).",
+    "m": "Cartaz com a parlenda.",
+    "p": [
+     "Falem a parlenda.",
+     "Procurem palavras: onde está escrito minhoca?",
+     "Comparem palavras que rimam: choca, minhoca, pipoca."
+    ],
+    "q": [
+     "Como você achou a palavra?",
+     "Que palavras terminam igual?"
+    ],
+    "a": "Façam o “Livro de parlendas da turma”.",
+    "o": "Localiza palavras conhecidas? Usa começo e fim das palavras?"
+   },
+   {
+    "n": 15,
+    "t": "O lencinho da Cutia",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta de uma história e compreensão.",
+    "tela": "A história do lencinho vermelho da Cutia, em seis páginas, termina com todos falando parlendas na casa da tia. Depois a criança responde perguntas de sim ou não e conta que parlenda sabe de cor.",
+    "m": "Um lenço, livros de parlendas e de histórias.",
+    "p": [
+     "Leia a história mostrando as imagens.",
+     "Façam perguntas de sim ou não sobre ela.",
+     "Peça que as crianças recontem com as próprias palavras."
+    ],
+    "q": [
+     "Quem achou o lencinho?",
+     "Como terminou a história?"
+    ],
+    "a": "Encenem a história com um lenço de verdade.",
+    "o": "Compreende os fatos da história? Reconta com sequência?"
+   },
+   {
+    "n": 16,
+    "t": "Invente uma parlenda",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF09"
+    ],
+    "j": "invente",
+    "h": "Criação de versos a partir de um modelo e autoria.",
+    "tela": "A partir do modelo “O gato na janela comeu pipoca com canela”, a criança escolhe o bicho e a comida, ouve a parlenda inventada e assina como autora, achando o próprio nome.",
+    "m": "Papel, lápis de cor.",
+    "p": [
+     "Apresente o modelo e falem juntos.",
+     "Cada criança troca o bicho e a comida.",
+     "O adulto escreve, a criança desenha e assina."
+    ],
+    "q": [
+     "Que bicho você escolheu?",
+     "Ficou engraçado? Por quê?"
+    ],
+    "a": "Juntem as parlendas inventadas num livro da turma.",
+    "o": "Brinca com as palavras mantendo a rima? Reconhece-se como autora?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: as parlendas são textos da tradição oral, cheios de rima, ritmo e repetição. A criança escuta, fala de cor, brinca com os sons, percebe palavras e letras e acompanha o texto escrito que já sabe de memória."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "A parlenda “Dedo mindinho” leva as palavras para o corpo, e as brincadeiras de escolher, tocar e arrastar acompanham o ritmo das falas."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "A criança compara letras e palavras pela forma e pela posição. Não há atividades de contagem nesta trilha: as parlendas de contar ficaram de fora de propósito."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "O caminho da Cutia",
+    "Ouvir, falar e reconhecer parlendas",
+    "c1"
+   ],
+   [
+    2,
+    "Nomes e letras",
+    "Ler nomes, caçar letras e brincar com o corpo",
+    "c2"
+   ],
+   [
+    3,
+    "Sons e rimas",
+    "Completar rimas, perceber começos iguais e trocas engraçadas",
+    "c3"
+   ],
+   [
+    4,
+    "Palavras",
+    "Ler palavras em corrente, achar a letra que falta e formar pares",
+    "c4"
+   ],
+   [
+    5,
+    "Lendo parlendas",
+    "Acompanhar e localizar palavras no texto que se sabe de cor",
+    "c5"
+   ],
+   [
+    6,
+    "Histórias e invenções",
+    "Ouvir uma história e inventar uma parlenda",
+    "c6"
+   ]
+  ]
+ },
+ "contos": {
+  "title": "Contos",
+  "F": [
+   {
+    "n": 1,
+    "t": "Floresta dos contos",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF07"
+    ],
+    "j": "caminho",
+    "h": "Personagens e lugares dos contos; leitura de placas.",
+    "tela": "A criança escolhe o que levar (livro, varinha ou cesta) e segue a Fada Fafá por um mapa da floresta, passando pela casa dos porquinhos, pela casa da vovó e pela casa dos ursos até o castelo dos contos. Depois ajuda cada personagem a achar a placa da sua casa.",
+    "m": "Livros dos três contos, papel grande, canetas.",
+    "p": [
+     "Converse sobre os contos que a turma já conhece.",
+     "Desenhem juntos um mapa da floresta com as casas dos personagens.",
+     "Escrevam uma placa para cada casa."
+    ],
+    "q": [
+     "Quem mora na casa de tijolo?",
+     "Que contos você conhece?"
+    ],
+    "a": "Montem a “floresta dos contos” num canto da sala, com livros e placas.",
+    "o": "Relaciona personagens e lugares? Percebe as placas como escrita?"
+   },
+   {
+    "n": 2,
+    "t": "Quem disse?",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF04",
+     "EI03EF01"
+    ],
+    "j": "quemdisse",
+    "h": "Falas marcantes dos personagens e escuta atenta.",
+    "tela": "A criança ouve uma fala (“Vou soprar, soprar, e a sua casa vai voar!”) e escolhe, entre três personagens, quem disse. O nome aparece depois do toque.",
+    "m": "Fantoches ou máscaras dos personagens.",
+    "p": [
+     "O adulto diz uma fala com a voz do personagem.",
+     "A turma descobre quem disse.",
+     "As crianças inventam falas para os colegas adivinharem."
+    ],
+    "q": [
+     "Como o lobo fala? E o ursinho?",
+     "Que fala você lembra?"
+    ],
+    "a": "Dramatizem um trecho de cada conto.",
+    "o": "Lembra as falas dos personagens? Relaciona a fala ao personagem?"
+   },
+   {
+    "n": 3,
+    "t": "Era uma vez...",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "erauma",
+    "h": "Estrutura do conto: começo, meio e fim.",
+    "tela": "A criança ouve os cartões e escolhe o que vai no começo do livro (ERA UMA VEZ) e o que vai no fim (FIM). Depois põe na ordem o começo, o meio e o fim de uma história.",
+    "m": "Livros de contos, cartões com ERA UMA VEZ e FIM.",
+    "p": [
+     "Leiam o começo e o fim de vários livros.",
+     "Procurem as palavras ERA UMA VEZ e FIM.",
+     "Montem uma história em três partes com desenhos."
+    ],
+    "q": [
+     "Como começam os contos?",
+     "Como você sabe que a história acabou?"
+    ],
+    "a": "Façam um cartaz com começos e fins de histórias.",
+    "o": "Reconhece as fórmulas de começo e fim? Organiza a sequência?"
+   },
+   {
+    "n": 4,
+    "t": "Os Três Porquinhos",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF09"
+    ],
+    "j": "porquinhos",
+    "h": "Escuta do conto e leitura das palavras PALHA, MADEIRA e TIJOLO.",
+    "tela": "A Fafá conta Os Três Porquinhos em quatro páginas. Depois, a criança lê as placas para achar a casa de palha, a de madeira e a de tijolo; o lobo sopra, e as casas de palha e madeira voam, mas a de tijolo fica de pé.",
+    "m": "Palha, palitos, blocos de montar.",
+    "p": [
+     "Leia o conto, fazendo o sopro do lobo com a turma.",
+     "Montem as três casinhas com os materiais.",
+     "Escrevam uma placa para cada casa."
+    ],
+    "q": [
+     "Por que a casa de tijolo não voou?",
+     "Que letra começa palha? E tijolo?"
+    ],
+    "a": "Testem com um ventilador qual casa aguenta o “sopro”.",
+    "o": "Compreende o conto? Usa a primeira letra para ler as placas?"
+   },
+   {
+    "n": 5,
+    "t": "Pegadas do lobo",
+    "e": 2,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03CG05"
+    ],
+    "j": "pegadas",
+    "h": "Segmentação oral em pedacinhos (sílabas).",
+    "tela": "A criança ouve o nome de um personagem (lobo, vovó, urso, porquinho, Chapeuzinho) e toca nas pegadas: cada pegada mostra e fala um pedacinho da palavra.",
+    "m": "Pegadas de papel coladas no chão.",
+    "p": [
+     "Falem os nomes dos personagens dando um passo para cada pedacinho.",
+     "Façam o mesmo com os nomes da turma.",
+     "Comparem palavras com poucos e muitos pedacinhos."
+    ],
+    "q": [
+     "Qual nome tem mais pedacinhos?",
+     "E o seu nome?"
+    ],
+    "a": "Deixem uma trilha de pegadas no pátio para brincar.",
+    "o": "Separa as palavras em pedacinhos com o corpo?"
+   },
+   {
+    "n": 6,
+    "t": "Capas de livro",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF03",
+     "EI03EF07"
+    ],
+    "j": "capas",
+    "h": "O título na capa do livro.",
+    "tela": "Três livros estão na estante, só com o título à vista. A criança acha o livro pedido lendo o título; ao acertar, a capa mostra o desenho. Na última rodada, dois títulos começam com C.",
+    "m": "Livros de verdade.",
+    "p": [
+     "Mostre capas e pergunte: onde está o título?",
+     "Leiam os títulos juntos, apontando.",
+     "Escolham livros pela capa para a hora da história."
+    ],
+    "q": [
+     "O que tem na capa de um livro?",
+     "Como você achou o título?"
+    ],
+    "a": "Cada criança faz a capa do seu livro preferido.",
+    "o": "Sabe o que é o título? Compara além da primeira letra?"
+   },
+   {
+    "n": 7,
+    "t": "Chapeuzinho Vermelho",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF09"
+    ],
+    "j": "chapeu",
+    "h": "Escuta do conto e formação de palavras letra por letra.",
+    "tela": "A Fafá conta a Chapeuzinho Vermelho em quatro páginas, numa versão sem violência: a vovó e a Chapeuzinho espantam o lobo. Depois, a criança pisa nas pedras do caminho na ordem das letras para formar BOLO e FLOR.",
+    "m": "Pedras de papel com letras, cesta.",
+    "p": [
+     "Leia o conto e conversem sobre o caminho.",
+     "Espalhem pedras de papel com letras pelo chão.",
+     "A criança pisa nas letras para formar palavras."
+    ],
+    "q": [
+     "O que a Chapeuzinho levava?",
+     "Que letra vem depois?"
+    ],
+    "a": "Montem a cesta da Chapeuzinho com objetos e etiquetas.",
+    "o": "Segue a ordem das letras do modelo?"
+   },
+   {
+    "n": 8,
+    "t": "A cesta da vovó",
+    "e": 3,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "cesta",
+    "h": "Classificação de figuras pela primeira letra.",
+    "tela": "A criança põe na cesta só as figuras que começam com a letra pedida (B, M ou P) e deixa as outras de fora.",
+    "m": "Cesta, objetos ou figuras.",
+    "p": [
+     "Escolha uma letra.",
+     "A turma procura objetos que começam com ela.",
+     "Falem cada nome devagar, alongando o começo."
+    ],
+    "q": [
+     "Por que este não vai na cesta?",
+     "O que mais começa com essa letra?"
+    ],
+    "a": "Uma “cesta da letra” por semana, com a letra de um nome da turma.",
+    "o": "Percebe o som do começo? Classifica pela primeira letra?"
+   },
+   {
+    "n": 9,
+    "t": "Que orelhas grandes!",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "orelhas",
+    "h": "Julgamento de rimas.",
+    "tela": "A criança ouve duas palavras (chapéu e céu, cesta e bolo) e decide se elas rimam, tocando em “rimam” ou “não rimam”.",
+    "m": "Nenhum material especial.",
+    "p": [
+     "Fale dois nomes de figuras.",
+     "A turma faz orelhas grandes com as mãos quando rimarem.",
+     "Inventem pares que rimam."
+    ],
+    "q": [
+     "O que rima com chapéu?",
+     "Por que cesta e bolo não rimam?"
+    ],
+    "a": "Inventem rimas com os nomes dos personagens.",
+    "o": "Percebe o som final? Explica por que rima?"
+   },
+   {
+    "n": 10,
+    "t": "Cachinhos Dourados",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF09"
+    ],
+    "j": "cachinhos",
+    "h": "Escuta do conto e leitura de etiquetas com PAPAI, MAMÃE e BEBÊ.",
+    "tela": "A Fafá conta Cachinhos Dourados em quatro páginas. Depois, a criança lê etiquetas para achar o mingau do bebê, a cadeira da mamãe e a cama do papai. As figuras têm o mesmo tamanho: a pista é a palavra escrita.",
+    "m": "Pratos, cadeiras, almofadas, etiquetas.",
+    "p": [
+     "Leia o conto.",
+     "Ponha etiquetas com PAPAI, MAMÃE e BEBÊ em objetos da sala.",
+     "A criança lê a etiqueta para descobrir de quem é cada coisa."
+    ],
+    "q": [
+     "Como você sabe de quem é?",
+     "O que a Cachinhos fez de errado? Como ela resolveu?"
+    ],
+    "a": "Façam etiquetas com os nomes da turma para os materiais.",
+    "o": "Lê as etiquetas pela primeira letra e pelas outras?"
+   },
+   {
+    "n": 11,
+    "t": "Placas da floresta",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF09"
+    ],
+    "j": "placas",
+    "h": "Placas que indicam caminhos.",
+    "tela": "Numa encruzilhada, a criança lê as placas para levar a Fafá até a casa da vovó, a casa dos ursos e a casa dos porquinhos. Na última, duas placas começam com P.",
+    "m": "Placas com setas e nomes de lugares da escola.",
+    "p": [
+     "Façam placas com setas.",
+     "Espalhem pela escola.",
+     "Brinquem de seguir as placas."
+    ],
+    "q": [
+     "Para que servem as placas?",
+     "Como você escolheu o caminho?"
+    ],
+    "a": "Um “mapa do tesouro” com placas pela escola.",
+    "o": "Usa a escrita para se orientar?"
+   },
+   {
+    "n": 12,
+    "t": "Nomes encantados",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "nomes",
+    "h": "Montagem de palavras com apoio de um modelo.",
+    "tela": "A varinha apagou os nomes dos personagens! A criança monta LOBO, FADA e URSO com letras móveis, olhando o cartão. Na última, há letras a mais.",
+    "m": "Letras móveis, cartões com nomes dos personagens.",
+    "p": [
+     "Mostre o cartão do personagem.",
+     "A criança monta o nome com letras móveis.",
+     "Comparem letra por letra."
+    ],
+    "q": [
+     "Qual letra vem agora?",
+     "Que outro nome tem essa letra?"
+    ],
+    "a": "Façam crachás para os fantoches dos personagens.",
+    "o": "Segue a ordem do modelo?"
+   },
+   {
+    "n": 13,
+    "t": "Varinha mágica",
+    "e": 5,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "varinha",
+    "h": "Traçado de letras com o dedo.",
+    "tela": "A criança passa a “varinha” por cima de uma letra num céu estrelado, enchendo a letra de brilho: a primeira letra do nome, F de fada, L de lobo ou C de castelo.",
+    "m": "Palito com estrela de papel, tinta, areia.",
+    "p": [
+     "Desenhe a letra grande.",
+     "A criança traça com a varinha no ar e depois no papel.",
+     "Diga o nome da letra enquanto ela traça."
+    ],
+    "q": [
+     "Que letra é esta?",
+     "Que personagem começa com ela?"
+    ],
+    "a": "Façam um “céu de letras” com tinta brilhante.",
+    "o": "Acompanha a forma da letra?"
+   },
+   {
+    "n": 14,
+    "t": "Reconte a história",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF04",
+     "EI03EF08"
+    ],
+    "j": "reconto",
+    "h": "Sequência dos fatos.",
+    "tela": "A criança põe na ordem cartões com os momentos dos Três Porquinhos e da Chapeuzinho Vermelho.",
+    "m": "Cartões com cenas, fantoches.",
+    "p": [
+     "Espalhe os cartões de uma história.",
+     "A criança põe na ordem e reconta.",
+     "Usem fantoches para recontar."
+    ],
+    "q": [
+     "O que aconteceu primeiro?",
+     "E depois? E no fim?"
+    ],
+    "a": "As crianças recontam para outra turma.",
+    "o": "Reconta em sequência? Usa palavras da história?"
+   },
+   {
+    "n": 15,
+    "t": "E se...?",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF04"
+    ],
+    "j": "ese",
+    "h": "Imaginar outras versões das histórias.",
+    "tela": "A Fafá pergunta: “E se o lobo fosse bonzinho?”, “E se a Chapeuzinho levasse outra coisa?”, “E se a Cachinhos convidasse os ursos?”. A criança escolhe uma ideia, e a Fafá conta como a história mudaria. Não há resposta errada.",
+    "m": "Papel grande para anotar as ideias.",
+    "p": [
+     "Proponha um “e se...?” para cada conto.",
+     "Cada criança dá a sua ideia.",
+     "O adulto escreve as ideias da turma."
+    ],
+    "q": [
+     "O que mudaria na história?",
+     "Qual ideia foi a mais engraçada?"
+    ],
+    "a": "Dramatizem uma das versões inventadas.",
+    "o": "Imagina alternativas? Explica as suas ideias?"
+   },
+   {
+    "n": 16,
+    "t": "Meu conto",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "meuconto",
+    "h": "Criação de uma história e autoria.",
+    "tela": "A criança escolhe o personagem, o lugar e um objeto mágico e assina como autora, achando o próprio nome. Aparece um livrinho com a capa e o texto: “Era uma vez... Fim!”.",
+    "m": "Papel dobrado como livrinho, lápis de cor.",
+    "p": [
+     "A criança escolhe personagem, lugar e acontecimento.",
+     "Ela dita a história para o adulto escrever.",
+     "Ela desenha a capa e assina."
+    ],
+    "q": [
+     "Quem é o personagem do seu conto?",
+     "Como a sua história termina?"
+    ],
+    "a": "Montem a “biblioteca dos autores da turma”.",
+    "o": "Organiza começo, meio e fim? Reconhece-se como autora?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: ouvir e recontar contos, conhecer a estrutura das histórias (era uma vez, meio e fim), os personagens e suas falas, as capas e os títulos dos livros, os sons das palavras e a escrita de nomes e palavras dos contos. No fim, a criança inventa a sua própria história."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Tocar, arrastar e traçar com o dedo: a mão acompanha o que o ouvido e o olho descobrem. As pegadas do lobo levam os pedacinhos das palavras para o corpo."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "A criança traça letras com a “varinha mágica” e cria, com figuras, a capa do seu próprio conto."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "A criança organiza o tempo da história (começo, meio e fim) e classifica figuras pela primeira letra. Não há atividades de contagem nesta trilha, apesar dos “três” porquinhos e dos “três” ursos."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "Na floresta dos contos",
+    "Conhecer personagens, falas e o jeito de começar e terminar",
+    "c1"
+   ],
+   [
+    2,
+    "Os Três Porquinhos",
+    "Ouvir o conto, ler placas, separar pedacinhos e ler títulos",
+    "c2"
+   ],
+   [
+    3,
+    "Chapeuzinho Vermelho",
+    "Ouvir o conto, formar palavras e brincar com sons",
+    "c3"
+   ],
+   [
+    4,
+    "Cachinhos Dourados",
+    "Ouvir o conto, ler etiquetas, placas e nomes",
+    "c4"
+   ],
+   [
+    5,
+    "Letras e reconto",
+    "Traçar letras e recontar as histórias",
+    "c5"
+   ],
+   [
+    6,
+    "Meu conto",
+    "Mudar as histórias e inventar um conto",
+    "c6"
+   ]
+  ]
+ },
+ "festa": {
+  "title": "Festa de Aniversário",
+  "F": [
+   {
+    "n": 1,
+    "t": "O convite e o caminho",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "caminho",
+    "h": "Leitura de um convite, relato do trajeto e leitura de placas.",
+    "tela": "A criança abre um envelope e encontra o convite da festa do Lelê. Escolhe um presente (bola, livro ou urso) e segue um mapa, de casa até o salão de festa, tocando nos lugares na ordem em que aparecem: padaria, sorveteria, praça e festa. Depois acha a placa em que está escrito FESTA e põe os lugares na ordem do caminho.",
+    "m": "Um convite de verdade, envelopes, papel grande e canetas; caixas ou blocos para os lugares; um boneco.",
+    "p": [
+     "Leiam juntos um convite de aniversário: de quem é a festa, quando e onde vai ser.",
+     "Montem no chão o caminho de casa até um salão de festa, com os lugares por onde se passa.",
+     "Um boneco faz o percurso levando um presente, enquanto a turma conta: primeiro, depois, no fim."
+    ],
+    "q": [
+     "O que um convite conta para a gente?",
+     "O que você vê no caminho até uma festa?",
+     "O que vem logo depois da padaria? E antes da festa?"
+    ],
+    "a": "Cada criança desenha um caminho até uma festa e dita para o adulto o nome dos lugares.",
+    "o": "Percebe que o convite traz informações? Conta o trajeto usando primeiro, depois e no fim? Percebe placas e letreiros como escrita?"
+   },
+   {
+    "n": 2,
+    "t": "No salão de festa",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03EF09"
+    ],
+    "j": "salao",
+    "h": "Vocabulário da festa e nome escrito.",
+    "tela": "Aparece o salão, com a mesa do bolo, docinhos, balões e presentes. A voz pergunta onde está uma coisa. Quando a criança toca na certa, ela ganha uma plaquinha com o nome.",
+    "m": "Objetos de festa de verdade ou de brinquedo (chapéu, apito, balão, embalagens), plaquinhas de papel.",
+    "p": [
+     "Montem uma “mesa de festa” na sala com objetos e desenhos.",
+     "Nomeiem juntos cada coisa e escrevam as plaquinhas: o adulto escreve, as crianças ditam.",
+     "Brinquem de “o que sumiu da mesa?”, escondendo uma coisa por vez."
+    ],
+    "q": [
+     "O que tem numa festa?",
+     "O que você mais gosta numa festa?"
+    ],
+    "a": "Façam um cartaz “Na festa tem…”, com desenhos e as palavras escritas pelo adulto.",
+    "o": "Nomeia as coisas da festa? Descreve o que vê? Percebe que a plaquinha traz o nome?"
+   },
+   {
+    "n": 3,
+    "t": "O que é, o que é?",
+    "e": 1,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF01"
+    ],
+    "j": "adivinha",
+    "h": "Escuta de um texto com pistas e levantamento de hipóteses.",
+    "tela": "O Lelê fala uma adivinha sobre uma coisa da festa: bolo, balão, presente, vela, chapéu, brigadeiro ou pipoca. A criança escolhe entre três desenhos. Ao acertar, a palavra aparece escrita.",
+    "m": "Uma caixa-surpresa com objetos de festa.",
+    "p": [
+     "Leia uma pista de cada vez, devagar.",
+     "As crianças levantam hipóteses e dizem por quê.",
+     "Depois de descobrir, conversem sobre qual pista ajudou mais."
+    ],
+    "q": [
+     "Qual pista ajudou você a descobrir?",
+     "Que outra pista você daria?"
+    ],
+    "a": "A turma inventa adivinhas de festa e o adulto escreve num cartaz.",
+    "o": "Escuta até o fim? Usa as pistas para justificar a resposta?"
+   },
+   {
+    "n": 4,
+    "t": "Lugar na mesa",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "mesa",
+    "h": "Leitura de nomes próprios e comparação pela primeira letra.",
+    "tela": "Os amigos chegam à festa, um por vez. A criança acha o cartão com o nome de cada um para marcar o lugar na mesa. Primeiro os nomes começam com letras diferentes; depois aparecem dois nomes com a mesma primeira letra. No fim, ela acha o próprio nome.",
+    "m": "Cartões com os nomes da turma, pratinhos ou copos.",
+    "p": [
+     "Distribua os cartões com os nomes sobre a mesa do lanche.",
+     "Cada criança procura o seu lugar.",
+     "Troquem os lugares e procurem de novo, comparando nomes parecidos."
+    ],
+    "q": [
+     "Como você sabe que este é o seu nome?",
+     "Quais nomes começam com a mesma letra?"
+    ],
+    "a": "Use os cartões de nomes no lanche de todos os dias.",
+    "o": "Reconhece o próprio nome? Usa a primeira letra e as outras letras para diferenciar nomes?"
+   },
+   {
+    "n": 5,
+    "t": "Balões das letras",
+    "e": 2,
+    "c": [
+     "EF",
+     "ET"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03ET05"
+    ],
+    "j": "baloes",
+    "h": "Primeira letra das palavras.",
+    "tela": "Aparece uma coisa da festa com o nome escrito. A criança toca no balão da letra com que a palavra começa, e o balão sobe. No começo as letras são bem diferentes; depois aparecem letras parecidas.",
+    "m": "Balões de verdade, caneta para escrever letras nos balões.",
+    "p": [
+     "Escrevam uma letra em cada balão.",
+     "Falem o nome de uma coisa da festa e procurem o balão da primeira letra.",
+     "Brinquem de passar o balão: quem pega fala uma palavra que começa com aquela letra."
+    ],
+    "q": [
+     "Com que letra começa “bolo”?",
+     "Quem da turma tem o nome começando com essa letra?"
+    ],
+    "a": "Façam um varal de balões de papel com as letras dos nomes da turma.",
+    "o": "Identifica a primeira letra? Diferencia letras parecidas?"
+   },
+   {
+    "n": 6,
+    "t": "Lista da festa",
+    "e": 2,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "lista",
+    "h": "A lista como texto que serve para lembrar.",
+    "tela": "A criança ouve cada linha da lista da festa e põe na caixa só o que está escrito. Na primeira vez a lista tem desenhos; na segunda, só palavras.",
+    "m": "Papel, caneta, caixas e objetos de festa.",
+    "p": [
+     "Antes de uma festa da turma, escrevam a lista do que vai ter.",
+     "As crianças ditam e o adulto escreve.",
+     "No dia, conferem item por item."
+    ],
+    "q": [
+     "Para que serve uma lista?",
+     "Como você sabe o que está escrito aqui?"
+    ],
+    "a": "Cada criança leva para casa uma lista de festa que ajudou a fazer.",
+    "o": "Compreende a função da lista? Tenta localizar palavras conhecidas?"
+   },
+   {
+    "n": 7,
+    "t": "Tambor das palavras",
+    "e": 3,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03CG05"
+    ],
+    "j": "palmas",
+    "h": "Segmentação oral em pedacinhos (sílabas).",
+    "tela": "A criança ouve uma palavra da festa e toca no tambor: a cada batida aparece um balãozinho com um pedacinho da palavra, e a voz fala o pedacinho.",
+    "m": "Tambor, chocalho ou palmas.",
+    "p": [
+     "Falem as palavras da festa batendo palmas a cada pedacinho.",
+     "Façam o mesmo com os nomes da turma.",
+     "Brinquem de falar a palavra “bem devagar”, sentindo os pedacinhos."
+    ],
+    "q": [
+     "Qual palavra tem muitos pedacinhos?",
+     "Qual tem poucos?"
+    ],
+    "a": "Uma criança toca o tambor e a turma descobre a palavra.",
+    "o": "Separa a palavra em pedacinhos com o corpo? Percebe palavras mais longas e mais curtas?"
+   },
+   {
+    "n": 8,
+    "t": "Rima da festa",
+    "e": 3,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF02",
+     "EI03EF07"
+    ],
+    "j": "rima",
+    "h": "Consciência de rimas.",
+    "tela": "A criança ouve uma palavra da festa e escolhe, entre três desenhos, o que rima com ela (balão e pião, vela e panela, pipoca e tapioca, chapéu e céu, bala e mala). A palavra só aparece depois do toque.",
+    "m": "Cartões com desenhos.",
+    "p": [
+     "Falem pares de palavras em voz alta, alongando o final.",
+     "Brinquem com cantigas de roda que a turma conhece.",
+     "Inventem rimas novas com as coisas da festa."
+    ],
+    "q": [
+     "O que rima com balão?",
+     "E com bolo?"
+    ],
+    "a": "Façam um varal de rimas com desenhos das crianças.",
+    "o": "Percebe o som final igual? Inventa rimas, mesmo com palavras inventadas?"
+   },
+   {
+    "n": 9,
+    "t": "Palavra igual",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03EF03"
+    ],
+    "j": "igual",
+    "h": "Comparação de palavras letra por letra.",
+    "tela": "A criança vê uma palavra com o desenho (bolo, vela, festa, bala, suco) e acha a plaquinha igual entre palavras parecidas, como BOLO, BOLA e BALA.",
+    "m": "Fichas com palavras parecidas.",
+    "p": [
+     "Mostre duas palavras parecidas e compare letra por letra.",
+     "Façam o mesmo com nomes parecidos da turma.",
+     "Brinquem de trocar uma letra e ver a palavra mudar."
+    ],
+    "q": [
+     "O que é igual? O que é diferente?",
+     "Que letra muda?"
+    ],
+    "a": "Jogo da memória com palavras parecidas.",
+    "o": "Compara as palavras da esquerda para a direita? Percebe que uma letra muda a palavra?"
+   },
+   {
+    "n": 10,
+    "t": "Etiquetas dos presentes",
+    "e": 4,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF09"
+    ],
+    "j": "presentes",
+    "h": "Leitura de etiquetas e comparação de palavras.",
+    "tela": "O Lelê ganhou presentes, e cada um tem uma etiqueta que diz o que tem dentro. A criança acha o presente pedido; ao acertar, ele se abre e mostra o brinquedo. Nas últimas rodadas, duas etiquetas começam com a mesma letra.",
+    "m": "Caixas embrulhadas, etiquetas de papel, brinquedos.",
+    "p": [
+     "Embrulhem caixas e escrevam etiquetas com o nome do brinquedo.",
+     "A turma tenta adivinhar o que tem dentro lendo a etiqueta.",
+     "Abram juntos e confiram."
+    ],
+    "q": [
+     "Como você sabe o que tem neste presente?",
+     "Que outras etiquetas você já viu?"
+    ],
+    "a": "Montem uma “loja de brinquedos” com etiquetas escritas pela turma.",
+    "o": "Usa a etiqueta para saber o conteúdo? Compara além da primeira letra?"
+   },
+   {
+    "n": 11,
+    "t": "Varal de letras",
+    "e": 4,
+    "c": [
+     "EF",
+     "CG"
+    ],
+    "b": [
+     "EI03EF09",
+     "EI03CG05"
+    ],
+    "j": "varal",
+    "h": "Montagem de palavras com apoio de um modelo.",
+    "tela": "A criança pega bandeirinhas com letras e monta no varal a palavra do cartão (bolo, vela, festa), comparando letra por letra. Na última, há bandeirinhas a mais.",
+    "m": "Bandeirinhas de papel com letras, barbante, prendedores.",
+    "p": [
+     "Escrevam letras em bandeirinhas de papel.",
+     "Montem no varal o nome de quem faz aniversário no mês.",
+     "Montem outras palavras da festa, sempre com um modelo à vista."
+    ],
+    "q": [
+     "Qual letra vem agora?",
+     "Como você sabe?"
+    ],
+    "a": "Deixe o varal na sala e troque a palavra a cada semana.",
+    "o": "Segue a ordem do modelo? Localiza a letra certa?"
+   },
+   {
+    "n": 12,
+    "t": "Letra no bolo",
+    "e": 4,
+    "c": [
+     "CG",
+     "TS"
+    ],
+    "b": [
+     "EI03CG05",
+     "EI03TS02"
+    ],
+    "j": "glace",
+    "h": "Traçado de letras com o dedo.",
+    "tela": "A criança cobre uma letra com “glacê”, passando o dedo sobre o bolo: a primeira letra do nome, depois B de bolo, F de festa ou V de vela. A barra mostra quanto falta.",
+    "m": "Massinha, bandeja com farinha ou areia, papel e giz de cera.",
+    "p": [
+     "Desenhe a letra grande e a criança passa o dedo por cima.",
+     "Façam a letra com massinha, como enfeite de um bolo de brinquedo.",
+     "Diga o nome da letra enquanto ela traça."
+    ],
+    "q": [
+     "Que letra é esta?",
+     "Onde mais você vê essa letra?"
+    ],
+    "a": "Cada criança faz um “bolo de massinha” com a primeira letra do nome.",
+    "o": "Acompanha a forma da letra? Reconhece e nomeia a letra?"
+   },
+   {
+    "n": 13,
+    "t": "Lendo o convite",
+    "e": 5,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF07",
+     "EI03EF03"
+    ],
+    "j": "convite",
+    "h": "O convite como gênero: de quem, quando e onde.",
+    "tela": "A criança vê o convite da festa do Lelê e acha nele palavras pedidas: o nome do aniversariante, FESTA, SALÃO (que começa com a mesma letra de SÁBADO) e VENHA.",
+    "m": "Convites de aniversário de verdade.",
+    "p": [
+     "Leiam vários convites e procurem o nome de quem faz aniversário.",
+     "Procurem onde e quando vai ser a festa.",
+     "Comparem convites diferentes."
+    ],
+    "q": [
+     "De quem é esta festa?",
+     "Onde vai ser? Como você sabe?"
+    ],
+    "a": "A turma faz o convite de uma festa da sala, ditando para o adulto.",
+    "o": "Sabe para que serve um convite? Localiza palavras conhecidas usando letras e o contexto?"
+   },
+   {
+    "n": 14,
+    "t": "Cartão de parabéns",
+    "e": 5,
+    "c": [
+     "EF",
+     "TS"
+    ],
+    "b": [
+     "EI03EF01",
+     "EI03TS02"
+    ],
+    "j": "cartao",
+    "h": "Escrita com uma função: escrever para alguém.",
+    "tela": "A criança acha a palavra PARABÉNS, escolhe um desenho para o cartão e assina, encontrando o próprio nome. O cartão aparece pronto, com o nome dela.",
+    "m": "Papel colorido, canetinhas, cola.",
+    "p": [
+     "Cada criança faz um cartão para um colega ou para alguém da família.",
+     "Ela desenha, dita a mensagem para o adulto e assina como sabe.",
+     "Entreguem os cartões."
+    ],
+    "q": [
+     "Para quem é o seu cartão?",
+     "O que você quer dizer para essa pessoa?"
+    ],
+    "a": "Uma “caixa de correio” na sala para cartões entre colegas.",
+    "o": "Reconhece o próprio nome? Arrisca escrever? Percebe que escrevemos para alguém ler?"
+   },
+   {
+    "n": 15,
+    "t": "O balão que voou",
+    "e": 6,
+    "c": [
+     "EF"
+    ],
+    "b": [
+     "EI03EF08",
+     "EI03EF04"
+    ],
+    "j": "historia",
+    "h": "Escuta, leitura das imagens e reconto.",
+    "tela": "A história da festa da Bia, em seis páginas: o bolo, os amigos com presentes, o balão Lelê que se solta e voa, e o vento que o traz de volta na hora do parabéns. Depois, a criança põe cartões na ordem dos acontecimentos e conta do que mais gosta numa festa.",
+    "m": "Livros com histórias de festa, fantoches ou balões.",
+    "p": [
+     "Leia a história mostrando as imagens.",
+     "Peça que as crianças recontem com as próprias palavras.",
+     "Encenem a história com um balão de verdade."
+    ],
+    "q": [
+     "O que aconteceu primeiro?",
+     "Como terminou?",
+     "O que você faria se o seu balão voasse?"
+    ],
+    "a": "A turma inventa um novo final e o adulto escreve.",
+    "o": "Reconta em sequência? Usa palavras da história?"
+   },
+   {
+    "n": 16,
+    "t": "Meu bolo de festa",
+    "e": 6,
+    "c": [
+     "TS",
+     "EF"
+    ],
+    "b": [
+     "EI03TS02",
+     "EI03EF09"
+    ],
+    "j": "meubolo",
+    "h": "Criação e autoria: o próprio nome na produção.",
+    "tela": "A criança escolhe a cobertura (chocolate, morango ou coco) e os enfeites (cereja, estrela, coração, granulado). Depois acha o próprio nome para escrever no bolo e recebe um cartão com o bolo e o nome dela.",
+    "m": "Massinha, papel colorido, pratinhos de papel.",
+    "p": [
+     "Cada criança faz o seu bolo de massinha ou de papel.",
+     "Ela conta o que pôs e dá um nome ao bolo.",
+     "O adulto ajuda a escrever o nome do bolo e o nome do autor."
+    ],
+    "q": [
+     "Como é o seu bolo?",
+     "Que letras tem o seu nome?"
+    ],
+    "a": "Montem uma “confeitaria da turma” com cartazes escritos pelas crianças.",
+    "o": "Faz escolhas e explica? Reconhece o próprio nome como autor?"
+   }
+  ],
+  "BNCC": {
+   "EI03CG05": "Coordenar suas habilidades manuais no atendimento adequado a seus interesses e necessidades em situações diversas.",
+   "EI03TS02": "Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções bidimensionais e tridimensionais.",
+   "EI03EF01": "Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão.",
+   "EI03EF02": "Inventar brincadeiras cantadas, poemas e canções, criando rimas, aliterações e ritmos.",
+   "EI03EF03": "Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras conhecidas.",
+   "EI03EF04": "Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os contextos, os personagens, a estrutura da história.",
+   "EI03EF07": "Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de observação gráfica e/ou de leitura.",
+   "EI03EF08": "Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura (partindo de seu repertório sobre esses textos, como a recuperação pela memória, pela leitura das ilustrações etc.).",
+   "EI03EF09": "Levantar hipóteses em relação à linguagem escrita, realizando registros de palavras e textos, por meio de escrita espontânea.",
+   "EI03ET05": "Classificar objetos e figuras de acordo com suas semelhanças e diferenças."
+  },
+  "CAMPOS": {
+   "EF": [
+    "Escuta, fala, pensamento e imaginação",
+    "c4",
+    "É o campo central da proposta: os nomes das coisas da festa, os nomes dos amigos, os sons das palavras (pedacinhos e rimas) e os textos que circulam numa festa (o convite, a lista, as etiquetas, a faixa e o cartão de parabéns, e a história)."
+   ],
+   "CG": [
+    "Corpo, gestos e movimentos",
+    "c2",
+    "Arrastar, encaixar e traçar com o dedo: a mão acompanha o que o ouvido e o olho descobrem. O tambor das palavras leva os pedacinhos para o corpo."
+   ],
+   "TS": [
+    "Traços, sons, cores e formas",
+    "c6",
+    "A criança enfeita letras no bolo, escolhe o desenho do cartão e, no fim da trilha, inventa e decora o seu próprio bolo de festa."
+   ],
+   "ET": [
+    "Espaços, tempos, quantidades, relações e transformações",
+    "c3",
+    "A trilha trabalha a sequência do caminho e da história (primeiro, depois, no fim) e a comparação de letras. Não há atividades de contagem nesta trilha."
+   ]
+  },
+  "ETAPAS": [
+   [
+    1,
+    "O convite e o caminho",
+    "Ler o convite, ir até a festa e conversar sobre ela",
+    "c1"
+   ],
+   [
+    2,
+    "Os nomes da festa",
+    "Ler nomes, achar a primeira letra e usar uma lista",
+    "c2"
+   ],
+   [
+    3,
+    "Sons das palavras",
+    "Perceber os pedacinhos e as rimas",
+    "c3"
+   ],
+   [
+    4,
+    "Letras e palavras",
+    "Comparar, ler etiquetas, montar palavras e traçar letras",
+    "c4"
+   ],
+   [
+    5,
+    "Textos da festa",
+    "Ler o convite e fazer um cartão de parabéns",
+    "c5"
+   ],
+   [
+    6,
+    "Histórias e invenções",
+    "Ouvir e recontar uma história e inventar um bolo",
+    "c6"
+   ]
+  ]
+ }
+}

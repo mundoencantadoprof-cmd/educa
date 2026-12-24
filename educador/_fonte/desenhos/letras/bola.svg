@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<defs><clipPath id="bola-c"><circle cx="100" cy="103" r="74"/></clipPath></defs>
+<circle cx="100" cy="103" r="74" fill="#2490D6"/>
+<g clip-path="url(#bola-c)">
+<path d="M100 29 C52 60 52 146 100 177 L10 177 L10 29Z" fill="#EE4F7B"/>
+<path d="M100 29 C76 60 76 146 100 177 C124 146 124 60 100 29Z" fill="#FFD23F"/>
+<path d="M100 29 C124 60 124 146 100 177 C148 146 148 60 100 29Z" fill="#fff"/>
+<path d="M100 29 C148 60 148 146 100 177 L190 177 L190 29Z" fill="#3FA535"/>
+<path class="sombra" d="M150 50 C190 100 165 170 100 180 L200 200 L200 30Z" fill="#1B2A5E" opacity="0.18" stroke="none"/>
+</g>
+<circle cx="100" cy="103" r="74" fill="none"/>
+<ellipse cx="100" cy="32" rx="11" ry="6" fill="#fff"/>
+<ellipse class="brilho" cx="55" cy="70" rx="8" ry="16" fill="#fff" stroke="none" transform="rotate(35 55 70)"/><ellipse class="brilho" cx="66" cy="52" rx="4" ry="4" fill="#fff" stroke="none" transform="rotate(0 66 52)"/>
+</g>
+</svg>

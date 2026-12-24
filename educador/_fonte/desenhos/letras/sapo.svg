@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="#1B2A5E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="40" cy="150" rx="26" ry="20" fill="#3FA535"/><ellipse cx="160" cy="150" rx="26" ry="20" fill="#3FA535"/>
+<ellipse cx="34" cy="172" rx="22" ry="8" fill="#3FA535"/><ellipse cx="166" cy="172" rx="22" ry="8" fill="#3FA535"/>
+<ellipse cx="100" cy="134" rx="58" ry="44" fill="#8BD45A"/>
+<ellipse cx="100" cy="146" rx="34" ry="28" fill="#D9F2B8"/>
+<ellipse cx="100" cy="92" rx="66" ry="40" fill="#8BD45A"/>
+<circle cx="64" cy="58" r="24" fill="#8BD45A"/><circle cx="136" cy="58" r="24" fill="#8BD45A"/>
+<circle cx="64" cy="58" r="15" fill="#FFFFFF"/><circle cx="136" cy="58" r="15" fill="#FFFFFF"/>
+<g class="tinta"><ellipse cx="66" cy="59" rx="7" ry="8.5" fill="#1B2A5E" stroke="none"/></g><circle class="brilho" cx="68.5" cy="55.6" r="2.7" fill="#fff" stroke="none"/><g class="tinta"><ellipse cx="138" cy="59" rx="7" ry="8.5" fill="#1B2A5E" stroke="none"/></g><circle class="brilho" cx="140.4" cy="55.6" r="2.7" fill="#fff" stroke="none"/>
+<path d="M58 100q42 30 84 0" fill="none"/>
+<ellipse cx="52" cy="96" rx="9" ry="5" fill="#EE4F7B" opacity=".45" stroke="none"/><ellipse cx="148" cy="96" rx="9" ry="5" fill="#EE4F7B" opacity=".45" stroke="none"/>
+<circle cx="92" cy="80" r="2" fill="#1B2A5E" class="tinta" stroke="none"/><circle cx="108" cy="80" r="2" fill="#1B2A5E" class="tinta" stroke="none"/>
+<path d="M66 150q-4 14 6 22h14q4-12-6-24z" fill="#8BD45A"/><path d="M134 150q4 14-6 22h-14q-4-12 6-24z" fill="#8BD45A"/>
+<circle cx="66" cy="175" r="6" fill="#8BD45A"/><circle cx="78" cy="178" r="6" fill="#8BD45A"/><circle cx="90" cy="175" r="6" fill="#8BD45A"/>
+<circle cx="110" cy="175" r="6" fill="#8BD45A"/><circle cx="122" cy="178" r="6" fill="#8BD45A"/><circle cx="134" cy="175" r="6" fill="#8BD45A"/>
+<circle cx="46" cy="142" r="3" fill="#2E8A27" stroke="none" class="sombra"/><circle cx="154" cy="146" r="3" fill="#2E8A27" stroke="none" class="sombra"/>
+</g>
+</svg>
