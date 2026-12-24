@@ -93,7 +93,7 @@ const ATIVIDADES=[
    {tipo:'adivinha',fala:'Escute bem cada pista. São adivinhas bem antigas!',ver:'Adivinhas da tradição popular e da coleção.',lista:[
      {texto:'Cai em pé e corre deitada.',certa:'chuva',acerto:'É a chuva! Ela cai em pé e corre deitada pelo chão.',opcoes:[['chuva','Chuva'],['pente','Pente'],['caracol','Caracol']]},
      {texto:'Tem coroa, mas não é rei. Tem escamas, mas não é peixe.',certa:'abacaxi',acerto:'É o abacaxi!',opcoes:[['abacaxi','Abacaxi'],['coroa','Coroa'],['boto','Boto']]},
-     {texto:'É branquinho, a galinha bota, e dentro tem um sol amarelinho.',certa:'ovo',acerto:'É o ovo!',opcoes:[['ovo','Ovo'],['lua','Lua'],['galinha','Galinha']]},
+     {texto:'A galinha bota, ele é lisinho e dentro tem um sol amarelinho.',certa:'ovo',acerto:'É o ovo!',opcoes:[['ovo','Ovo'],['lua','Lua'],['galinha','Galinha']]},
      {texto:'De dia se esconde e de noite aparece no céu.',certa:'lua',acerto:'É a Lua!',opcoes:[['lua','Lua'],['chuva','Chuva'],['abacaxi','Abacaxi']]},
      {texto:'Tem dentes, mas não morde.',certa:'pente',acerto:'É o pente!',opcoes:[['pente','Pente'],['gato','Gato'],['galinha','Galinha']]}]}
   ]},
