@@ -606,6 +606,7 @@ const strip=e=>e.replace(/\uFE0F/g,'');
 const ILU=new Set((window.ILU||[]).map(strip));
 const cod=k=>[...k].map(c=>c.codePointAt(0).toString(16)).join('-');
 function fig(e,cls){const k=strip(e);cls=cls?' '+cls:'';
+  if(k.startsWith('k:'))return `<img class="fig ilu${cls}" src="img/fig/k/${k.slice(2)}.webp" alt="" draggable="false">`;
   if(ILU.has(k))return `<img class="fig ilu${cls}" src="img/fig/${cod(k)}.webp" alt="" draggable="false">`;
   const src=FIG[k];
   return src?`<img class="fig${cls}" src="${src}" alt="" draggable="false">`:`<span class="fig${cls}" aria-hidden="true">${e}</span>`;}
@@ -622,7 +623,7 @@ const N={'🍎':'maçã','🍌':'banana','🍇':'uva','🍓':'morango','🍊':'l
 '💧':'água','🚰':'torneira','🥤x':'copo','🫗':'jarra','🪴':'planta','🌻':'girassol','🐶':'cachorro','🐱':'gato','🐦':'passarinho','🧒':'criança','🐠':'peixinho','🌵':'cacto','🪨':'pedra',
 '🛁':'banho','🚿':'chuveiro','🧼':'sabonete','🪥':'escova de dentes','🦷':'dente','🧴':'xampu','🪮':'pente','🖐️':'mão','🤲':'mãos','🧻':'papel','🤧':'lenço','💪':'braço','🦠':'germe','🫧':'espuma','🧽':'esponja','🚽':'banheiro','🍽️':'prato','🌱':'terra','🐕':'cachorro',
 '🛏️':'cama','🌙':'lua','⭐':'estrela','☀️':'sol','😴':'dormir','📺':'televisão','🥁':'tambor','🎮':'videogame','🧢':'boné','🎒':'mochila','🧥':'casaco','🩳':'bermuda','👕':'camiseta','🧴s':'protetor solar','🕶️':'óculos de sol','🏫':'escola','🥣':'café da manhã','🌈':'arco-íris','🦉':'coruja','🐑':'carneirinho','💡':'lâmpada','🛋️':'sofá','🪀':'ioiô',
-'🏃':'correr','🚲':'bicicleta','🏊':'nadar','🤸':'estrela','🛹':'skate','🧘':'relaxar','💃':'dançar','🧗':'escalar','🏀':'basquete','🤾':'jogar bola','🩰':'balé','🪂':'paraquedas','🦘':'pular','👏':'bater palmas','🙆':'braços para cima','🌀':'girar','🦵':'perna','🍼':'mamadeira'};
+'🏃':'correr','🚲':'bicicleta','🏊':'nadar','🤸':'estrela','🛹':'skate','k:espirro-cotovelo':'espirrar no braço','k:lavando-maos':'esfregar','k:segurando-toalha':'secar','k:escovando-dentes':'escovar','k:pijama':'pijama','k:penteando':'pentear','k:creme-na-escova':'creme dental','🪢':'pular corda','🧘':'relaxar','💃':'dançar','🧗':'escalar','🏀':'basquete','🤾':'jogar bola','🩰':'balé','🪂':'paraquedas','🦘':'pular','👏':'bater palmas','🙆':'braços para cima','🌀':'girar','🦵':'perna','🍼':'mamadeira'};
 const nm=e=>N[e]||N[strip(e)]||'';
 
 /* ---------- desenhos dos mascotes ---------- */
@@ -740,7 +741,7 @@ const TRILHAS=[
  {t:'Lavar as mãos',ic:'🧼',tipo:'sequencia',bncc:'EI03CG04',obj:'Conhecer a sequência da lavagem das mãos.',sala:'Cantem uma musiquinha enquanto lavam as mãos na pia, seguindo os passos.',
   dica:'Repita os passos na pia de verdade: molhar, sabonete, esfregar, enxaguar e secar.',
   inicio:'Como se lava as mãos? Toque nos passos na ordem certa.',
-  passos:[['💧','Molhar'],['🧼','Sabonete'],['🫧','Esfregar'],['🚿','Enxaguar'],['🧻','Secar']]},
+  passos:[['💧','Molhar'],['🧼','Sabonete'],['k:lavando-maos','Esfregar'],['🚿','Enxaguar'],['k:segurando-toalha','Secar']]},
  {t:'Esfregue as mãos',ic:'🤲',tipo:'esfregar',cena:'maos',bncc:'EI03CG05',obj:'Coordenar o movimento das mãos ao esfregar.',sala:'Passe tinta guache nas mãos para mostrar como esfregar todos os cantinhos.',
   dica:'Mostre que é preciso esfregar entre os dedos e as unhas também.',inicio:'Passe o sabonete nas mãos para tirar todos os germes!'},
  {t:'Escove os dentinhos',ic:'🪥',tipo:'esfregar',cena:'dentes',bncc:'EI03CG04',obj:'Conhecer o hábito de escovar todos os dentes.',sala:'Use um macro-modelo de boca ou caixa de ovos para treinar a escovação.',
@@ -756,7 +757,7 @@ const TRILHAS=[
   pares:[['🪥','🦷'],['🧼','🖐️'],['🪮','👧'],['🧦','🦶']]},
  {t:'Atchim!',ic:'🤧',tipo:'simnao',bncc:'EI03EO04',obj:'Cuidar de si e dos colegas ao espirrar e tossir.',sala:'Treinem juntos o espirro no cotovelo, de forma divertida.',
   dica:'Ao espirrar, cobrimos com o braço ou com um lenço, e depois lavamos as mãos.',
-  rodadas:[{q:'Quando espirra, a gente cobre o nariz com o braço?',figs:['🤧','💪'],r:true,exp:'Isso! Assim os germes não voam para os amigos.'},
+  rodadas:[{q:'Quando espirra, a gente cobre o nariz com o braço?',figs:['k:espirro-cotovelo'],r:true,exp:'Isso! Assim os germes não voam para os amigos.'},
    {q:'Depois de assoar o nariz, a gente joga o lenço no lixo?',figs:['🧻','🗑️'],r:true,exp:'Muito bem! Lenço usado vai para o lixo.'},
    {q:'Pode emprestar a escova de dentes para o amigo?',figs:['🪥','🧒'],r:false,exp:'Isso! Cada um tem a sua escova de dentes.'}]}
  ]},
@@ -767,7 +768,7 @@ const TRILHAS=[
  {t:'Rotina da noite',ic:'🛏️',tipo:'sequencia',bncc:'EI03ET06',obj:'Organizar acontecimentos em sequência (antes e depois).',sala:'Cada criança desenha o que faz antes de dormir. Montem a sequência no varal.',
   dica:'Uma rotina tranquila ajuda a criança a dormir melhor. Converse sobre a rotina da casa.',
   inicio:'O que fazemos antes de dormir? Toque na ordem certa.',
-  passos:[['🛁','Banho'],['🥣','Jantar'],['🪥','Escovar'],['📖','Historinha'],['😴','Dormir']]},
+  passos:[['🛁','Banho'],['🥣','Jantar'],['k:escovando-dentes','Escovar'],['📖','Historinha'],['😴','Dormir']]},
  {t:'Apague as luzes',ic:'💡',tipo:'luzes',n:4,bncc:'EI03ET02',obj:'Observar a mudança do claro para o escuro.',sala:'Apaguem a luz da sala e usem uma lanterna para contar uma história.',
   dica:'Luz apagada e silêncio ajudam o corpo a entender que é hora de dormir.',inicio:'Está na hora de dormir! Toque nas lâmpadas para apagar.'},
  {t:'Dia ou noite?',ic:'🌙',tipo:'separar',bncc:'EI03ET05',obj:'Diferenciar o dia e a noite.',sala:'Façam um painel dividido em dia e noite com desenhos das crianças.',
@@ -796,11 +797,11 @@ const TRILHAS=[
   rodadas:[['olhos','Toque nos OLHOS.'],['maos','Toque nas MÃOS.'],['barriga','Toque na BARRIGA.'],['joelhos','Toque nos JOELHOS.'],['pes','Toque nos PÉS.']]},
  {t:'Coração acelerado',ic:'❤️',tipo:'coracao',bncc:'EI03CG02',obj:'Perceber o que acontece com o corpo ao se exercitar e ao descansar.',sala:'Depois de correr no pátio, ponham a mão no peito para sentir o coração.',
   dica:'Depois do exercício o coração bate mais rápido. Descansar e respirar acalma o corpo.',inicio:'Corra no lugar e toque bem rápido no tênis!'},
- {t:'Memória das brincadeiras',ic:'🚲',tipo:'memoria',cartas:['⚽','🚲','🪁','🛹','🏊','🤸'],bncc:'EI03CG02',obj:'Conhecer brincadeiras e esportes que movimentam o corpo.',sala:'Cada criança conta qual brincadeira de movimento mais gosta.',
+ {t:'Memória das brincadeiras',ic:'🚲',tipo:'memoria',cartas:['⚽','🚲','🪁','🪢','🏊','🤸'],bncc:'EI03CG02',obj:'Conhecer brincadeiras e esportes que movimentam o corpo.',sala:'Cada criança conta qual brincadeira de movimento mais gosta.',
   dica:'Para cada carta, pergunte: você já brincou disso?',inicio:'Vire as cartas e encontre as brincadeiras iguais.'},
  {t:'Que movimento é esse?',ic:'🏃',tipo:'escolha',bncc:'EI03CG03',obj:'Reconhecer movimentos e ações do corpo.',sala:'Façam mímica dos movimentos e os colegas adivinham.',
   dica:'Depois de acertar, a criança pode imitar o movimento.',
-  rodadas:[{q:'Quem está CORRENDO?',ops:['🧘','🏃','🛌'],c:1,extra:'🤸'},{q:'Quem está NADANDO?',ops:['🏊','🚴','🤸'],c:0,extra:'🧗'},{q:'Quem está DANÇANDO?',ops:['🧗','😴','💃'],c:2,extra:'🏊'},{q:'Quem está ANDANDO DE BICICLETA?',ops:['🚴','🏃','🏊'],c:0,extra:'🧘'}]}
+  rodadas:[{q:'Quem está CORRENDO?',ops:['🧘','🏃','🛌'],c:1,extra:'🤸'},{q:'Quem está NADANDO?',ops:['🏊','🚴','🤸'],c:0,extra:'🪢'},{q:'Quem está DANÇANDO?',ops:['🪢','😴','💃'],c:2,extra:'🏊'},{q:'Quem está ANDANDO DE BICICLETA?',ops:['🚴','🏃','🏊'],c:0,extra:'🧘'}]}
  ]}
 ];
 Object.assign(N,{'🌧️':'chuva','🗑️':'lixo','👧':'cabelo','🦶':'pé','🐸':'sapo','🛌':'descansar','🚴':'pedalar','❤️':'coração'});
