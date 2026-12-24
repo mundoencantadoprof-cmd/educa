@@ -8,5 +8,5 @@ Tudo em `educador/` é gerado por estes arquivos.
 - BNCC: `bncc_oficial.json`, os 32 objetivos EI03 conferidos no site oficial da BNCC (basenacionalcomum.mec.gov.br) em 24/12/2026.
 - Mundos: `mundos.json` (os 30 mundos, mesmos ids de `comum/mundo.js`).
 - Ilustrações do site: `educador/img/arte/*.webp`, feitas no Canva no acabamento do guia de arte (prompts em `arte-canva.json`; `salvar-arte.py` recorta e salva).
-- Desenhos dos PDFs: `desenhos/` (SVG com contorno, que viram desenho para colorir na versão preto e branco por `pb.js`). `figuras/` guarda as figuras 2.5D do alfabeto para os PDFs coloridos; as que faltam estão em `figuras-pendentes.json`.
+- Desenhos dos PDFs: `desenhos/` (SVG com contorno, que viram desenho para colorir na versão preto e branco por `pb.js`). `figuras/` guarda as 34 figuras 2.5D do Canva. Os PDFs coloridos usam `figuras/pdf/*.png` (versão leve, feita por `figuras-pdf.py`); os PDFs em preto e branco continuam com o SVG para colorir.
 - Folhas para imprimir: `folhas.js`. Estilo: `educador.css`.

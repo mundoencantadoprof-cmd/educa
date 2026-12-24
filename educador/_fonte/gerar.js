@@ -223,7 +223,7 @@ p{margin:0 0 2mm}ul,ol{margin:0 0 2mm;padding-left:6mm}li{margin:0 0 1mm}article
 .etapa{border-left:3px solid #2490D6;padding-left:3mm;margin:0 0 3mm;break-inside:avoid}.ficha{border:1.5px solid #CFE9EC;border-radius:3mm;padding:3mm 4mm;margin:0 0 3mm;break-inside:avoid}
 .capa{height:250mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:5mm}.capa svg{width:65mm;height:65mm}.capa .s{font:400 20pt Pacifico;color:#16A3B0}
 @media screen{body{padding:14mm 15mm}}.bilhete{border:2px dashed #EE4F7B;border-radius:5mm;padding:7mm 9mm;font-size:12.5pt;white-space:pre-line}`;
-const docFluxo = (titulo, sub, artigos) => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)}</title>${FONTES}<style>${DOC_CSS}</style></head><body>
+const docFluxo = (titulo, sub, artigos) => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)}</title>${FONTES}<style>${DOC_CSS}${B.FIG_CSS}</style></head><body>
 <div class="capa">${B.lumi()}<h1 style="font-size:34pt">${esc(titulo)}</h1><p style="font:700 14pt Nunito;color:#55628A">${esc(sub)}</p><p class="s">Coleção Mundo Encantado</p><p style="font-size:9.5pt;color:#55628A;max-width:140mm">Objetivos de aprendizagem e desenvolvimento do grupo Crianças pequenas (4 anos a 5 anos e 11 meses). ${esc(FONTE_BNCC)}</p></div>${artigos.join('')}</body></html>`;
 const cods = cs => cs.map(c => `<span class="cod">${c}</span>`).join('');
 const objs = cs => `<ul>${cs.map(c => `<li><b>${c}</b> ${esc(BNCC[c])}</li>`).join('')}</ul>`;

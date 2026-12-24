@@ -38,8 +38,18 @@ const FONTE_BNCC = 'BRASIL. Ministério da Educação. Base Nacional Comum Curri
 const ALFA = [['A','ABACAXI','abacaxi'],['B','BOLA','bola'],['C','CASA','casa'],['D','DADO','dado'],['E','ESTRELA','estrela'],['F','FLOR','flor'],['G','GATO','gato'],['H','HIPOPÓTAMO','hipopotamo'],['I','ILHA','ilha'],['J','JACARÉ','jacare'],['K','KIWI','kiwi'],['L','LEÃO','leao'],['M','MACACO','macaco'],['N','NAVIO','navio'],['O','OVELHA','ovelha'],['P','PATO','pato'],['Q','QUEIJO','queijo'],['R','RATO','rato'],['S','SAPO','sapo'],['T','TATU','tatu'],['U','UVA','uva'],['V','VACA','vaca'],['W','WAFFLE','waffle'],['X','XÍCARA','xicara'],['Y','YAKISOBA','yakisoba'],['Z','ZEBRA','zebra']];
 const EXTRAS = { ABELHA: 'abelha', BOLO: 'bolo', LUA: 'lua', MALA: 'mala', SOL: 'sol', PEIXE: 'peixe', PIPA: 'pipa', URSO: 'urso' };
 const FIG = {}; ALFA.forEach(([, p, f]) => FIG[p] = f); Object.assign(FIG, EXTRAS);
-const fig = (palavra, attrs = '') => svg('letras', FIG[palavra], attrs);
+// Cor: figura 2.5D do Canva (figuras/pdf/<id>.png: 480 px, 256 cores, para o PDF não ficar pesado; gerada de figuras/<id>.webp). Preto e branco: o SVG com contorno, que vira desenho de colorir.
+// As duas vão no HTML; o CSS mostra uma ou outra (.f25 / .fsvg).
+const B64 = {};
+const fig = (palavra, attrs = '') => {
+  const id = FIG[palavra], arq = path.join(F, 'figuras', 'pdf', id + '.png');
+  if (!fs.existsSync(arq)) return svg('letras', id, attrs);
+  const a = k => /class="/.test(attrs) ? attrs.replace('class="', `class="${k} `) : `class="${k}" ${attrs}`;
+  B64[id] ??= fs.readFileSync(arq).toString('base64');
+  return `<img ${a('f25')} alt="" src="data:image/png;base64,${B64[id]}">` + svg('letras', id, a('fsvg'));
+};
+const FIG_CSS = '.f25{display:block;object-fit:contain}body:not(.pb) .fsvg{display:none}.pb .f25{display:none}';
 
 const FONTES = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">';
 
-module.exports = { ler, json, esc, svg, lumi, BNCC, CAMPOS, DIREITOS, FONTE_BNCC, ALFA, FIG, fig, FONTES, F };
+module.exports = { ler, json, esc, svg, lumi, BNCC, CAMPOS, DIREITOS, FONTE_BNCC, ALFA, FIG, fig, FIG_CSS, FONTES, F };
