@@ -1436,11 +1436,11 @@
     ],
     "j": "giz",
     "h": "Coordenação do traço e forma das letras.",
-    "tela": "No quadro aparece uma letra pontilhada: primeiro a inicial do nome da criança, depois outras. Ela cobre a letra passando o dedo, com giz de várias cores.",
+    "tela": "No quadro aparece uma letra vazada, só com o contorno: primeiro a inicial do nome da criança, depois outras. Ela preenche a letra passando o dedo, com giz de várias cores.",
     "m": "Giz de lousa no chão do pátio, areia, tinta ou massinha.",
     "p": [
      "Desenhe uma letra bem grande no chão.",
-     "As crianças caminham sobre ela e depois a cobrem com giz.",
+     "As crianças caminham sobre ela e depois a preenchem por dentro com giz.",
      "Repitam na areia, com o dedo."
     ],
     "q": [
@@ -1991,11 +1991,11 @@
     ],
     "j": "rastro",
     "h": "Coordenação do traço e forma das letras.",
-    "tela": "Uma letra pontilhada aparece na folha: a inicial da criança e, depois, letras dos bichos. Ela passa o dedo, e o caracol deixa um rastro colorido. A barra mostra quanto falta para cobrir.",
+    "tela": "Uma letra vazada, só com o contorno, aparece na folha: a inicial da criança e, depois, letras dos bichos. Ela passa o dedo, e o caracol deixa um rastro colorido. A barra mostra quanto falta para preencher.",
     "m": "Areia ou farinha em bandeja, tinta, cola colorida, barbante.",
     "p": [
      "Desenhe uma letra bem grande em papel pardo.",
-     "As crianças cobrem a letra com o dedo molhado na tinta ou colando barbante.",
+     "As crianças preenchem a letra por dentro com o dedo molhado na tinta ou colando barbante.",
      "Passem o dedo no “rastro” já seco, dizendo o nome da letra."
     ],
     "q": [
@@ -2511,7 +2511,7 @@
     ],
     "j": "farinha",
     "h": "Coordenação do traço e forma das letras.",
-    "tela": "Uma letra pontilhada aparece numa bandeja de farinha: a inicial da criança e, depois, letras de comidas. Ela passa o dedo e deixa o traço. A barra mostra quanto falta para cobrir a letra.",
+    "tela": "Uma letra vazada, só com o contorno, aparece numa bandeja de farinha: a inicial da criança e, depois, letras de comidas. Ela passa o dedo e deixa o traço. A barra mostra quanto falta para preencher a letra.",
     "m": "Bandeja com farinha, fubá ou areia; cartões com letras.",
     "p": [
      "Espalhe uma camada fina de farinha na bandeja.",
@@ -3029,7 +3029,7 @@
     ],
     "j": "areia",
     "h": "Traçado de letras com o dedo.",
-    "tela": "A criança cobre uma letra passando o dedo na areia: a primeira letra do nome, depois B de bola, P de pipa ou C de corda. A barra mostra quanto falta.",
+    "tela": "A criança preenche uma letra passando o dedo na areia: a primeira letra do nome, depois B de bola, P de pipa ou C de corda. A barra mostra quanto falta.",
     "m": "Tanque de areia, bandeja com areia ou farinha, giz.",
     "p": [
      "Desenhe a letra grande e a criança passa o dedo por cima.",
@@ -3543,7 +3543,7 @@
     ],
     "j": "fita",
     "h": "Traçado de letras com o corpo e o dedo.",
-    "tela": "A criança “dança” com uma fita colorida por cima de uma letra até cobri-la: a primeira letra do nome, P de pião, B de bola ou R de roda.",
+    "tela": "A criança “dança” com uma fita colorida por dentro de uma letra até preenchê-la: a primeira letra do nome, P de pião, B de bola ou R de roda.",
     "m": "Fitas presas em palitos, papel e giz.",
     "p": [
      "Desenhem letras grandes no ar com a fita.",
@@ -4588,7 +4588,7 @@
     ],
     "j": "varinha",
     "h": "Traçado de letras com o dedo.",
-    "tela": "A criança passa a “varinha” por cima de uma letra num céu estrelado, enchendo a letra de brilho: a primeira letra do nome, F de fada, L de lobo ou C de castelo.",
+    "tela": "A criança passa a “varinha” por dentro de uma letra num céu estrelado, enchendo a letra de brilho: a primeira letra do nome, F de fada, L de lobo ou C de castelo.",
     "m": "Palito com estrela de papel, tinta, areia.",
     "p": [
      "Desenhe a letra grande.",
@@ -5075,7 +5075,7 @@
     ],
     "j": "glace",
     "h": "Traçado de letras com o dedo.",
-    "tela": "A criança cobre uma letra com “glacê”, passando o dedo sobre o bolo: a primeira letra do nome, depois B de bolo, F de festa ou V de vela. A barra mostra quanto falta.",
+    "tela": "A criança preenche uma letra com “glacê”, passando o dedo sobre o bolo: a primeira letra do nome, depois B de bolo, F de festa ou V de vela. A barra mostra quanto falta.",
     "m": "Massinha, bandeja com farinha ou areia, papel e giz de cera.",
     "p": [
      "Desenhe a letra grande e a criança passa o dedo por cima.",

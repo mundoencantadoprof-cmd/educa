@@ -1331,7 +1331,7 @@ const GAMES=[
   function draw(){cx.clearRect(0,0,W,W);cx.font=`900 ${W*.86}px Nunito,"Arial Rounded MT Bold",Arial,sans-serif`;cx.textAlign='center';const m=cx.measureText(L),y=W/2+(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2;
     cx.globalCompositeOperation='source-over';cx.drawImage(off,0,0);cx.globalCompositeOperation='destination-in';cx.fillStyle='#000';cx.fillText(L,W/2,y);
     cx.globalCompositeOperation='destination-over';cx.fillStyle=css('--bg2');cx.fillText(L,W/2,y);
-    cx.globalCompositeOperation='source-over';cx.lineWidth=8;cx.strokeStyle=css('--ink');cx.lineJoin='round';cx.setLineDash([3,16]);cx.lineCap='round';cx.strokeText(L,W/2,y);cx.setLineDash([])}
+    cx.globalCompositeOperation='source-over';if(draw.k!==y+document.fonts.status){const c=document.createElement('canvas');c.width=W;c.height=W;const r=c.getContext('2d');r.font=cx.font;r.textAlign='center';r.lineJoin='round';r.lineWidth=16;r.strokeStyle=css('--ink');r.strokeText(L,W/2,y);r.globalCompositeOperation='destination-out';r.fillText(L,W/2,y);draw.r=c;draw.k=y+document.fonts.status}cx.drawImage(draw.r,0,0)}
   const pos=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*W/r.height}};
   const stImg={};['🍃','🌻','⭐','🌰'].forEach(s=>{const im=new Image();im.src=src(s);stImg[s]=im});
   function mark(p){if(stamp){if(lastStamp&&Math.hypot(p.x-lastStamp.x,p.y-lastStamp.y)<50)return;try{ox.drawImage(stImg[stamp],p.x-30,p.y-30,60,60)}catch(e){}lastStamp=p}

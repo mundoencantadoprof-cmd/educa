@@ -1,6 +1,6 @@
 // Folhas para imprimir (A4) do Brincando com as Letras.
 // Cada função devolve o HTML de um documento; o gerar.js transforma em PDF (colorido e preto e branco).
-const { esc, fig, svg, lumi, ALFA, FIG, BNCC, CAMPOS, FONTES, FONTE_BNCC, ler } = require('./base');
+const { esc, fig, svg, lumi, ALFA, FIG, BNCC, CAMPOS, FONTES, FONTE_BNCC, ler, FIG_CSS } = require('./base');
 
 const CSS = `
 @page{size:A4;margin:0}
@@ -30,7 +30,7 @@ svg{display:block}
 .pb .cor-fundo{background:#fff!important}
 `;
 
-const doc = (titulo, folhas, pb) => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)}</title>${FONTES}<style>${CSS}</style></head><body class="${pb ? 'pb' : ''}">${folhas.join('\n')}${pb ? `<script>${ler('pb.js')};document.querySelectorAll('.folha svg').forEach(s=>{paraPB(s)})</script>` : ''}</body></html>`;
+const doc = (titulo, folhas, pb) => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)}</title>${FONTES}<style>${CSS}${FIG_CSS}</style></head><body class="${pb ? 'pb' : ''}">${folhas.join('\n')}${pb ? `<script>${ler('pb.js')};document.querySelectorAll('.folha svg').forEach(s=>{paraPB(s)})</script>` : ''}</body></html>`;
 
 const rodape = (adulto, trilha, codigos) => `<div class="rod"><div class="adulto"><b>Para o adulto:</b> ${esc(adulto)}${trilha ? ` <br><b>Trilha:</b> ${esc(trilha)}` : ''}${codigos ? ` · <b>BNCC:</b> ${codigos.join(', ')}` : ''}</div><div class="marca">Mundo Encantado</div></div>`;
 const cab = (nome = true) => nome ? `<div class="cab"><span>NOME:</span><span class="d">DATA:</span></div>` : '';
