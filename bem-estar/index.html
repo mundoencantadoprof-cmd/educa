@@ -1,0 +1,1292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Turminha do Bem-Estar: brincadeiras sobre alimentação, água, higiene, sono e movimento para crianças de 4 a 6 anos, alinhadas à BNCC. Coleção Mundo Encantado.">
+<meta name="author" content="Profa. Dra. Sandra Medina Benini">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23E5484D'/%3E%3Ctext x='50' y='72' font-family='Arial Rounded MT Bold,Arial,sans-serif' font-weight='700' font-size='62' text-anchor='middle' fill='%23fff'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+<title>Turminha do Bem-Estar</title>
+<link rel="stylesheet" href="/comum/mundo.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap">
+<style>
+/* Turminha do Bem-Estar: mesmo visual do Brincando com as Letras (céu, gramado, trilha em serpentina,
+   peças coloridas). A fadinha Lumi recebe a criança; cada trilha tem um mascote que fala e comemora. */
+:root{
+  --bg:#E6F7F8; --bg2:#D0EEF1; --surface:#FFFFFF; --ink:#1B2A5E; --muted:#55628A; --line:#B5DFE4;
+  --c1:#EE4F7B; --c2:#F7A823; --c3:#3FA535; --c4:#2490D6; --c5:#8752C8; --c6:#16A3B0; --red:#E5484D;
+  --ok:#1C9A59; --ok-soft:#D4F3E0; --no-soft:#FFE6E0;
+  --sky1:#7CCBFF; --sky2:#CDEBFF; --grass1:#9BD96F; --grass2:#86CC5C; --road:#F8DFA0; --road-edge:#D8A850;
+  --sh:0 5px 0 rgba(31,42,68,.16);
+  --brand:'Baloo 2','Nunito','Arial Rounded MT Bold',system-ui,sans-serif;
+  --body:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --script:'Pacifico','Segoe Script','Brush Script MT',cursive;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(var(--bg),var(--bg2)) fixed,var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+a{color:inherit}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:4px solid var(--c4);outline-offset:3px}
+h1,h2,h3{font-family:var(--brand);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+img{max-width:100%}
+.wrap{max-width:1100px;margin-inline:auto;padding-inline:16px}
+.kid{font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+.fig{display:inline-block;width:1em;height:1em;line-height:1;vertical-align:-.14em;user-select:none;-webkit-user-drag:none;pointer-events:none}
+img.fig{object-fit:contain}
+span.fig{font-size:1em;text-align:center;font-family:'Noto Color Emoji','Apple Color Emoji','Segoe UI Emoji',sans-serif}
+
+/* topo */
+.top{background:var(--surface);box-shadow:0 4px 0 color-mix(in srgb,var(--red) 16%,transparent);position:relative;z-index:20}
+.top::after{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--c1) 0 16.6%,var(--c2) 0 33.3%,var(--c3) 0 50%,var(--c4) 0 66.6%,var(--c5) 0 83.3%,var(--c6) 0)}
+.top-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--brand);font-weight:800;font-size:clamp(19px,2.8vw,26px);line-height:1.05;text-align:left}
+.brand img{width:54px;height:54px;border-radius:14px;flex:none}
+.brand .bname{display:grid}
+.brand small{font-family:var(--script);font-weight:400;font-size:.6em;color:var(--red)}
+.brand .w{color:var(--red)}
+.top-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:6px 14px;border-radius:999px;background:var(--bg2);font-weight:800;font-size:15px;text-decoration:none;font-family:var(--brand)}
+.chip:hover{background:color-mix(in srgb,var(--bg2) 70%,var(--c6))}
+.starpill{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:6px 14px;border-radius:999px;background:#FFF1C9;font-weight:900;font-size:18px}
+.starpill .fig{font-size:24px}
+.iconbtn{width:44px;height:44px;border-radius:50%;background:var(--bg2);font-size:24px;display:grid;place-items:center}
+.iconbtn[aria-pressed="false"]{opacity:.55}
+@media(max-width:600px){.brand img{width:44px;height:44px}.chip{min-height:38px;padding:4px 11px;font-size:14px}.top-act .hide-sm{display:none}}
+
+main{padding-block:16px 40px}
+
+/* botões grandes */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:10px 26px;border-radius:999px;background:var(--c3);color:#fff;font-family:var(--brand);font-weight:800;font-size:20px;letter-spacing:.03em;text-transform:uppercase;box-shadow:0 6px 0 color-mix(in srgb,var(--c3) 60%,#000);transition:translate .08s,box-shadow .08s;text-decoration:none}
+.btn:active{translate:0 4px;box-shadow:0 2px 0 color-mix(in srgb,var(--c3) 60%,#000)}
+.btn.blue{background:var(--c4);box-shadow:0 6px 0 color-mix(in srgb,var(--c4) 60%,#000)}
+.btn.red{background:var(--red);box-shadow:0 6px 0 color-mix(in srgb,var(--red) 60%,#000)}
+.btn.soft{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 3px var(--line),0 5px 0 var(--line)}
+.btn.sm{min-height:46px;padding:6px 18px;font-size:16px}
+.btn .fig{font-size:1.3em}
+
+/* ===== abertura do mundo ===== */
+.portal{position:relative;isolation:isolate;border-radius:36px;border:6px solid var(--surface);box-shadow:var(--sh);overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2) 70%);padding:26px 16px 30px;min-height:520px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.portal::before{content:"";position:absolute;left:-22%;right:-22%;bottom:-80px;height:300px;border-radius:50%;background:color-mix(in srgb,var(--grass1) 55%,var(--sky2));z-index:-3}
+.portal::after{content:"";position:absolute;left:-12%;right:-12%;bottom:-160px;height:280px;border-radius:50%;background:var(--grass1);z-index:-2}
+.p-deco{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.p-deco>*{position:absolute}
+.p-sun{right:3%;top:14px;width:clamp(70px,10vw,120px);animation:spin 40s linear infinite}
+.p-cl{width:clamp(80px,12vw,150px);animation:drift 18s ease-in-out infinite alternate}
+.p-rb{left:50%;top:30px;width:min(96%,880px);aspect-ratio:2/1;translate:-50% 0;border-radius:50% 50% 0 0/100% 100% 0 0;opacity:.8;background:radial-gradient(50% 100% at 50% 100%,transparent 0 63%,var(--c5) 63% 68%,var(--c4) 68% 73%,var(--c6) 73% 78%,var(--c3) 78% 83%,var(--c2) 83% 88%,var(--c1) 88% 93%,transparent 93%)}
+.p-logo{width:clamp(110px,16vw,150px);border-radius:26px;background:#fff;box-shadow:0 6px 0 rgba(27,42,94,.15);padding:6px;position:relative}
+.p-sub{margin-top:12px;display:inline-block;background:#fff;border-radius:999px;padding:4px 22px 6px;font-family:var(--brand);font-weight:800;font-size:clamp(20px,3.2vw,30px);box-shadow:0 5px 0 rgba(27,42,94,.12)}
+.tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(4px,1vw,10px);margin-top:14px}
+.tile{--tc:var(--c1);display:grid;place-items:center;width:clamp(36px,7.4vw,84px);height:clamp(44px,8.6vw,96px);border-radius:clamp(10px,1.8vw,20px);background:var(--tc);color:#fff;font-family:var(--brand);font-weight:800;font-size:clamp(26px,5.6vw,62px);box-shadow:0 clamp(4px,.8vw,8px) 0 color-mix(in srgb,var(--tc) 60%,#000);animation:tileIn .6s ease both}
+.tile.gap{background:none;box-shadow:none;width:clamp(8px,1.6vw,20px)}
+.tile:active{translate:0 4px}
+.p-tag{margin-top:12px;background:rgba(255,255,255,.88);border-radius:999px;padding:3px 16px;font-weight:800;color:var(--c5);font-size:clamp(14px,2vw,19px)}
+.p-stage{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,2vw,26px);margin-top:18px;width:100%;flex-wrap:wrap}
+.p-stage .m{width:clamp(70px,11vw,118px);cursor:pointer;transition:transform .2s}
+.p-stage .m:hover{transform:translateY(-6px)}
+.p-stage .lumi{width:clamp(96px,14vw,150px)}
+.p-bal{position:relative;max-width:min(92%,520px);margin:10px auto 0;background:#fff;border-radius:22px;padding:10px 18px;font-weight:800;font-size:clamp(16px,2.2vw,20px);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 40%,#fff),0 6px 0 rgba(27,42,94,.12)}
+.p-go{margin-top:18px}
+@keyframes tileIn{from{opacity:0;transform:translateY(-30px) rotate(-8deg)}}
+@keyframes spin{to{rotate:360deg}}
+@keyframes drift{to{translate:40px 0}}
+
+/* cartões das trilhas */
+.sec{margin-top:26px}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:12px}
+.sec-h h2{font-size:clamp(24px,3.4vw,32px)}
+.sec-h .meta{background:var(--surface);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:800;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{text-decoration:none;color:var(--ink);--tc:var(--red);position:relative;display:flex;flex-direction:column;border-radius:28px;background:var(--surface);box-shadow:inset 0 0 0 5px var(--tc),0 8px 0 color-mix(in srgb,var(--tc) 60%,#000);padding:14px;text-align:left;cursor:pointer;transition:transform .15s}
+.card:hover{transform:translateY(-4px)}
+.card .art{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:linear-gradient(#BFE6FF,#E6F6FF 58%,#A9DC7C 58%)}
+.card .art .masc{position:absolute;left:4%;bottom:2%;width:28%}
+.card .art .props{position:absolute;right:4%;bottom:10%;left:36%;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-items:flex-end;font-size:clamp(30px,5vw,44px)}
+.card .num{position:absolute;left:10px;top:10px;z-index:2;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--tc);color:#fff;font-family:var(--brand);font-weight:800;font-size:20px;box-shadow:0 0 0 3px #fff}
+.card .art .qt{position:absolute;right:8px;bottom:8px;background:#FFE27A;border-radius:999px;padding:1px 10px;font-weight:900;font-size:13px}
+.card h3{margin-top:10px;font-size:23px}
+.card p{color:var(--muted);font-size:15px;font-weight:600}
+.card .row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.card .bar{flex:1;height:12px;border-radius:999px;background:var(--bg2);overflow:hidden}
+.card .bar i{display:block;height:100%;width:0;background:var(--tc);border-radius:999px;transition:width .5s}
+.card .play{flex:none;background:var(--c3);color:#fff;border-radius:999px;padding:6px 16px;font-family:var(--brand);font-weight:800;box-shadow:0 4px 0 color-mix(in srgb,var(--c3) 60%,#000)}
+.card .cnt{font-size:13px;font-weight:800;color:var(--muted);margin-top:4px}
+
+/* adultos */
+.adulto{margin-top:30px;border-radius:28px;background:var(--surface);box-shadow:var(--sh);overflow:hidden}
+.adulto .ah{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:18px 20px;background:linear-gradient(90deg,#FFE9EA,#E8F6FF)}
+.adulto .ah h2{font-size:clamp(22px,3vw,28px)}
+.adulto .ab{padding:16px 20px 20px;display:grid;gap:14px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pillar{border-radius:18px;padding:12px 14px;background:var(--bg);box-shadow:inset 0 0 0 2px var(--line)}
+.pillar b{display:block;font-family:var(--brand);font-size:17px}
+.pillar span{font-size:14.5px;color:var(--muted);font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{border-radius:999px;padding:6px 14px;background:var(--bg2);font-weight:800;font-family:var(--brand);font-size:15px}
+.tabs button[aria-selected="true"]{background:var(--tc,var(--red));color:#fff}
+.ficha{display:grid;gap:10px}
+.fi{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;border-radius:16px;padding:10px 12px;background:var(--bg)}
+.fi .fic{font-size:34px;grid-row:span 3}
+.fi b{font-family:var(--brand);font-size:17px}
+.fi .cod{display:inline-block;margin-left:6px;background:#fff;border-radius:8px;padding:0 6px;font-size:12px;font-weight:900;color:var(--c5);box-shadow:inset 0 0 0 1.5px var(--line)}
+.fi p{font-size:14.5px}
+.fi .sala{color:var(--muted)}
+.fi .abre{grid-column:2;justify-self:start;margin-top:4px;font-size:14px;font-weight:800;color:var(--c4);text-decoration:underline}
+.foot{margin-top:24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--muted);font-size:15px}
+.foot img{width:96px;height:96px;border-radius:18px;background:#fff;box-shadow:0 4px 0 rgba(27,42,94,.1)}
+.foot b{font-family:var(--brand);font-size:19px;color:var(--ink)}
+.foot .credito{font-size:12.5px;max-width:60ch}
+
+/* ===== mapa da trilha ===== */
+.hero{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px 18px;border-radius:30px;border:6px solid var(--surface);background:linear-gradient(var(--sky1),var(--sky2) 80%,var(--grass1) 80%);box-shadow:var(--sh)}
+.hero .masc{width:clamp(80px,12vw,120px);cursor:pointer}
+.bubble{position:relative;flex:1 1 300px;background:var(--surface);border-radius:24px;padding:14px 18px;box-shadow:0 0 0 3px color-mix(in srgb,var(--tc,var(--red)) 40%,#fff),0 6px 0 rgba(27,42,94,.1)}
+.bubble h1{font-size:clamp(24px,4vw,36px)}
+.bubble .sub{font-size:clamp(16px,2.4vw,20px);margin-top:2px}
+.bubble .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.hprog{flex:0 1 250px;background:var(--surface);border-radius:20px;padding:10px 14px;text-align:center;font-size:14px}
+.hprog .hbar{height:14px;border-radius:999px;background:var(--bg2);margin:8px 0;overflow:hidden}
+.hprog .hbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c2),var(--c3));transition:width .6s}
+.map{position:relative;margin-top:16px;border-radius:30px;border:6px solid var(--surface);box-shadow:var(--sh);overflow:hidden;background:var(--grass1)}
+.map svg.road{display:block;width:100%;height:auto}
+.stop{text-decoration:none;color:var(--ink);position:absolute;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:4px;width:clamp(96px,17%,170px);text-align:center;z-index:2}
+.stop .ring{position:relative;display:grid;place-items:center;width:clamp(70px,9vw,104px);aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 0 0 6px var(--tc),0 8px 0 6px color-mix(in srgb,var(--tc) 55%,#000);font-size:clamp(38px,5vw,58px);transition:transform .2s}
+.stop:hover .ring{transform:scale(1.07)}
+.stop .lab{background:#fff;border-radius:12px;padding:2px 10px;font-weight:900;font-size:clamp(12px,1.5vw,15px);line-height:1.2;text-transform:uppercase;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.stop .badge{position:absolute;top:-10px;left:-8px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--tc);color:#fff;font-weight:900;font-size:16px;box-shadow:0 0 0 3px #fff}
+.stop .stars{position:absolute;bottom:-12px;left:50%;translate:-50% 0;display:flex;gap:1px;font-size:18px;background:#fff;border-radius:999px;padding:0 6px;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.stop.locked .ring{background:#EEF2F5;box-shadow:0 0 0 6px #C9D3DC,0 8px 0 6px #A8B4C0;filter:grayscale(1);opacity:.65}
+.stop.locked .lab{opacity:.7}
+.stop.locked .ring::after{content:"🔒";position:absolute;right:-6px;top:-8px;font-size:22px;filter:none}
+.stop.next .ring{animation:pulse 1.4s ease-in-out infinite}
+.stop.end .ring{background:#FFF1C9}
+.walker{position:absolute;z-index:3;width:clamp(56px,7vw,84px);translate:-135% -88%;transition:left .8s ease-in-out,top .8s ease-in-out;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.1)}}
+.mdeco{position:absolute;pointer-events:none;font-size:clamp(22px,3vw,36px);z-index:1}
+.fimtrilha{margin:16px auto 0;max-width:720px;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px 18px 20px;border-radius:28px;background:var(--surface);box-shadow:inset 0 0 0 5px var(--c2),0 7px 0 color-mix(in srgb,var(--c2) 55%,#000);text-align:center}
+.fimtrilha h2{font-size:clamp(22px,4vw,30px)}
+.fimtrilha .medal{width:110px}
+.fimtrilha .bts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+/* ===== jogo ===== */
+.gbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.gbar h2{flex:1;font-size:clamp(20px,3.4vw,30px);text-transform:uppercase}
+.gstars{display:flex;gap:2px;font-size:30px}
+.gstars .fig{filter:grayscale(1);opacity:.35;transition:.3s}
+.gstars .on{filter:none;opacity:1}
+.round{width:56px;height:56px;border-radius:50%;background:var(--surface);font-size:30px;display:grid;place-items:center;box-shadow:inset 0 0 0 3px var(--line),0 5px 0 var(--line)}
+.talk{display:flex;align-items:center;gap:14px;margin-top:12px}
+.talk .mcol{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}
+.talk .masc{width:clamp(74px,11vw,112px);cursor:pointer}
+.talk .help{background:#FFC83D;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:900;box-shadow:0 3px 0 #C99400}
+.talk .bubble{font-size:clamp(18px,2.8vw,26px);line-height:1.3;padding:14px 20px;min-height:76px;display:flex;flex-direction:column;justify-content:center}
+.talk .bubble::before{content:"";position:absolute;left:-14px;top:50%;translate:0 -50%;border:12px solid transparent;border-right-color:#fff;border-left:0}
+#pfb{margin-top:4px;font-size:.85em;color:var(--ok)}
+#pfb.no{color:#C2412B}
+.stagewrap{position:relative;margin-top:14px;border-radius:30px;border:6px solid color-mix(in srgb,var(--tc) 55%,#fff);box-shadow:var(--sh);overflow:hidden;min-height:440px;isolation:isolate}
+.bd{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bd>*{position:absolute}
+.stage{position:relative;min-height:440px;padding:20px 14px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;touch-action:manipulation}
+.gfoot{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
+details.tip{margin:16px auto 0;max-width:760px;background:var(--surface);border-radius:18px;padding:10px 16px;font-size:15px;box-shadow:inset 0 0 0 2px var(--line)}
+details.tip summary{cursor:pointer;font-weight:800;font-family:var(--brand);font-size:16px}
+details.tip p{margin-top:6px}
+details.tip .cod{color:var(--c5);font-weight:800}
+
+/* cenários (fundo de cada trilha) */
+.bd-comer{background:linear-gradient(#FFF1D6 0 66%,#F2D6A6 66% 69%,transparent 69%),repeating-conic-gradient(#E5484D 0 25%,#fff 0 50%) 0 0/56px 56px}
+.bd-agua{background:linear-gradient(#9FDBFF,#DDF3FF 60%,#7ACB6B 60% 66%,#5FB3E8 66%)}
+.bd-limpo{background:linear-gradient(transparent 0 70%,#CFE9F5 70%),repeating-linear-gradient(90deg,transparent 0 58px,rgba(70,140,190,.18) 58px 61px),repeating-linear-gradient(0deg,transparent 0 58px,rgba(70,140,190,.18) 58px 61px),#EAF7FF}
+.bd-sono{background:radial-gradient(circle at 82% 16%,#FFF6C8 0 34px,rgba(255,246,200,.0) 36px),linear-gradient(#2B3A78,#5C4BA6 68%,#7B62B8 68% 72%,#4E3D8F 72%)}
+.bd-mexer{background:linear-gradient(#8DD3FF,#D6F0FF 58%,#A6DE7B 58%,#86CC5C)}
+.bd .cl{width:120px;height:40px;border-radius:40px;background:#fff;opacity:.9;animation:drift 16s ease-in-out infinite alternate}
+.bd .cl::before,.bd .cl::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.bd .cl::before{width:50px;height:50px;left:18px;top:-24px}.bd .cl::after{width:40px;height:40px;left:58px;top:-16px}
+.bd .pr{font-size:clamp(30px,4.4vw,52px);line-height:1}
+.bd .star{width:6px;height:6px;border-radius:50%;background:#FFF6C8;box-shadow:0 0 8px #FFF6C8;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.25}}
+.bd .dark{inset:0;background:#0A1030;opacity:0;transition:opacity .6s}
+.dark-mode .bubble-light{color:#fff}
+
+/* peças de jogo */
+.opts{display:flex;flex-wrap:wrap;gap:clamp(10px,2vw,22px);justify-content:center;align-items:stretch}
+.pc{--pc:var(--c4);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:clamp(110px,16vw,170px);min-height:clamp(120px,17vw,180px);padding:12px;border-radius:26px;background:#fff;box-shadow:inset 0 0 0 4px var(--pc),0 7px 0 color-mix(in srgb,var(--pc) 55%,#000),0 14px 16px rgba(0,0,0,.12);font-size:clamp(64px,9vw,96px);transition:transform .15s,box-shadow .15s;animation:pop .45s ease both;touch-action:none;user-select:none}
+.pc:hover{transform:translateY(-4px) rotate(-1deg)}
+.pc:active{transform:translateY(3px)}
+.pc .nm{font-size:clamp(14px,1.8vw,18px);font-weight:900;text-transform:uppercase;letter-spacing:.03em;line-height:1.15;text-align:center;max-width:150px}
+.pc.ok{--pc:var(--ok);background:var(--ok-soft);animation:yay .5s ease}
+.pc.ok::after{content:"✔";position:absolute;top:-10px;right:-10px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ok);color:#fff;font-size:20px;font-weight:900;box-shadow:0 0 0 3px #fff}
+.pc.no{animation:shake .45s ease}
+.pc.sel{--pc:var(--c2);transform:translateY(-6px) scale(1.05)}
+.pc.done{opacity:.35;filter:grayscale(.6);pointer-events:none}
+.pc.sm{min-width:clamp(92px,13vw,130px);min-height:clamp(100px,14vw,140px);font-size:clamp(50px,7vw,72px)}
+.pc.xs{min-width:clamp(78px,11vw,110px);min-height:clamp(84px,12vw,118px);font-size:clamp(42px,6vw,60px);padding:8px}
+.pc.drag{z-index:50;transform:scale(1.12);filter:drop-shadow(0 10px 8px rgba(0,0,0,.3));transition:none;cursor:grabbing;animation:none}
+.palette>.pc:nth-child(1){--pc:var(--c1)}.palette>.pc:nth-child(2){--pc:var(--c2)}.palette>.pc:nth-child(3){--pc:var(--c4)}.palette>.pc:nth-child(4){--pc:var(--c5)}.palette>.pc:nth-child(5){--pc:var(--c6)}.palette>.pc:nth-child(6){--pc:var(--c3)}.palette>.pc:nth-child(7){--pc:var(--c1)}.palette>.pc:nth-child(8){--pc:var(--c2)}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+@keyframes yay{30%{transform:scale(1.15) rotate(-4deg)}60%{transform:scale(.96) rotate(3deg)}}
+@keyframes shake{20%,60%{transform:translateX(-10px) rotate(-3deg)}40%,80%{transform:translateX(10px) rotate(3deg)}}
+.frame{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.92);border-radius:24px;padding:10px 20px;box-shadow:0 5px 0 rgba(0,0,0,.1)}
+.frame .big{font-size:clamp(80px,12vw,130px)}
+.frame .sombra{filter:brightness(0) opacity(.75)}
+
+/* cestos */
+.bins{display:flex;flex-wrap:wrap;gap:clamp(12px,3vw,40px);justify-content:center;width:100%}
+.bin{--bc:var(--c3);position:relative;flex:1 1 240px;max-width:400px;min-height:clamp(170px,22vw,220px);border-radius:30px;background:rgba(255,255,255,.88);box-shadow:inset 0 0 0 5px var(--bc),0 8px 0 color-mix(in srgb,var(--bc) 55%,#000);padding:10px 12px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .15s,background .15s;cursor:pointer}
+.bin.hot{transform:scale(1.04);background:color-mix(in srgb,var(--bc) 18%,#fff)}
+.bin .bh{display:flex;align-items:center;gap:8px;font-weight:900;font-size:clamp(16px,2.2vw,22px);text-transform:uppercase}
+.bin .bh .fig{font-size:clamp(40px,5vw,56px)}
+.bin .in{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;font-size:clamp(34px,4.6vw,48px);min-height:50px}
+.bin .in .fig{animation:pop .4s ease both}
+.bin.plate{flex:0 1 auto;width:clamp(220px,30vw,320px);aspect-ratio:1;min-height:0;border-radius:50%;background:radial-gradient(circle,#fff 0 56%,#EAF2F8 57% 64%,#fff 65%);box-shadow:0 0 0 5px #C9D6E6,0 10px 0 5px #A8B8CC,0 18px 18px rgba(0,0,0,.15);justify-content:center}
+.bin.plate .in{max-width:64%;font-size:clamp(40px,6vw,62px)}
+.tray{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;min-height:110px}
+
+/* sequência */
+.slots{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.slot{position:relative;display:grid;place-items:center;width:clamp(82px,12vw,120px);height:clamp(92px,13vw,130px);border-radius:22px;border:4px dashed rgba(27,42,94,.35);background:rgba(255,255,255,.7);font-size:clamp(44px,6.4vw,66px)}
+.slot b{position:absolute;top:-12px;left:-10px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--c4);color:#fff;font-weight:900;font-size:17px;box-shadow:0 0 0 3px #fff}
+.slot.fill{border:4px solid var(--ok);background:var(--ok-soft);animation:yay .5s ease}
+.slot .t{position:absolute;bottom:-26px;font-size:12px;font-weight:900;text-transform:uppercase;white-space:nowrap;background:#fff;border-radius:8px;padding:0 6px}
+
+/* pares */
+.pares{display:grid;gap:56px clamp(8px,2vw,22px);align-items:center;justify-items:center;position:relative}.pares::before{content:'';position:absolute;left:4%;right:4%;top:50%;border-top:4px dashed rgba(27,42,94,.25)}
+.pares .mid{width:clamp(30px,6vw,80px)}
+.pc.par1{--pc:var(--c1)}.pc.par2{--pc:var(--c4)}.pc.par3{--pc:var(--c5)}.pc.par4{--pc:var(--c2)}
+.pc.matched{animation:yay .5s ease}
+.pc .tag{position:absolute;top:-10px;left:-10px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;box-shadow:0 0 0 3px #fff}
+
+/* memória */
+.memo{display:grid;grid-template-columns:repeat(4,clamp(70px,13vw,124px));gap:clamp(8px,1.6vw,16px)}
+@media(max-width:520px){.memo{grid-template-columns:repeat(3,clamp(78px,26vw,110px))}}
+.mc{position:relative;aspect-ratio:3/4;perspective:600px}
+.mc .in{position:absolute;inset:0;transition:transform .45s;transform-style:preserve-3d}
+.mc.up .in,.mc.got .in{transform:rotateY(180deg)}
+.mc .f,.mc .b{position:absolute;inset:0;border-radius:18px;display:grid;place-items:center;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.mc .f{background:radial-gradient(circle,rgba(255,255,255,.35) 3px,transparent 4px) 0 0/18px 18px,var(--tc);box-shadow:0 6px 0 color-mix(in srgb,var(--tc) 55%,#000);color:#fff;font-size:34px;font-weight:900}
+.mc .b{background:#fff;transform:rotateY(180deg);box-shadow:inset 0 0 0 4px var(--c2),0 6px 0 #C99400;font-size:clamp(40px,7vw,70px)}
+.mc.got .b{box-shadow:inset 0 0 0 4px var(--ok),0 6px 0 #11693B;background:var(--ok-soft)}
+
+/* esfregar */
+.scrub{position:relative;width:min(100%,560px);aspect-ratio:4/3;touch-action:none;cursor:none;user-select:none}
+.scrub .base{position:absolute;inset:0;display:grid;place-items:center}
+.scrub .base svg{width:100%;height:100%}
+.germ{position:absolute;width:clamp(44px,9%,64px);translate:-50% -50%;transition:opacity .25s,scale .25s;pointer-events:none}
+.germ svg{display:block;width:100%;height:auto;animation:wob 1.4s ease-in-out infinite alternate}
+@keyframes wob{to{transform:rotate(10deg) scale(1.06)}}
+.tool{position:absolute;z-index:5;width:clamp(70px,14%,100px);translate:-30% -70%;pointer-events:none;font-size:clamp(60px,10vw,90px);line-height:1;filter:drop-shadow(0 6px 6px rgba(0,0,0,.25))}
+.bub{position:absolute;z-index:4;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff 0 20%,rgba(190,230,255,.8) 21%,rgba(160,210,255,.45) 70%);box-shadow:inset 0 0 0 1.5px rgba(120,180,230,.7);pointer-events:none;animation:bub 1s ease-out forwards}
+@keyframes bub{to{transform:translateY(-50px) scale(1.6);opacity:0}}
+.meter{width:min(90%,420px);height:22px;border-radius:999px;background:rgba(255,255,255,.9);box-shadow:inset 0 0 0 3px var(--line);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c6),var(--c3));transition:width .2s}
+
+/* cenas de tocar */
+.scene{position:relative;width:min(100%,820px);display:flex;flex-wrap:wrap;gap:clamp(10px,2.4vw,30px);justify-content:center;align-items:flex-end}
+.cup{position:relative;width:clamp(70px,11vw,110px);aspect-ratio:3/4;cursor:pointer}
+.cup svg{width:100%;height:100%;overflow:visible}
+.cup .wl{transition:transform .9s ease;transform-origin:50% 100%;transform:scaleY(0)}
+.cup.full .wl{transform:scaleY(1)}
+.cup .n{position:absolute;bottom:-34px;left:50%;translate:-50% 0;width:34px;height:34px;border-radius:50%;background:var(--c4);color:#fff;font-weight:900;display:grid;place-items:center;font-size:18px;box-shadow:0 0 0 3px #fff;opacity:0;transition:.3s}
+.cup.full .n{opacity:1}
+.jarra{font-size:clamp(70px,12vw,120px);line-height:1;transition:rotate .4s;transform-origin:70% 80%}
+.jarra.pour{rotate:-35deg}
+.tap{position:relative;display:flex;flex-direction:column;align-items:center;cursor:pointer;width:clamp(90px,14vw,140px)}
+.tap .ic{font-size:clamp(64px,9vw,92px);line-height:1}
+.tap .drop{position:absolute;top:70%;left:18%;width:16px;height:22px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#4DB0EC;animation:drip 1s ease-in infinite}
+.tap.off .drop{display:none}
+.tap .st{margin-top:30px;font-weight:900;font-size:14px;text-transform:uppercase;background:#fff;border-radius:10px;padding:1px 8px}
+.tap.off .st{background:var(--ok);color:#fff}
+@keyframes drip{0%{transform:translateY(0) scale(.6);opacity:1}100%{transform:translateY(70px) scale(1);opacity:0}}
+.lamp{cursor:pointer;display:flex;flex-direction:column;align-items:center;font-size:clamp(60px,9vw,92px);line-height:1;position:relative}
+.lamp .glow{position:absolute;top:-10%;width:150%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,230,120,.75),rgba(255,230,120,0) 65%);transition:opacity .4s;z-index:-1}
+.lamp.off .glow{opacity:0}
+.lamp.off .fig{filter:grayscale(1) brightness(.6)}
+.lamp .st{margin-top:8px;font-size:14px;font-weight:900;background:#fff;border-radius:10px;padding:1px 8px;text-transform:uppercase}
+.pasto{position:relative;width:min(100%,640px);height:300px}
+.pasto .cerca{position:absolute;left:50%;bottom:30px;translate:-50% 0;width:150px}
+.sheep{position:absolute;bottom:34px;left:6%;font-size:clamp(66px,10vw,90px);line-height:1;cursor:pointer;transition:left 1s ease-in-out}
+.sheep.jump{animation:hop 1s ease-in-out}
+@keyframes hop{50%{transform:translateY(-130px) rotate(-10deg)}}
+.cnum{font-family:var(--brand);font-weight:800;font-size:clamp(44px,8vw,80px);color:#fff;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+
+/* sim / não */
+.simnao{display:flex;flex-wrap:wrap;gap:14px 22px;justify-content:center}
+.sn{display:inline-flex;align-items:center;gap:12px;min-width:min(42vw,220px);min-height:80px;padding:8px 26px 8px 10px;border-radius:999px;background:var(--snb);box-shadow:0 7px 0 var(--snd);color:#fff;font-family:var(--brand);font-weight:800;font-size:clamp(22px,4vw,30px);letter-spacing:.04em}
+.sn .fig{width:58px;height:58px;padding:8px;border-radius:50%;background:#fff}
+.sn.s{--snb:#3FA535;--snd:#2B7524}.sn.n{--snb:#EE4F7B;--snd:#B8315A}
+.sn:active{translate:0 5px;box-shadow:0 2px 0 var(--snd)}
+.sn.no{animation:shake .45s}
+.qcard{display:flex;flex-direction:column;align-items:center;gap:6px;background:rgba(255,255,255,.94);border-radius:28px;padding:14px 26px;box-shadow:0 6px 0 rgba(0,0,0,.1);max-width:640px;text-align:center}
+.qcard .figs{display:flex;gap:10px;font-size:clamp(70px,11vw,110px)}
+.qcard p{font-weight:900;font-size:clamp(18px,2.8vw,24px);text-transform:uppercase}
+
+/* respirar */
+.balloon{width:clamp(140px,26vw,220px);transition:transform 3s ease-in-out;transform:scale(.55);transform-origin:50% 80%}
+.balloon.big{transform:scale(1.05)}
+.hold{display:inline-flex;flex-direction:column;align-items:center;gap:4px;padding:14px 30px;border-radius:999px;background:var(--c5);color:#fff;font-family:var(--brand);font-weight:800;font-size:clamp(20px,3.4vw,26px);box-shadow:0 7px 0 #5B2F96;touch-action:none;user-select:none;-webkit-user-select:none}
+.hold.on{background:#A576E0;translate:0 4px;box-shadow:0 3px 0 #5B2F96}
+.dots{display:flex;gap:10px}
+.dots i{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.5);box-shadow:inset 0 0 0 3px rgba(255,255,255,.9)}
+.dots i.on{background:#FFD25A}
+
+/* mexer / estátua / coração */
+.acao{display:flex;flex-direction:column;align-items:center;gap:8px;background:rgba(255,255,255,.94);border-radius:30px;padding:16px 30px 20px;box-shadow:0 7px 0 rgba(0,0,0,.12);text-align:center}
+.acao .fig.big{width:clamp(110px,18vw,170px);height:clamp(110px,18vw,170px);font-size:clamp(110px,18vw,170px)}
+.acao .t{font-family:var(--brand);font-weight:800;font-size:clamp(24px,4.4vw,38px);text-transform:uppercase}
+.acao .cont{display:flex;gap:10px}
+.acao .cont i{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--bg2);font-style:normal;font-weight:900;font-size:24px;transition:.2s}
+.acao .cont i.on{background:var(--c2);color:#fff;transform:scale(1.15)}
+.anim-pular{animation:jumpy .6s ease-in-out infinite}
+.anim-girar{animation:spin 1.4s linear infinite}
+.anim-palmas{animation:clap .5s ease-in-out infinite}
+.anim-agachar{animation:squat 1.2s ease-in-out infinite}
+.anim-esticar{animation:stretch 1.4s ease-in-out infinite}
+@keyframes jumpy{50%{transform:translateY(-30px)}}
+@keyframes clap{50%{transform:scale(1.15)}}
+@keyframes squat{50%{transform:scaleY(.75) translateY(15%)}}
+@keyframes stretch{50%{transform:scaleY(1.18) translateY(-6%)}}
+.dancer{width:clamp(110px,18vw,170px)}
+.dancer.dance{animation:dance .5s ease-in-out infinite alternate}
+@keyframes dance{from{transform:rotate(-10deg) translateY(0)}to{transform:rotate(10deg) translateY(-14px)}}
+.notes{font-size:40px;height:50px}
+.notes .fig{animation:jumpy .8s ease-in-out infinite}
+.heart{width:clamp(150px,24vw,220px);animation:beat var(--bt,1.1s) ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.14)}30%{transform:scale(.98)}45%{transform:scale(1.08)}}
+.runbtn{font-size:clamp(70px,12vw,110px);line-height:1;padding:10px 26px;border-radius:30px;background:#fff;box-shadow:inset 0 0 0 4px var(--c2),0 8px 0 #C47F00;touch-action:manipulation}
+.runbtn:active{translate:0 5px;box-shadow:inset 0 0 0 4px var(--c2),0 3px 0 #C47F00}
+
+/* corpo */
+.kidbody{width:clamp(210px,34vw,300px);touch-action:manipulation}
+.kidbody [data-p]{cursor:pointer;transition:filter .2s}
+.kidbody [data-p]:hover{filter:brightness(1.08)}
+.kidbody .hit{animation:wig .6s ease;transform-box:fill-box;transform-origin:center}
+.kidbody .miss{animation:shake .45s ease;transform-box:fill-box;transform-origin:center}
+@keyframes wig{30%{transform:scale(1.12) rotate(-6deg)}60%{transform:scale(.96) rotate(5deg)}}
+
+/* mascotes */
+.masc svg,.walker svg,.m svg,.medal svg{display:block;width:100%;height:auto;overflow:visible}
+.masc svg{animation:float 2.6s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-6px)}}
+.ms .ey-joy,.ms .a-up{display:none}
+.feliz .ms .ey-joy,.feliz .ms .a-up{display:inline}
+.feliz .ms .ey,.feliz .ms .a-idle{display:none}
+.feliz svg{animation:boing .6s ease}
+.triste svg{animation:shake .45s ease}
+@keyframes boing{30%{transform:scale(1.12,.9)}55%{transform:scale(.94,1.08)}}
+.ms .a-wave{transform-box:fill-box;transform-origin:90% 90%;animation:acena 1.4s ease-in-out infinite}
+@keyframes acena{50%{transform:rotate(18deg)}}
+.lumi .asa-e,.lumi .asa-d{transform-box:fill-box;transform-origin:100% 50%;animation:bate .32s ease-in-out infinite alternate}
+@keyframes bate{to{transform:scaleX(.8)}}
+
+/* comemoração */
+#fx{position:fixed;inset:0;pointer-events:none;z-index:999;overflow:hidden}
+.conf{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.win{position:fixed;inset:0;z-index:998;display:grid;place-items:center;background:rgba(27,42,94,.45);padding:16px}
+.win .box{width:min(100%,520px);background:#fff;border-radius:32px;padding:22px 22px 26px;text-align:center;box-shadow:0 0 0 6px var(--c2),0 12px 0 6px #C47F00;animation:pop .45s ease both}
+.win .box .masc{width:120px;margin:0 auto}
+.win h2{font-size:clamp(28px,5vw,40px);margin-top:4px}
+.win .st{font-size:54px;display:flex;justify-content:center;gap:6px;margin:6px 0}
+.win .st .fig{animation:pop .5s ease both}
+.win .st .fig:nth-child(2){animation-delay:.2s}.win .st .fig:nth-child(3){animation-delay:.4s}
+.win .st .off{filter:grayscale(1);opacity:.3}
+.win .sticker{display:inline-flex;align-items:center;gap:10px;margin:6px 0 14px;background:#FFF6D8;border-radius:999px;padding:4px 18px 4px 6px;font-weight:800}
+.win .sticker .fig{font-size:44px}
+.win .bts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.tapr{position:fixed;z-index:950;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;pointer-events:none;border:3px solid rgba(255,200,61,.95);animation:tapr .6s ease-out forwards}
+@keyframes tapr{to{transform:scale(4.2);opacity:0}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}}
+@media(max-width:600px){.stagewrap,.stage{min-height:380px}.talk{gap:8px}.talk .bubble::before{display:none}.pares{gap:10px}.pc{min-width:96px;min-height:108px}}
+
+/* níveis, fases e ajustes da Vila */
+.niv{display:inline-flex;background:var(--bg2);border-radius:999px;padding:3px;gap:2px}
+.niv button{min-height:36px;padding:2px 12px;border-radius:999px;font-weight:900;font-size:14px;font-family:var(--brand)}
+.niv button[aria-pressed="true"]{background:var(--red);color:#fff;box-shadow:0 3px 0 #9E1F2C}
+.niv.big{background:#fff;box-shadow:0 5px 0 rgba(27,42,94,.12)}
+.niv.big button{min-height:48px;padding:4px 18px;font-size:clamp(15px,2vw,19px)}
+.p-niv{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;margin-top:12px;font-weight:900;color:var(--ink)}
+.p-niv>span:first-child{background:rgba(255,255,255,.85);border-radius:999px;padding:2px 12px}
+.p-stage .chefe{width:clamp(96px,15vw,160px)}
+.gtit{flex:1;min-width:200px}.gtit h2{font-size:clamp(20px,3.4vw,30px);text-transform:uppercase}
+#gSub{display:block;font-weight:800;color:var(--muted);font-size:15px}
+.gfase{display:flex;gap:6px}
+.gfase i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;font-size:28px;box-shadow:inset 0 0 0 3px var(--line);filter:grayscale(1);opacity:.5}
+.gfase i.cur{filter:none;opacity:1;box-shadow:inset 0 0 0 3px var(--tc),0 0 0 3px #fff;animation:pulse 1.4s ease-in-out infinite}
+.gfase i.on{filter:none;opacity:1;box-shadow:inset 0 0 0 3px var(--ok);background:var(--ok-soft)}
+.gniv{background:var(--red);color:#fff;border-radius:999px;padding:2px 12px;font-weight:900;font-size:14px}
+.cstars{flex:1;display:flex;gap:2px;font-size:26px}.cstars .fig{filter:grayscale(1);opacity:.3}.cstars .on{filter:none;opacity:1}
+.card h3 .fig{font-size:1.1em}
+.fasebox{position:fixed;inset:0;z-index:997;display:grid;place-items:center;background:rgba(27,42,94,.3);pointer-events:none}
+.fasebox .box{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border-radius:30px;padding:18px 34px;box-shadow:0 0 0 6px var(--ok),0 10px 0 6px #11693B;animation:pop .4s ease both;text-align:center}
+.fasebox .fig.big{font-size:90px;width:90px;height:90px}
+.fasebox b{font-family:var(--brand);font-size:clamp(26px,5vw,36px)}
+.fasebox span{font-weight:800;font-size:19px;color:var(--muted)}
+.mdeco.voa{animation:floaty 3s ease-in-out infinite alternate}
+@keyframes floaty{to{translate:10px -10px}}
+.slot.pre{border:4px solid var(--c4);background:#E3F2FF}
+html.me-calmo .bd .star,html.me-calmo .mdeco.voa{animation:none!important}
+.toast{position:fixed;left:50%;top:84px;translate:-50% 0;z-index:999;display:flex;align-items:center;gap:10px;background:#fff;border-radius:22px;padding:8px 18px 8px 8px;box-shadow:0 0 0 4px #FFC83D,0 8px 18px rgba(0,0,0,.2);font-weight:800;animation:pop .4s ease both}
+.toast svg{width:54px;height:auto}
+@media(max-width:600px){.gbar{gap:8px}.gbar .btn.sm{min-height:40px;padding:4px 12px;font-size:14px}.gtit{order:5;flex-basis:100%;min-width:0}.gstars{font-size:22px}.round{width:46px;height:46px;font-size:24px}.gfase i{width:38px;height:38px;font-size:22px}.niv button{padding:2px 9px;font-size:13px}}
+
+/* ===== arte ilustrada (2.5D) ===== */
+.pic{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 5px rgba(27,42,94,.22));-webkit-user-drag:none;user-select:none}
+.masc .pic{animation:float 2.6s ease-in-out infinite alternate}
+.feliz .pic{animation:boing .6s ease}
+.triste .pic{animation:shake .45s ease}
+.p-stage .m:not(.casa):not(.chefe){width:clamp(62px,8.4vw,112px)}
+@media (min-width:900px){.p-stage{flex-wrap:nowrap;gap:clamp(4px,1vw,14px)}.p-stage>.m{flex:0 1 auto;min-width:0}}
+.p-stage .casa{width:clamp(150px,22vw,290px);position:relative;order:0}
+.p-stage .casa img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 8px rgba(27,42,94,.25));animation:casaRespira 5s ease-in-out infinite}
+.p-stage .chefe{width:clamp(80px,12vw,130px)}
+.bolhas{position:absolute;left:22%;bottom:30%;width:30%;height:60%;pointer-events:none}
+.bolhas i{position:absolute;bottom:0;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 20%,rgba(180,225,255,.55) 45%,rgba(120,190,240,.25) 70%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8);animation:sobe 4.5s ease-in infinite}
+.bolhas i:nth-child(2){left:30%;animation-delay:1.2s;width:9px;height:9px}
+.bolhas i:nth-child(3){left:60%;animation-delay:2.3s}
+.bolhas i:nth-child(4){left:85%;animation-delay:3.3s;width:8px;height:8px}
+@keyframes sobe{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-160px) translateX(14px) scale(1.1);opacity:0}}
+@keyframes casaRespira{50%{transform:translateY(-4px) scale(1.01)}}
+.card .art .aimg{position:absolute;left:50%;top:50%;height:96%;width:auto;max-width:76%;translate:-42% -50%;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(27,42,94,.25));transition:transform .3s}
+.card:hover .art .aimg{transform:scale(1.05) rotate(-1deg)}
+.card .art .masc{left:2%;bottom:2%;width:26%;z-index:1}
+.card .art.bd-comer{background:url(img/fundo-comer.webp) center bottom/cover no-repeat}
+.card .art.bd-agua{background:url(img/fundo-agua.webp) center bottom/cover no-repeat}
+.card .art.bd-limpo{background:url(img/fundo-limpo.webp) center bottom/cover no-repeat}
+.card .art.bd-sono{background:url(img/fundo-sono.webp) center bottom/cover no-repeat}
+.card .art.bd-mexer{background:url(img/fundo-mexer.webp) center bottom/cover no-repeat}
+.stop .ring{background:transparent!important;box-shadow:none!important;width:clamp(96px,13vw,150px);border-radius:0}
+.stop .simg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 6px rgba(27,42,94,.28));transition:transform .25s}
+.stop:hover .simg{transform:translateY(-4px) scale(1.05)}
+.stop .badge{top:4px;left:4px}
+.stop .stars{bottom:-6px}
+.stop.locked .ring{filter:grayscale(.85);opacity:.6}
+.stop.locked .ring::after{right:6px;top:0}
+.stop.next .simg{animation:pulseImg 1.4s ease-in-out infinite}
+@keyframes pulseImg{50%{transform:scale(1.08);filter:drop-shadow(0 0 14px rgba(255,214,90,.95)) drop-shadow(0 8px 6px rgba(27,42,94,.28))}}
+.stop.end:not(.casa) .ring{width:clamp(70px,9vw,104px);background:#fff!important;border-radius:50%;box-shadow:0 0 0 6px var(--tc),0 8px 0 6px color-mix(in srgb,var(--tc) 55%,#000)!important}
+.walker .pic{animation:float 1.4s ease-in-out infinite alternate}
+.bd-comer{background:#FBE9CF url(img/fundo-comer.webp) center bottom/cover no-repeat}
+.bd-agua{background:#BFE6FF url(img/fundo-agua.webp) center bottom/cover no-repeat}
+.bd-limpo{background:#CFEDEA url(img/fundo-limpo.webp) center bottom/cover no-repeat}
+.bd-sono{background:#3A3F7A url(img/fundo-sono.webp) center bottom/cover no-repeat}
+.bd-mexer{background:#BFE8FF url(img/fundo-mexer.webp) center bottom/cover no-repeat}
+.bd .veu{inset:0;background:radial-gradient(ellipse 70% 62% at 50% 52%,rgba(255,255,255,.62),rgba(255,255,255,.28) 75%,rgba(255,255,255,.12))}
+.bd-sono .veu{background:radial-gradient(ellipse 70% 62% at 50% 52%,rgba(255,255,255,.5),rgba(255,255,255,.18) 75%,rgba(255,255,255,0))}
+.bd .bolha{bottom:-30px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 18%,rgba(190,230,255,.5) 45%,rgba(120,190,240,.2) 70%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.85);animation:bolhaSobe var(--t,8s) linear infinite}
+@keyframes bolhaSobe{0%{transform:translateY(0);opacity:0}10%{opacity:.9}100%{transform:translateY(-520px) translateX(30px);opacity:0}}
+.bd .nuvem{width:120px;height:40px;border-radius:40px;background:#fff;opacity:.85;box-shadow:30px -16px 0 4px #fff,62px 0 0 -2px #fff;animation:drift 22s ease-in-out infinite alternate}
+.bd .folha{width:26px;height:16px;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#7CCB52,#3E9A3A);animation:balanca 3.2s ease-in-out infinite alternate;transform-origin:0 100%}
+@keyframes balanca{to{rotate:18deg}}
+.win .box .wimg{width:min(220px,56vw);margin:-6px auto 4px}
+.win .box .wimg .aimg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 6px rgba(27,42,94,.25))}
+.win .box .masc{width:96px;margin:0 auto -30px;position:relative;z-index:1}
+.walker{translate:-150% -62%;z-index:4}
+.stop.locked .ring{filter:grayscale(.6);opacity:.78}
+@media (max-width:420px){.tiles{gap:4px}.tile{width:30px;height:40px;font-size:24px;border-radius:9px}.tile.gap{width:8px}}
+html.me-calmo .bd .bolha,html.me-calmo .bolhas,html.me-calmo .bd .nuvem,html.me-calmo .bd .folha{display:none}
+html.me-calmo .pic,html.me-calmo .simg,html.me-calmo .p-stage .casa img{animation:none!important}
+@media (prefers-reduced-motion:reduce){.bd .bolha,.bolhas{display:none}.pic,.simg,.p-stage .casa img{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <button class="brand" id="goHome" type="button" aria-label="Voltar para o começo da Turminha do Bem-Estar">
+      <img src="../logo-mundo-encantado.webp" alt="Coleção Mundo Encantado"><span class="bname"><span>Turminha do <span class="w">Bem-Estar</span></span><small id="brandSub">Coleção Mundo Encantado</small></span>
+    </button>
+    <div class="top-act">
+      <a class="chip hide-sm" href="/" title="Voltar para o mapa dos mundos">← Mundos</a>
+      <button class="chip" id="btnVila" type="button">Vila</button>
+      <button class="chip" id="btnMapa" type="button" hidden>← Vila</button>
+      <button class="chip" id="btnNivel" type="button" title="Ajustes para o adulto: nível, som e movimento">Pré I</button>
+      <span class="starpill" title="Estrelas conquistadas"><span data-e="⭐"></span><b id="starN">0</b></span>
+      <button class="iconbtn" id="btnSom" type="button" aria-pressed="true" aria-label="Ligar ou desligar o som e a voz"><span data-e="🔊" id="somIc"></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- ===== começo do mundo ===== -->
+  <section id="v-home">
+    <div class="portal">
+      <div class="p-deco" aria-hidden="true">
+        <div class="p-rb"></div>
+        <svg class="p-sun" viewBox="0 0 100 100"><g stroke="#FFC83D" stroke-width="7" stroke-linecap="round"><path d="M50 4v12M50 84v12M4 50h12M84 50h12M17 17l9 9M74 74l9 9M17 83l9-9M74 26l9-9"/></g><circle cx="50" cy="50" r="25" fill="#FFD43B" stroke="#F7A823" stroke-width="3"/><circle cx="42" cy="47" r="3" fill="#7A4A00"/><circle cx="58" cy="47" r="3" fill="#7A4A00"/><path d="M41 56q9 8 18 0" stroke="#7A4A00" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        <div class="bd-cl" style="left:4%;top:40px"></div>
+      </div>
+      <img class="p-logo" src="../logo-mundo-encantado.webp" alt="Coleção Mundo Encantado">
+      <span class="p-sub">Turminha do</span>
+      <div class="tiles" id="tiles" aria-label="Bem-Estar"></div>
+      <span class="p-tag">Comer bem · Beber água · Ficar limpinho · Dormir · Se mexer</span>
+      <div class="p-stage" id="pStage"></div>
+      <p class="p-bal" id="pBal" role="status" aria-live="polite">Oi! Eu sou a fadinha Lumi. Esta é a Mimi, a maçã, com a sua turminha. Vamos cuidar do corpo brincando?</p>
+      <div class="p-niv"><span>Quem vai brincar? (adulto escolhe)</span><span class="niv big" role="group" aria-label="Nível"><button type="button" data-nivel="1" aria-pressed="true">Pré I · 4 anos</button><button type="button" data-nivel="2" aria-pressed="false">Pré II · 5 e 6 anos</button></span></div>
+      <div class="p-go"><button class="btn" id="btnComecar" type="button">Entrar na Vila <span aria-hidden="true">➜</span></button></div>
+    </div>
+
+    <div class="sec" id="trilhas">
+      <div class="sec-h"><h2>Atrações da Vila do Bem-Estar</h2><span class="meta" id="metaTrilhas"></span></div>
+      <div class="cards" id="cards"></div>
+    </div>
+
+    <div class="adulto" id="educadores">
+      <div class="ah"><h2>Para educadores e famílias</h2></div>
+      <div class="ab">
+        <p>A <b>Turminha do Bem-Estar</b> é uma vila com 10 atrações, guiada pela maçã Mimi e sua turma (Gotinha, Dentinho, Dorinha e Quica). Cada atração tem 3 brincadeiras seguidas sobre alimentação, água, higiene, sono e movimento, para crianças de 4 a 6 anos. Tudo é lido em voz alta, as peças são grandes para o toque e nunca há castigo pelo erro: o mascote explica e a criança tenta de novo.</p>
+        <div class="pillars">
+          <div class="pillar"><b>Campo de experiências</b><span>Corpo, gestos e movimentos, com apoio de O eu, o outro e o nós e de Espaços, tempos, quantidades, relações e transformações.</span></div>
+          <div class="pillar"><b>Brincar e conversar</b><span>Cada brincadeira traz uma dica para o adulto e uma proposta para a sala ou para casa. A tela é o começo da conversa.</span></div>
+          <div class="pillar"><b>Movimento de verdade</b><span>No Parque do Pula-Pula a criança levanta, pula, dança e brinca de estátua. Deixe um espaço livre perto da tela.</span></div>
+          <div class="pillar"><b>Dois níveis</b><span>Pré I (4 anos): menos figuras, comandos curtos e mais apoio. Pré II (5 e 6 anos): mais figuras, mais etapas e mais autonomia. Troque o nível no topo da página.</span></div>
+          <div class="pillar"><b>Fica só neste aparelho</b><span>As estrelas e o avanço ficam guardados só neste aparelho. Nada é enviado.</span></div>
+        </div>
+        <div class="tabs" role="tablist" id="tabs"></div>
+        <div class="ficha" id="ficha"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== mapa de uma trilha ===== -->
+  <section id="v-map" hidden>
+    <div class="hero" id="mHero">
+      <div class="masc" id="mMasc" role="button" tabindex="0" aria-label="Mascote"></div>
+      <div class="bubble kid">
+        <h1 id="mTit"></h1>
+        <p class="sub" id="mSub"></p>
+        <div class="acts"><button class="btn sm blue" id="mOuvir" type="button"><span data-e="🔊"></span> Ouvir</button></div>
+      </div>
+      <div class="hprog kid"><b>Minha trilha</b><div class="hbar"><i id="mFill"></i></div><span id="mProg"></span></div>
+    </div>
+    <div class="map" id="map"></div>
+    <div class="fimtrilha" id="fimTrilha" hidden></div>
+  </section>
+
+  <!-- ===== brincadeira ===== -->
+  <section id="v-game" hidden>
+    <div class="gbar">
+      <button class="btn sm soft" id="gBack" type="button"><span data-e="🗺️"></span> Vila</button>
+      <div class="gtit"><h2 id="gTit"></h2><span id="gSub"></span></div>
+      <div class="gfase" id="gFase" aria-hidden="true"></div>
+      <span class="gniv" id="gNivel"></span>
+      <div class="gstars" id="gStars" aria-hidden="true"></div>
+      <button class="round" id="gOuvir" type="button" aria-label="Ouvir de novo"><span data-e="🔊"></span></button>
+    </div>
+    <div class="talk">
+      <div class="mcol"><div class="masc" id="gMasc" role="button" tabindex="0" aria-label="Pedir ajuda"></div><button class="help" id="gHelp" type="button"><span data-e="💡"></span> Ajuda</button></div>
+      <div class="bubble kid" aria-live="polite"><p id="gTxt"></p><p id="pfb" hidden></p></div>
+    </div>
+    <div class="stagewrap" id="gWrap"><div class="bd" id="bd" aria-hidden="true"></div><div class="stage kid" id="stage"></div></div>
+    <div class="gfoot"><button class="btn soft" id="gBack2" type="button">← Voltar para a Vila</button></div>
+    <details class="tip"><summary>Dica para o adulto</summary><p id="tipTxt"></p><p class="cod" id="tipCod"></p></details>
+  </section>
+
+  <div class="foot">
+    <img src="../logo-mundo-encantado.webp" alt="Coleção Mundo Encantado">
+    <b>Coleção Mundo Encantado</b>
+    <span>Elaboração: Profa. Dra. Sandra Medina Benini</span>
+    <span>Contato: <a href="mailto:mundo.encantado.prof@gmail.com">mundo.encantado.prof@gmail.com</a></span>
+    <span class="credito">Figuras: Noto Color Emoji, do Google, sob a licença SIL Open Font License 1.1. A fadinha Lumi foi desenhada para esta página; os personagens, as atrações e os cenários foram ilustrados com o Canva. Fontes Nunito, Baloo 2 e Pacifico (SIL Open Font License 1.1).</span>
+  </div>
+</main>
+
+<script src="/comum/mundo.js"></script>
+<script src="/comum/ajustes.js"></script>
+<script src="figuras.js"></script>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const FIG=window.FIG||{};
+const strip=e=>e.replace(/\uFE0F/g,'');
+function fig(e,cls){const k=strip(e);const src=FIG[k];cls=cls?' '+cls:'';
+  return src?`<img class="fig${cls}" src="${src}" alt="" draggable="false">`:`<span class="fig${cls}" aria-hidden="true">${e}</span>`;}
+function hydrate(root){(root||document).querySelectorAll('[data-e]:not(.pc):not(.mc)').forEach(el=>{if(!el.dataset.done){el.innerHTML=fig(el.dataset.e);el.dataset.done=1;}});}
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* ---------- nomes das figuras (para falar e escrever) ---------- */
+const N={'🍎':'maçã','🍌':'banana','🍇':'uva','🍓':'morango','🍊':'laranja','🍉':'melancia','🍍':'abacaxi','🥭':'manga','🍐':'pera',
+'🥕':'cenoura','🥦':'brócolis','🍅':'tomate','🥬':'alface','🌽':'milho','🥚':'ovo','🍗':'frango','🍚':'arroz','🫘':'feijão','🐟':'peixe','🥔':'batata',
+'🥛':'leite','🧀':'queijo','🍞':'pão','🍬':'bala','🍭':'pirulito','🍩':'rosquinha','🍟':'batata frita','🥤':'refrigerante','🍫':'chocolate','🍰':'bolo','🧁':'bolinho',
+'🐄':'vaca','🐔':'galinha','🐝':'abelha','🍯':'mel','🧃':'suco','🌳':'árvore',
+'🚗':'carrinho','👟':'tênis','⚽':'bola','🧸':'ursinho','📖':'livro','✏️':'lápis','🎈':'balão','🪁':'pipa','🧦':'meia','🔑':'chave',
+'💧':'água','🚰':'torneira','🥤x':'copo','🫗':'jarra','🪴':'planta','🌻':'girassol','🐶':'cachorro','🐱':'gato','🐦':'passarinho','🧒':'criança','🐠':'peixinho','🌵':'cacto','🪨':'pedra',
+'🛁':'banho','🚿':'chuveiro','🧼':'sabonete','🪥':'escova de dentes','🦷':'dente','🧴':'xampu','🪮':'pente','🖐️':'mão','🤲':'mãos','🧻':'papel','🤧':'lenço','💪':'braço','🦠':'germe','🫧':'espuma','🧽':'esponja','🚽':'banheiro','🍽️':'prato','🌱':'terra','🐕':'cachorro',
+'🛏️':'cama','🌙':'lua','⭐':'estrela','☀️':'sol','😴':'dormir','📺':'televisão','🥁':'tambor','🎮':'videogame','🧢':'boné','🎒':'mochila','🧥':'casaco','🩳':'bermuda','👕':'camiseta','🧴s':'protetor solar','🕶️':'óculos de sol','🏫':'escola','🥣':'café da manhã','🌈':'arco-íris','🦉':'coruja','🐑':'carneirinho','💡':'lâmpada','🛋️':'sofá','🪀':'ioiô',
+'🏃':'correr','🚲':'bicicleta','🏊':'nadar','🤸':'estrela','🛹':'skate','🧘':'relaxar','💃':'dançar','🧗':'escalar','🏀':'basquete','🤾':'jogar bola','🩰':'balé','🪂':'paraquedas','🦘':'pular','👏':'bater palmas','🙆':'braços para cima','🌀':'girar','🦵':'perna','🍼':'mamadeira'};
+const nm=e=>N[e]||N[strip(e)]||'';
+
+/* ---------- desenhos dos mascotes ---------- */
+const FACE=(cx,cy,s,cheek)=>{s=s||1;const dx=12*s;return `<g class="ey"><circle cx="${cx-dx}" cy="${cy}" r="${5.5*s}" fill="#1F2A44"/><circle cx="${cx+dx}" cy="${cy}" r="${5.5*s}" fill="#1F2A44"/><circle cx="${cx-dx+1.8*s}" cy="${cy-2*s}" r="${2*s}" fill="#fff"/><circle cx="${cx+dx+1.8*s}" cy="${cy-2*s}" r="${2*s}" fill="#fff"/></g>
+<g class="ey-joy" fill="none" stroke="#1F2A44" stroke-width="${4*s}" stroke-linecap="round"><path d="M${cx-dx-5*s} ${cy+2*s}q${5*s}-${7*s} ${10*s} 0"/><path d="M${cx+dx-5*s} ${cy+2*s}q${5*s}-${7*s} ${10*s} 0"/></g>
+<ellipse cx="${cx-dx-6*s}" cy="${cy+11*s}" rx="${5*s}" ry="${3.4*s}" fill="${cheek||'#FF8FAB'}" opacity=".75"/><ellipse cx="${cx+dx+6*s}" cy="${cy+11*s}" rx="${5*s}" ry="${3.4*s}" fill="${cheek||'#FF8FAB'}" opacity=".75"/>
+<path d="M${cx-8*s} ${cy+10*s}q${8*s} ${9*s} ${16*s} 0" fill="#C2185B" stroke="#1F2A44" stroke-width="${2.4*s}" stroke-linejoin="round"/><path d="M${cx-4*s} ${cy+14*s}q${4*s} ${3*s} ${8*s} 0" fill="#FF8FAB"/>`;};
+const LEGS=(x1,x2,y,c)=>`<g stroke="#1B2A5E" stroke-width="5" stroke-linecap="round"><path d="M${x1} ${y}v16"/><path d="M${x2} ${y}v16"/></g><path d="M${x1-11} ${y+20}q0-8 11-8q6 0 6 8z" fill="${c}" stroke="#1B2A5E" stroke-width="2"/><path d="M${x2+11} ${y+20}q0-8-11-8q-6 0-6 8z" fill="${c}" stroke="#1B2A5E" stroke-width="2"/>`;
+const ARMS=(xl,xr,y)=>`<g fill="none" stroke="#1B2A5E" stroke-width="5" stroke-linecap="round"><g class="a-idle"><g class="a-wave"><path d="M${xl} ${y}q-14-4-18-20"/><circle cx="${xl-18}" cy="${y-22}" r="5.5" fill="#fff" stroke-width="2.4"/></g><path d="M${xr} ${y}q14 4 16 20"/><circle cx="${xr+16}" cy="${y+22}" r="5.5" fill="#fff" stroke-width="2.4"/></g>
+<g class="a-up"><path d="M${xl} ${y}q-16-10-14-32"/><circle cx="${xl-14}" cy="${y-34}" r="5.5" fill="#fff" stroke-width="2.4"/><path d="M${xr} ${y}q16-10 14-32"/><circle cx="${xr+14}" cy="${y-34}" r="5.5" fill="#fff" stroke-width="2.4"/></g></g>`;
+const SHADOW='<ellipse cx="60" cy="152" rx="36" ry="4.5" fill="#000" opacity=".14"/>';
+const MASC={
+mimi:`<svg class="ms" viewBox="-14 -4 148 162" aria-hidden="true">${SHADOW}${LEGS(46,74,118,'#2490D6')}${ARMS(18,102,82)}
+<path d="M60 38C40 22 10 30 10 64C10 100 34 126 52 124C56 123 58 121 60 121C62 121 64 123 68 124C86 126 110 100 110 64C110 30 80 22 60 38z" fill="#E5484D" stroke="#1B2A5E" stroke-width="2.6"/>
+<path d="M60 121C62 121 64 123 68 124C86 126 110 100 110 64C110 52 106 42 100 36C104 70 90 110 60 121z" fill="#C93439" opacity=".55"/>
+<path d="M26 56q4-14 18-17" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".55"/><circle cx="24" cy="70" r="3.5" fill="#fff" opacity=".5"/>
+<path d="M60 39q-3-14 4-24" stroke="#7A4A22" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+<path d="M64 22q14-18 32-9q-12 17-32 9z" fill="#3FA535" stroke="#1B2A5E" stroke-width="2.2" stroke-linejoin="round"/><path d="M66 21q12-4 24-7" stroke="#2B7524" stroke-width="1.8" fill="none"/>
+${FACE(60,70,1.05,'#FFB3C6')}</svg>`,
+gota:`<svg class="ms" viewBox="-14 -4 148 162" aria-hidden="true">${SHADOW}${LEGS(46,74,118,'#16A3B0')}${ARMS(22,98,86)}
+<path d="M60 6C60 6 20 56 20 88C20 112 38 128 60 128C82 128 100 112 100 88C100 56 60 6 60 6z" fill="#4DB0EC" stroke="#1B2A5E" stroke-width="2.6"/>
+<path d="M60 128C82 128 100 112 100 88C100 72 92 56 84 44C92 70 90 112 60 128z" fill="#2B8FD0" opacity=".6"/>
+<path d="M38 74q2-18 14-34" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".65"/><circle cx="36" cy="90" r="4" fill="#fff" opacity=".6"/>
+${FACE(60,86,1.05,'#FF9EC0')}</svg>`,
+dente:`<svg class="ms" viewBox="-14 -4 148 162" aria-hidden="true">${SHADOW}${ARMS(26,94,70)}
+<path d="M28 34C26 14 48 10 60 20C72 10 94 14 92 34C94 62 88 86 84 116C82 130 72 132 70 118L66 96C64 88 56 88 54 96L50 118C48 132 38 130 36 116C32 86 26 62 28 34z" fill="#fff" stroke="#1B2A5E" stroke-width="2.6"/>
+<path d="M92 34C94 62 88 86 84 116C82 130 72 132 70 118L68 106C76 84 84 58 80 22C88 22 92 28 92 34z" fill="#D8EEFB"/>
+<path d="M38 30q6-10 16-8" stroke="#BFE3F7" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M46 142q0-8 8-8q5 0 4 8z M74 142q0-8-8-8q-5 0-4 8z" fill="#EE4F7B" stroke="#1B2A5E" stroke-width="2"/><path d="M50 122l3 12M70 122l-3 12" stroke="#1B2A5E" stroke-width="4" stroke-linecap="round"/>
+${FACE(60,56,1,'#FFB3C6')}
+<path d="M44 14l2 4 4 1-4 1-2 4-2-4-4-1 4-1z" fill="#FFD43B"/><path d="M98 50l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4-3.4-1.6 3.4-1.6z" fill="#FFD43B"/></svg>`,
+coruja:`<svg class="ms" viewBox="-14 -4 148 162" aria-hidden="true">${SHADOW}
+<path d="M50 136l-6 10M50 136l0 11M50 136l6 10M70 136l-6 10M70 136l0 11M70 136l6 10" stroke="#F7A823" stroke-width="4" stroke-linecap="round"/>
+<path d="M22 48L30 18L44 38Z M98 48L90 18L76 38Z" fill="#6A3BAA" stroke="#1B2A5E" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="60" cy="86" rx="42" ry="52" fill="#8752C8" stroke="#1B2A5E" stroke-width="2.6"/>
+<ellipse cx="60" cy="100" rx="27" ry="31" fill="#E6D4FF"/><path d="M44 92q4 4 8 0q4 4 8 0q4 4 8 0q4 4 8 0M44 106q4 4 8 0q4 4 8 0q4 4 8 0q4 4 8 0M48 120q4 4 8 0q4 4 8 0q4 4 8 0" stroke="#B394F0" stroke-width="2" fill="none"/>
+<g class="a-idle"><path d="M20 76q-12 20 2 44q10-8 8-30z" fill="#6A3BAA" stroke="#1B2A5E" stroke-width="2.2"/><g class="a-wave"><path d="M100 76q14 10 14 34q-12-2-14-20z" fill="#6A3BAA" stroke="#1B2A5E" stroke-width="2.2"/></g></g>
+<g class="a-up"><path d="M20 80q-22-14-18-40q16 8 22 30z" fill="#6A3BAA" stroke="#1B2A5E" stroke-width="2.2"/><path d="M100 80q22-14 18-40q-16 8-22 30z" fill="#6A3BAA" stroke="#1B2A5E" stroke-width="2.2"/></g>
+<circle cx="44" cy="60" r="16" fill="#fff" stroke="#1B2A5E" stroke-width="2.4"/><circle cx="76" cy="60" r="16" fill="#fff" stroke="#1B2A5E" stroke-width="2.4"/>
+<g class="ey"><circle cx="46" cy="62" r="7" fill="#1F2A44"/><circle cx="74" cy="62" r="7" fill="#1F2A44"/><circle cx="48.5" cy="59.5" r="2.6" fill="#fff"/><circle cx="76.5" cy="59.5" r="2.6" fill="#fff"/><path d="M29 54q15-12 30 0z M61 54q15-12 30 0z" fill="#8752C8"/></g>
+<g class="ey-joy" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"><path d="M37 62q7-8 14 0"/><path d="M69 62q7-8 14 0"/></g>
+<path d="M54 74l6 9 6-9z" fill="#F7A823" stroke="#1B2A5E" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="30" cy="78" rx="5" ry="3.2" fill="#FF8FAB" opacity=".75"/><ellipse cx="90" cy="78" rx="5" ry="3.2" fill="#FF8FAB" opacity=".75"/>
+<path d="M28 40Q40 6 80 14Q100 18 112 4L104 30Q86 34 92 40Z" fill="#2490D6" stroke="#1B2A5E" stroke-width="2.2" stroke-linejoin="round"/><path d="M26 42q34-12 68-4" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="112" cy="5" r="7" fill="#FFD43B" stroke="#1B2A5E" stroke-width="2"/><circle cx="56" cy="24" r="2.4" fill="#FFD43B"/><circle cx="76" cy="20" r="2.4" fill="#FFD43B"/></svg>`,
+bola:`<svg class="ms" viewBox="-14 -4 148 162" aria-hidden="true">${SHADOW}${LEGS(46,74,114,'#EE4F7B')}${ARMS(20,100,78)}
+<circle cx="60" cy="68" r="46" fill="#F7A823" stroke="#1B2A5E" stroke-width="2.6"/>
+<path d="M60 114a46 46 0 0 0 40-68c4 34-12 58-40 68z" fill="#E08A00" opacity=".55"/>
+<path d="M14 68h92M60 22v92" stroke="#B86A00" stroke-width="2.6" fill="none"/><path d="M28 34q20 34 0 68M92 34q-20 34 0 68" stroke="#B86A00" stroke-width="2.6" fill="none"/>
+<path d="M18 46Q60 26 102 46L100 56Q60 38 20 56Z" fill="#EE4F7B" stroke="#1B2A5E" stroke-width="2"/><path d="M100 50l14-6-4 12z" fill="#EE4F7B" stroke="#1B2A5E" stroke-width="2" stroke-linejoin="round"/>
+<path d="M30 40q8-10 18-12" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".6"/>
+<rect x="34" y="62" width="52" height="38" rx="18" fill="#FFF1C9" opacity=".0"/>
+${FACE(60,74,1.05,'#FF8FAB')}</svg>`
+};
+const LUMI=`<svg class="ms lumi" viewBox="-16 0 152 160" aria-hidden="true"><g class="asa-e"><g transform="translate(58 66) scale(1.4) translate(-58 -66)"><path d="M58 64C30 28 4 38 16 62C24 76 46 74 58 64z" fill="#CDEFFF" stroke="#7FCBEF" stroke-width="2.5"/><path d="M58 70C36 76 22 98 38 102C50 104 56 88 58 70z" fill="#E6D4FF" stroke="#B394F0" stroke-width="2.5"/><circle cx="30" cy="54" r="3" fill="#fff"/><circle cx="42" cy="90" r="2.4" fill="#fff"/></g></g><g transform="translate(120 0) scale(-1 1)"><g class="asa-d"><g transform="translate(58 66) scale(1.4) translate(-58 -66)"><path d="M58 64C30 28 4 38 16 62C24 76 46 74 58 64z" fill="#CDEFFF" stroke="#7FCBEF" stroke-width="2.5"/><path d="M58 70C36 76 22 98 38 102C50 104 56 88 58 70z" fill="#E6D4FF" stroke="#B394F0" stroke-width="2.5"/><circle cx="30" cy="54" r="3" fill="#fff"/><circle cx="42" cy="90" r="2.4" fill="#fff"/></g></g></g><path d="M34 56Q32 26 60 24Q88 26 86 56Q90 80 80 90L40 90Q30 80 34 56z" fill="#F2B33D"/><g stroke="#FFD9B8" stroke-width="6" stroke-linecap="round"><path d="M54 128v16"/><path d="M66 128v16"/></g><ellipse cx="52" cy="148" rx="7" ry="4.5" fill="#EE4F7B"/><ellipse cx="68" cy="148" rx="7" ry="4.5" fill="#EE4F7B"/><path d="M47 90h26l18 40q-31 9-62 0z" fill="#F28AB2"/><path d="M29 130q31 9 62 0l2 5q-33 10-66 0z" fill="#EE4F7B"/><rect x="47" y="80" width="26" height="16" rx="6" fill="#EE4F7B"/><g fill="#fff"><circle cx="50" cy="112" r="2"/><circle cx="64" cy="104" r="2"/><circle cx="72" cy="120" r="2"/><circle cx="42" cy="124" r="1.8"/><circle cx="58" cy="124" r="1.8"/></g><g fill="none" stroke="#F2C29C" stroke-width="6" stroke-linecap="round"><g class="a-idle"><g class="a-wave"><path d="M49 86q-16-2-21-17"/><path d="M28 69l-6-16" stroke="#8A5A2B" stroke-width="3"/><path d="M22 41l2.6 5.4 6 .8-4.3 4.2 1 5.9-5.3-2.8-5.3 2.8 1-5.9-4.3-4.2 6-.8z" fill="#FFD25A" stroke="#F7A823" stroke-width="1.5"/></g><path d="M71 86q14 6 16 18"/></g><g class="a-up"><path d="M49 84q-18-12-17-32"/><path d="M71 84q18-12 17-32"/><path d="M32 52l-3-12" stroke="#8A5A2B" stroke-width="3"/><path d="M28 28l2.6 5.4 6 .8-4.3 4.2 1 5.9-5.3-2.8-5.3 2.8 1-5.9-4.3-4.2 6-.8z" fill="#FFD25A" stroke="#F7A823" stroke-width="1.5"/></g></g><circle cx="60" cy="56" r="21" fill="#FFD9B8"/><path d="M38 54Q38 30 60 30Q82 30 82 54Q74 40 62 44Q56 36 48 44Q42 46 38 54z" fill="#F7C04A"/><circle cx="60" cy="25" r="8" fill="#F2B33D"/><g><circle cx="46" cy="36" r="3.6" fill="#EE4F7B"/><circle cx="54" cy="32" r="3.6" fill="#FFFFFF"/><circle cx="66" cy="32" r="3.6" fill="#A576E0"/><circle cx="74" cy="36" r="3.6" fill="#EE4F7B"/></g><g class="ey"><circle cx="52" cy="58" r="5" fill="#1F2A44"/><circle cx="68" cy="58" r="5" fill="#1F2A44"/><circle cx="53.6" cy="56.4" r="1.8" fill="#fff"/><circle cx="69.6" cy="56.4" r="1.8" fill="#fff"/></g><g class="ey-joy" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"><path d="M47 60q5-7 10 0"/><path d="M63 60q5-7 10 0"/></g><path d="M53 66q7 7 14 0" fill="none" stroke="#C2185B" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="45" cy="64" rx="4" ry="2.6" fill="#FF8FAB" opacity=".8"/><ellipse cx="75" cy="64" rx="4" ry="2.6" fill="#FF8FAB" opacity=".8"/></svg>`;
+const GERME=c=>`<svg viewBox="0 0 60 60" aria-hidden="true"><g fill="${c}" stroke="#2E5E1A" stroke-width="2"><circle cx="30" cy="8" r="5"/><circle cx="52" cy="22" r="5"/><circle cx="48" cy="48" r="5"/><circle cx="12" cy="48" r="5"/><circle cx="8" cy="22" r="5"/><circle cx="30" cy="31" r="20"/></g><circle cx="23" cy="28" r="5" fill="#fff"/><circle cx="37" cy="28" r="5" fill="#fff"/><circle cx="24" cy="29" r="2.6" fill="#1F2A44"/><circle cx="36" cy="29" r="2.6" fill="#1F2A44"/><path d="M22 38q8 6 16 0" stroke="#1F2A44" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M28 40q2 5 4 0" fill="#EE4F7B"/></svg>`;
+const MEDALHA=c=>`<svg viewBox="0 0 120 150" aria-hidden="true"><path d="M36 4h20l10 44H46z" fill="#2490D6"/><path d="M84 4H64L54 48h20z" fill="#EE4F7B"/><circle cx="60" cy="92" r="44" fill="#FFC83D" stroke="#C99400" stroke-width="5"/><circle cx="60" cy="92" r="32" fill="#FFE27A" stroke="#F7A823" stroke-width="3"/><path d="M60 70l7 14 15 2-11 10 3 15-14-7-14 7 3-15-11-10 15-2z" fill="${c}" stroke="#1B2A5E" stroke-width="2" stroke-linejoin="round"/></svg>`;
+
+/* ---------- conteúdo: 5 trilhas, 6 brincadeiras cada ---------- */
+const TRILHAS=[
+{id:'comer',nome:'Comer Bem',cor:'#E5484D',masc:'mimi',mn:'Mimi',quem:'a maçã Mimi',bd:'comer',
+ props:['🥕','🍌','🥦','🍇','🍚'],txt:'Frutas, legumes e o prato colorido. De onde vem cada alimento.',
+ fala:'Oi! Eu sou a Mimi, a maçã. Vamos descobrir o que deixa o corpo forte?',
+ paradas:[
+ {t:'Qual é a fruta?',ic:'🍌',tipo:'escolha',bncc:'EI03ET05',obj:'Reconhecer e nomear frutas.',sala:'Leve frutas de verdade numa cesta. As crianças tocam, cheiram e dizem o nome de cada uma.',
+  dica:'Diga o nome da fruta junto com a criança e pergunte qual ela já comeu.',
+  rodadas:[{q:'Toque na BANANA.',ops:['🍌','🚗','👟'],c:0},{q:'Toque na UVA.',ops:['🧸','🍇','⚽'],c:1},{q:'Toque no MORANGO.',ops:['🎈','🔑','🍓'],c:2},{q:'Toque na LARANJA.',ops:['🍊','✏️','🧦'],c:0}]},
+ {t:'Monte o prato colorido',ic:'🍽️',tipo:'prato',bncc:'EI03CG04',obj:'Escolher alimentos variados para uma refeição.',sala:'Faça um prato de papel com recortes de revista: quantas cores cabem no prato?',
+  dica:'Um prato com muitas cores costuma ter alimentos variados. Doces ficam para de vez em quando, sem proibir.',
+  meta:5,itens:['🍚','🫘','🥕','🥦','🍅','🍗','🥚','🍭','🍩','🥤'],nao:['🍭','🍩','🥤'],
+  inicio:'Arraste 5 comidas para o prato. Vamos fazer um prato bem colorido!',
+  naoMsg:'Esse é gostoso, mas é para de vez em quando. Escolha outra comida para o prato!'},
+ {t:'Todo dia ou de vez em quando?',ic:'🧺',tipo:'separar',bncc:'EI03ET05',obj:'Classificar alimentos do dia a dia e alimentos para ocasiões especiais.',sala:'Monte dois cestos na sala com figuras e converse sobre festas e o dia a dia.',
+  dica:'Evite chamar comidas de “ruins”. Fale “todo dia” e “de vez em quando”.',
+  inicio:'Coloque cada comida no cesto certo: todo dia ou de vez em quando.',
+  cestos:[{n:'Todo dia',ic:'🧺',c:'#3FA535'},{n:'De vez em quando',ic:'🎁',c:'#8752C8'}],
+  itens:[['🍎',0],['🥕',0],['🍌',0],['🍚',0],['🍭',1],['🍟',1],['🥤',1],['🍰',1]]},
+ {t:'De onde vem?',ic:'🐄',tipo:'pares',bncc:'EI03ET03',obj:'Relacionar alimentos à sua origem.',sala:'Visite a horta da escola ou plante feijão no algodão.',
+  dica:'Conte que o leite vem da vaca, o ovo da galinha e o mel da abelha. Pergunte o que mais vem dos animais e das plantas.',
+  inicio:'Toque no alimento e depois em quem nos dá esse alimento.',
+  pares:[['🥛','🐄'],['🥚','🐔'],['🍯','🐝'],['🧃','🍊']]},
+ {t:'Que sombra é essa?',ic:'🍉',tipo:'escolha',sombra:true,bncc:'EI03ET05',obj:'Observar formas e reconhecer alimentos pela silhueta.',sala:'Brinque de sombra com lanterna e frutas de verdade.',
+  dica:'Peça para a criança dizer o que vê na sombra antes de tocar.',
+  rodadas:[{q:'De quem é essa sombra?',ops:['🍌','🍎','🍇'],c:0},{q:'E esta sombra?',ops:['🥕','🍉','🍓'],c:1},{q:'Que sombra é essa?',ops:['🍍','🍐','🥦'],c:2},{q:'E agora?',ops:['🍇','🥕','🍌'],c:0}]},
+ {t:'Lancheira da escola',ic:'🎒',tipo:'varias',bncc:'EI03CG04',obj:'Escolher um lanche saudável.',sala:'Faça uma roda da lancheira: cada criança mostra o lanche e conta do que gosta.',
+  dica:'Há mais de uma resposta certa. Elogie as escolhas da criança.',
+  rodadas:[{q:'Escolha 3 lanches gostosos e saudáveis para a lancheira.',ops:['🍎','🍫','🍌','🥤','🧀','🍬'],certas:[0,2,4],precisa:3,errou:'Esse é para de vez em quando. Procure uma fruta ou um queijinho!'}]}
+ ]},
+{id:'agua',nome:'Água Fresquinha',cor:'#2490D6',masc:'gota',mn:'Gotinha',quem:'a Gotinha',bd:'agua',
+ props:['💧','🚰','🥛','🪴','🐟'],txt:'Beber água, para que serve a água e como economizar.',
+ fala:'Oi! Eu sou a Gotinha. Vamos brincar com a água?',
+ paradas:[
+ {t:'Encha os copos',ic:'🥛',tipo:'copos',n:5,bncc:'EI03ET07',obj:'Contar até 5 relacionando número e quantidade.',sala:'Encham copinhos com água e contem juntos. Quantos copos cada um bebeu hoje?',
+  dica:'Conte em voz alta junto com a criança a cada copo.',inicio:'Toque nos copos para encher de água. Vamos contar juntos!'},
+ {t:'Quem precisa de água?',ic:'🪴',tipo:'varias',bncc:'EI03ET03',obj:'Perceber que os seres vivos precisam de água.',sala:'Cuidem de uma plantinha na sala, regando todos os dias.',
+  dica:'Plantas, animais e pessoas precisam de água. Os brinquedos não.',
+  rodadas:[{q:'Toque em todos que precisam beber água.',ops:['🪴','🚗','🐶','🧸','🧒','⚽'],certas:[0,2,4],precisa:3,errou:'O brinquedo não bebe água. Procure quem está vivo!'}]},
+ {t:'Água para quê?',ic:'🫧',tipo:'separar',bncc:'EI03ET05',obj:'Classificar os usos da água.',sala:'Façam uma lista ilustrada: onde usamos água na escola?',
+  dica:'Converse: usamos água para beber e também para nos limparmos.',
+  inicio:'Arraste cada figura: água para beber ou água para limpar?',
+  cestos:[{n:'Para beber',ic:'🥛',c:'#2490D6'},{n:'Para limpar',ic:'🧼',c:'#16A3B0'}],
+  itens:[['💧',0],['🧃',0],['🍉',0],['🛁',1],['🪥',1],['🚿',1]]},
+ {t:'Feche a torneira',ic:'🚰',tipo:'torneiras',n:4,bncc:'EI03ET03',obj:'Cuidar da água, evitando o desperdício.',sala:'Observem as torneiras da escola: alguma está pingando?',
+  dica:'Explique que a água é preciosa e que fechamos a torneira enquanto ensaboamos as mãos.',inicio:'Ih! As torneiras estão pingando. Toque para fechar todas!'},
+ {t:'Memória da água',ic:'💧',tipo:'memoria',cartas:['💧','🚰','🥛','🐟','🌧️','🛁'],bncc:'EI03ET05',obj:'Memorizar e formar pares de figuras ligadas à água.',sala:'Façam um jogo da memória com desenhos das próprias crianças.',
+  dica:'Diga o nome de cada figura que aparecer. Isso ajuda a lembrar.',inicio:'Vire as cartas e encontre os pares iguais.'},
+ {t:'Dia de muito calor',ic:'☀️',tipo:'varias',bncc:'EI03CG04',obj:'Cuidar do corpo em dias quentes.',sala:'Em dias quentes, combinem pausas para beber água.',
+  dica:'Em dias de sol, a criança precisa beber água mais vezes, usar boné e protetor.',
+  rodadas:[{q:'Que calor! Escolha 3 coisas para levar ao parque.',ops:['🧥','💧','🧢','🧸','🕶️','🧦'],certas:[1,2,4],precisa:3,errou:'Hmm, isso não ajuda no calor. Procure outra coisa!'}]}
+ ]},
+{id:'limpo',nome:'Mãos e Dentes Limpinhos',cor:'#16A3B0',masc:'dente',mn:'Dentinho',quem:'o Dentinho',bd:'limpo',
+ props:['🧼','🪥','🫧','🛁','🧴'],txt:'Lavar as mãos, escovar os dentes e espantar os germes.',
+ fala:'Oi! Eu sou o Dentinho. Vamos espantar os germes?',
+ paradas:[
+ {t:'Lavar as mãos',ic:'🧼',tipo:'sequencia',bncc:'EI03CG04',obj:'Conhecer a sequência da lavagem das mãos.',sala:'Cantem uma musiquinha enquanto lavam as mãos na pia, seguindo os passos.',
+  dica:'Repita os passos na pia de verdade: molhar, sabonete, esfregar, enxaguar e secar.',
+  inicio:'Como se lava as mãos? Toque nos passos na ordem certa.',
+  passos:[['💧','Molhar'],['🧼','Sabonete'],['🫧','Esfregar'],['🚿','Enxaguar'],['🧻','Secar']]},
+ {t:'Esfregue as mãos',ic:'🤲',tipo:'esfregar',cena:'maos',bncc:'EI03CG05',obj:'Coordenar o movimento das mãos ao esfregar.',sala:'Passe tinta guache nas mãos para mostrar como esfregar todos os cantinhos.',
+  dica:'Mostre que é preciso esfregar entre os dedos e as unhas também.',inicio:'Passe o sabonete nas mãos para tirar todos os germes!'},
+ {t:'Escove os dentinhos',ic:'🪥',tipo:'esfregar',cena:'dentes',bncc:'EI03CG04',obj:'Conhecer o hábito de escovar todos os dentes.',sala:'Use um macro-modelo de boca ou caixa de ovos para treinar a escovação.',
+  dica:'Escovar depois das refeições e antes de dormir. Lembre de escovar a língua também.',inicio:'Escove todos os dentinhos para tirar a sujeira!'},
+ {t:'Quando lavar as mãos?',ic:'🍽️',tipo:'simnao',bncc:'EI03CG04',obj:'Identificar momentos em que lavamos as mãos.',sala:'Façam cartazes com os momentos de lavar as mãos e colem perto da pia.',
+  dica:'Lavamos as mãos antes de comer, depois do banheiro e depois de brincar na terra.',
+  rodadas:[{q:'Antes de comer, a gente lava as mãos?',figs:['🍽️','🧼'],r:true,exp:'Isso! Antes de comer, mãos limpinhas.'},
+   {q:'Depois de ir ao banheiro, a gente lava as mãos?',figs:['🚽','🧼'],r:true,exp:'Isso mesmo! Sempre depois do banheiro.'},
+   {q:'Depois de brincar na terra, pode comer sem lavar as mãos?',figs:['🌱','🍎'],r:false,exp:'Muito bem! Primeiro lavamos as mãos, depois comemos.'},
+   {q:'Depois de fazer carinho no cachorro, a gente lava as mãos?',figs:['🐶','🧼'],r:true,exp:'Isso! Depois de brincar com os bichos, lavamos as mãos.'}]},
+ {t:'Cada coisa no seu lugar',ic:'🧴',tipo:'pares',bncc:'EI03CG04',obj:'Relacionar objetos de higiene às partes do corpo.',sala:'Monte uma caixa de higiene com escova, pente, sabonete e toalha para as crianças explorarem.',
+  dica:'Pergunte para que serve cada objeto e quem usa em casa.',inicio:'Toque no objeto e depois na parte do corpo em que ele é usado.',
+  pares:[['🪥','🦷'],['🧼','🖐️'],['🪮','👧'],['🧦','🦶']]},
+ {t:'Atchim!',ic:'🤧',tipo:'simnao',bncc:'EI03EO04',obj:'Cuidar de si e dos colegas ao espirrar e tossir.',sala:'Treinem juntos o espirro no cotovelo, de forma divertida.',
+  dica:'Ao espirrar, cobrimos com o braço ou com um lenço, e depois lavamos as mãos.',
+  rodadas:[{q:'Quando espirra, a gente cobre o nariz com o braço?',figs:['🤧','💪'],r:true,exp:'Isso! Assim os germes não voam para os amigos.'},
+   {q:'Depois de assoar o nariz, a gente joga o lenço no lixo?',figs:['🧻','🗑️'],r:true,exp:'Muito bem! Lenço usado vai para o lixo.'},
+   {q:'Pode emprestar a escova de dentes para o amigo?',figs:['🪥','🧒'],r:false,exp:'Isso! Cada um tem a sua escova de dentes.'}]}
+ ]},
+{id:'sono',nome:'Hora de Dormir',cor:'#8752C8',masc:'coruja',mn:'Dorinha',quem:'a coruja Dorinha',bd:'sono',
+ props:['🌙','⭐','🛏️','📖','🧸'],txt:'A rotina da noite, o dia e a noite, e respirar para acalmar.',
+ fala:'Uuuh! Eu sou a coruja Dorinha. Vamos aprender a descansar?',
+ paradas:[
+ {t:'Rotina da noite',ic:'🛏️',tipo:'sequencia',bncc:'EI03ET06',obj:'Organizar acontecimentos em sequência (antes e depois).',sala:'Cada criança desenha o que faz antes de dormir. Montem a sequência no varal.',
+  dica:'Uma rotina tranquila ajuda a criança a dormir melhor. Converse sobre a rotina da casa.',
+  inicio:'O que fazemos antes de dormir? Toque na ordem certa.',
+  passos:[['🛁','Banho'],['🥣','Jantar'],['🪥','Escovar'],['📖','Historinha'],['😴','Dormir']]},
+ {t:'Apague as luzes',ic:'💡',tipo:'luzes',n:4,bncc:'EI03ET02',obj:'Observar a mudança do claro para o escuro.',sala:'Apaguem a luz da sala e usem uma lanterna para contar uma história.',
+  dica:'Luz apagada e silêncio ajudam o corpo a entender que é hora de dormir.',inicio:'Está na hora de dormir! Toque nas lâmpadas para apagar.'},
+ {t:'Dia ou noite?',ic:'🌙',tipo:'separar',bncc:'EI03ET05',obj:'Diferenciar o dia e a noite.',sala:'Façam um painel dividido em dia e noite com desenhos das crianças.',
+  dica:'Pergunte o que a criança faz de dia e o que faz à noite.',inicio:'Coloque cada figura no dia ou na noite.',
+  cestos:[{n:'Dia',ic:'☀️',c:'#F7A823'},{n:'Noite',ic:'🌙',c:'#5C4BA6'}],
+  itens:[['🏫',0],['🌈',0],['🪁',0],['⭐',1],['🦉',1],['😴',1]]},
+ {t:'Respire com a Dorinha',ic:'🎈',tipo:'respirar',ciclos:3,bncc:'EI03CG01',obj:'Perceber a respiração e acalmar o corpo.',sala:'Façam a respiração do balão na roda, antes do descanso.',
+  dica:'Inspire pelo nariz enquanto o balão enche e solte o ar devagar pela boca.',inicio:'Segure o botão e puxe o ar pelo nariz. Solte e assopre devagar.'},
+ {t:'O que ajuda a dormir?',ic:'🧸',tipo:'varias',bncc:'EI03CG04',obj:'Reconhecer o que ajuda a ter um bom sono.',sala:'Converse sobre o “cantinho do sono”: travesseiro, ursinho e silêncio.',
+  dica:'Telas e barulho atrapalham o sono. Historinha e abraço ajudam.',
+  rodadas:[{q:'Escolha 3 coisas que ajudam a dormir.',ops:['🧸','📺','📖','🥁','🛏️','🎮'],certas:[0,2,4],precisa:3,errou:'Essa faz barulho ou acende a tela. Atrapalha o sono!'}]},
+ {t:'Contar carneirinhos',ic:'🐑',tipo:'carneiros',n:5,bncc:'EI03ET07',obj:'Contar até 5.',sala:'Brinquem de pular a cerca de corda contando cada pulo.',
+  dica:'Conte junto com a criança, bem baixinho, como numa canção de ninar.',inicio:'Toque no carneirinho para ele pular a cerca. Vamos contar até 5!'}
+ ]},
+{id:'mexer',nome:'Corpo em Movimento',cor:'#F7A823',masc:'bola',mn:'Quica',quem:'a bola Quica',bd:'mexer',
+ props:['⚽','🚲','🤸','🪁','🏃'],txt:'Pular, dançar, brincar de estátua e conhecer o corpo.',
+ fala:'Oi! Eu sou a Quica. Vamos levantar e se mexer?',
+ paradas:[
+ {t:'Siga a Quica',ic:'🦘',tipo:'mexer',bncc:'EI03CG02',obj:'Controlar o corpo ao imitar movimentos.',sala:'Brinquem de “siga o mestre” no pátio, cada criança sendo o mestre uma vez.',
+  dica:'Deixe espaço livre em volta da criança e faça os movimentos junto com ela.',inicio:'Levante! Faça os movimentos junto comigo.',
+  acoes:[['🦘','Pule 3 vezes!',3,'pular'],['👏','Bata palmas 4 vezes!',4,'palmas'],['🙆','Braços para cima! Estique bem!',3,'esticar'],['🌀','Dê uma voltinha!',2,'girar'],['🐸','Agache como um sapo!',3,'agachar']]},
+ {t:'Brincar de estátua',ic:'💃',tipo:'estatua',rodadas:3,bncc:'EI03CG03',obj:'Criar movimentos com a música e controlar o corpo ao parar.',sala:'Brinquem de estátua com músicas infantis brasileiras.',
+  dica:'Quando a música para, todos ficam paradinhos. Depois a criança toca no botão.',inicio:'Dance enquanto a música toca. Quando parar, vire estátua!'},
+ {t:'Partes do corpo',ic:'🧒',tipo:'corpo',bncc:'EI03EO05',obj:'Reconhecer e nomear partes do corpo.',sala:'Cantem “cabeça, ombro, joelho e pé” tocando cada parte.',
+  dica:'Peça para a criança tocar também no próprio corpo.',
+  rodadas:[['olhos','Toque nos OLHOS.'],['maos','Toque nas MÃOS.'],['barriga','Toque na BARRIGA.'],['joelhos','Toque nos JOELHOS.'],['pes','Toque nos PÉS.']]},
+ {t:'Coração acelerado',ic:'❤️',tipo:'coracao',bncc:'EI03CG02',obj:'Perceber o que acontece com o corpo ao se exercitar e ao descansar.',sala:'Depois de correr no pátio, ponham a mão no peito para sentir o coração.',
+  dica:'Depois do exercício o coração bate mais rápido. Descansar e respirar acalma o corpo.',inicio:'Corra no lugar e toque bem rápido no tênis!'},
+ {t:'Memória das brincadeiras',ic:'🚲',tipo:'memoria',cartas:['⚽','🚲','🪁','🛹','🏊','🤸'],bncc:'EI03CG02',obj:'Conhecer brincadeiras e esportes que movimentam o corpo.',sala:'Cada criança conta qual brincadeira de movimento mais gosta.',
+  dica:'Para cada carta, pergunte: você já brincou disso?',inicio:'Vire as cartas e encontre as brincadeiras iguais.'},
+ {t:'Que movimento é esse?',ic:'🏃',tipo:'escolha',bncc:'EI03CG03',obj:'Reconhecer movimentos e ações do corpo.',sala:'Façam mímica dos movimentos e os colegas adivinham.',
+  dica:'Depois de acertar, a criança pode imitar o movimento.',
+  rodadas:[{q:'Quem está CORRENDO?',ops:['🧘','🏃','🛌'],c:1,extra:'🤸'},{q:'Quem está NADANDO?',ops:['🏊','🚴','🤸'],c:0,extra:'🧗'},{q:'Quem está DANÇANDO?',ops:['🧗','😴','💃'],c:2,extra:'🏊'},{q:'Quem está ANDANDO DE BICICLETA?',ops:['🚴','🏃','🏊'],c:0,extra:'🧘'}]}
+ ]}
+];
+Object.assign(N,{'🌧️':'chuva','🗑️':'lixo','👧':'cabelo','🦶':'pé','🐸':'sapo','🛌':'descansar','🚴':'pedalar','❤️':'coração'});
+
+/* ---------- as 10 atrações da Vila do Bem-Estar (3 fases cada, níveis Pré I e Pré II) ---------- */
+const B={};TRILHAS.forEach(t=>t.paradas.forEach((p,i)=>{B[t.id+i]=p;}));
+const ATR=[
+ {nome:'Feira da Mimi',ic:'🧺',cor:'#E5484D',masc:'mimi',quem:'Mimi',bd:'comer',fases:['comer0','comer4','comer3'],txt:'Reconhecer frutas, adivinhar sombras e descobrir de onde vem cada alimento.'},
+ {nome:'Cozinha Colorida',ic:'🍽️',cor:'#F28A1F',masc:'mimi',quem:'Mimi',bd:'comer',fases:['comer1','comer2','comer5'],txt:'Montar um prato colorido, separar o que é de todo dia e arrumar a lancheira.'},
+ {nome:'Fonte da Gotinha',ic:'💧',cor:'#2490D6',masc:'gota',quem:'Gotinha',bd:'agua',fases:['agua0','agua1','agua5'],txt:'Encher copos contando, descobrir quem precisa de água e se cuidar no calor.'},
+ {nome:'Casa das Torneiras',ic:'🚰',cor:'#16A3B0',masc:'gota',quem:'Gotinha',bd:'agua',fases:['agua2','agua3','agua4'],txt:'Para que serve a água, fechar as torneiras e o jogo da memória da água.'},
+ {nome:'Pia das Mãos Limpas',ic:'🧼',cor:'#3FA535',masc:'dente',quem:'Dentinho',bd:'limpo',fases:['limpo0','limpo1','limpo3'],txt:'Os passos para lavar as mãos, esfregar os germes e saber quando lavar.'},
+ {nome:'Consultório do Sorriso',ic:'🪥',cor:'#0E8C8C',masc:'dente',quem:'Dentinho',bd:'limpo',fases:['limpo2','limpo4','limpo5'],txt:'Escovar os dentes, os objetos de higiene e o que fazer no atchim.'},
+ {nome:'Quarto da Lua',ic:'🌙',cor:'#5C4BA6',masc:'coruja',quem:'Dorinha',bd:'sono',fases:['sono0','sono1','sono2'],txt:'A rotina da noite, apagar as luzes e separar o dia da noite.'},
+ {nome:'Cantinho da Calma',ic:'🎈',cor:'#8752C8',masc:'coruja',quem:'Dorinha',bd:'sono',fases:['sono3','sono4','sono5'],txt:'Respirar com o balão, o que ajuda a dormir e contar carneirinhos.'},
+ {nome:'Parque do Pula-Pula',ic:'🦘',cor:'#F7A823',masc:'bola',quem:'Quica',bd:'mexer',fases:['mexer0','mexer1','mexer3'],txt:'Imitar movimentos, brincar de estátua e sentir o coração acelerar.'},
+ {nome:'Ginásio do Corpo',ic:'🧒',cor:'#EE4F7B',masc:'bola',quem:'Quica',bd:'mexer',fases:['mexer2','mexer4','mexer5'],txt:'As partes do corpo, a memória das brincadeiras e os movimentos.'}
+];
+const DESC=['Eu conheci as frutas e de onde vem cada alimento!','Eu montei um prato bem colorido!','Eu bebi água e contei os copos!','Eu ajudei a economizar água!','Eu sei lavar as mãos direitinho!','Eu escovei os dentinhos!','Eu sei a rotina da hora de dormir!','Eu respirei com calma como um balão!','Eu pulei, dancei e brinquei de estátua!','Eu conheço as partes do meu corpo!'];
+const PIC={mimi:'img/mimi.webp',gota:'img/gotinha.webp',dente:'img/dentinho.webp',coruja:'img/dorinha.webp',bola:'img/quica.webp'};
+const MI=(k,alt)=>`<img class="pic" src="${PIC[k]}" alt="${alt||''}" draggable="false">`;
+const ATRIMG=['feira','cozinha','fonte','torneiras','pia','consultorio','quarto','calma','parque','ginasio'].map(n=>'img/atr-'+n+'.webp');
+const AI=(i,cls)=>`<img class="${cls||'aimg'}" src="${ATRIMG[i]}" alt="" draggable="false" loading="lazy">`;
+const AMIGOS={mimi:['Mimi','a maçã'],gota:['Gotinha','a gota de água'],dente:['Dentinho','o dente'],coruja:['Dorinha','a coruja'],bola:['Quica','a bola']};
+
+/* ---------- níveis: Pré I (4 anos) e Pré II (5 e 6 anos) ---------- */
+/* base comum dos mundos (/comum/mundo.js): nível, som, menos movimento, estrelas e figurinhas do passaporte.
+   Se ela não carregar, a página funciona sozinha com o que fica guardado aqui. */
+const M=window.Mundo||null;
+if(M){try{M.iniciar('bem-estar');if(M.botaoAjustes)M.botaoAjustes();}catch(e){}}
+let NIVEL=1;try{NIVEL=M?(M.pre2()?2:1):(+localStorage.getItem('bemestar:nivel')||1)}catch(e){}
+function marcaNivel(){document.querySelectorAll('[data-nivel]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.nivel===NIVEL)));const bn=$('#btnNivel');if(bn)bn.innerHTML=`${fig('⚙️')} ${NIVEL===1?'Pré I':'Pré II'}`;}
+function setNivel(n){NIVEL=n;try{if(M)M.ajustar({nivel:n===2?'pre2':'pre1'});else localStorage.setItem('bemestar:nivel',String(n))}catch(e){}marcaNivel();}
+const calmo=()=>{try{return M?M.calmo():matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}};
+addEventListener('mundo:mudou',e=>{const t=e.detail&&e.detail.tipo;
+  if(t==='ajustes'||t==='fora'){if(M){NIVEL=M.pre2()?2:1;som=M.som();setSom();}marcaNivel();}
+  if(t==='medalha'&&e.detail.dados){const d=e.detail.dados;const x=document.createElement('div');x.className='toast';x.innerHTML=`${MEDALHA('#E5484D')}<span><b>Medalha nova!</b> ${d.nome||d.titulo||''}</span>`;document.body.appendChild(x);setTimeout(()=>x.remove(),4200);}});
+const EXTRA=['🚗','🧸','⚽','🎈','🔑','🧦','✏️','👟','🪀'];
+function ajustar(p0){const p=JSON.parse(JSON.stringify(p0));const f=NIVEL===1;
+  switch(p.tipo){
+  case 'escolha':
+    p.rodadas=p.rodadas.slice(0,f?3:4).map(R=>{if(f)return R;const ex=R.extra||EXTRA.find(e=>!R.ops.includes(e));const pos=Math.random()*(R.ops.length+1)|0;const ops=R.ops.slice();ops.splice(pos,0,p.sombra?(R.extra||['🍐','🍓','🍍','🥕','🍉'].find(e=>!R.ops.includes(e))):ex);return {...R,ops,c:pos<=R.c?R.c+1:R.c};});break;
+  case 'varias':
+    if(f){const R=p.rodadas[0];const c=R.certas.slice(0,2),w=R.ops.map((e,i)=>i).filter(i=>!R.certas.includes(i)).slice(0,2);const idx=shuf([...c,...w]);
+      p.rodadas=[{...R,ops:idx.map(i=>R.ops[i]),certas:idx.map((i,k)=>c.includes(i)?k:-1).filter(k=>k>=0),precisa:2,q:R.q.replace('3','2')}];}break;
+  case 'separar': if(f){p.itens=[0,1].flatMap(k=>p.itens.filter(x=>x[1]===k).slice(0,2));}break;
+  case 'prato': if(f){p.meta=3;p.itens=p.itens.filter(e=>e!==p.nao[2]);p.inicio=p.inicio.replace('5','3');}break;
+  case 'sequencia': if(f)p.pre=2;break;
+  case 'pares': if(f)p.pares=p.pares.slice(0,3);break;
+  case 'memoria': if(f)p.cartas=p.cartas.slice(0,4);break;
+  case 'esfregar': p.poucos=f;break;
+  case 'copos': case 'carneiros': p.n=f?3:5;p.inicio=p.inicio.replace('até 5','até '+p.n);break;
+  case 'torneiras': case 'luzes': p.n=f?3:5;break;
+  case 'simnao': if(f)p.rodadas=p.rodadas.slice(0,2);break;
+  case 'respirar': p.ciclos=f?2:3;break;
+  case 'mexer': p.acoes=f?p.acoes.slice(0,3).map(a=>[a[0],a[1].replace(/\d/,'3'),Math.min(a[2],3),a[3]]):p.acoes;break;
+  case 'estatua': p.rodadas=f?2:3;break;
+  case 'corpo': if(f)p.rodadas=p.rodadas.slice(0,3);else p.rodadas=p.rodadas.slice(0,3).concat([['joelhos+pes','Agora dois! Toque nos JOELHOS e depois nos PÉS.']]);break;
+  case 'coracao': p.passo=f?10:6;break;}
+  return p;}
+
+/* ---------- guardar avanço (só neste aparelho) ---------- */
+const K='bemestar:v2';
+let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){S={}}
+S.a=S.a||{};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const estrelas=i=>S.a[i]||0;
+const feitas=()=>ATR.filter((a,i)=>estrelas(i)>0).length;
+function totalStars(){let n=0;for(const i in S.a)n+=S.a[i];$('#starN').textContent=n;}
+
+/* ---------- som e voz ---------- */
+let som=true;try{som=M?M.som():localStorage.getItem('me:som')!=='0'}catch(e){}
+const btnSom=$('#btnSom');
+function setSom(){btnSom.setAttribute('aria-pressed',String(som));$('#somIc').dataset.e=som?'🔊':'🔇';$('#somIc').dataset.done='';hydrate(btnSom);}
+btnSom.onclick=()=>{som=!som;try{if(M)M.ajustar({som});else localStorage.setItem('me:som',som?'1':'0')}catch(e){}if(!som&&window.speechSynthesis)speechSynthesis.cancel();setSom();};
+let voz=null;
+function pegaVoz(){if(!('speechSynthesis' in window))return;const vs=speechSynthesis.getVoices().filter(v=>/^pt[-_]BR/i.test(v.lang));
+  voz=vs.find(v=>/Luciana|Francisca|Google|Maria|Natural/i.test(v.name))||vs[0]||speechSynthesis.getVoices().find(v=>/^pt/i.test(v.lang))||null;}
+if('speechSynthesis' in window){pegaVoz();speechSynthesis.onvoiceschanged=pegaVoz;}
+function falar(t){if(!som||!('speechSynthesis' in window)||!t)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\uFE0F]/gu,'').toLowerCase());u.lang='pt-BR';if(voz)u.voice=voz;u.rate=.95;u.pitch=1.1;speechSynthesis.speak(u);}catch(e){}}
+let AC=null;
+function tom(notas,tipo){if(!som)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t0=AC.currentTime;
+  notas.forEach(([f,d,st],i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=tipo||'sine';o.frequency.value=f;g.gain.setValueAtTime(0,t0+st);g.gain.linearRampToValueAtTime(.18,t0+st+.02);g.gain.exponentialRampToValueAtTime(.001,t0+st+d);o.connect(g).connect(AC.destination);o.start(t0+st);o.stop(t0+st+d+.05);});}catch(e){}}
+const somOk=()=>tom([[660,.18,0],[880,.25,.12]],'triangle');
+const somNo=()=>tom([[300,.18,0],[240,.22,.14]],'sine');
+const somFim=()=>tom([[523,.2,0],[659,.2,.15],[784,.2,.3],[1047,.45,.45]],'triangle');
+const somPop=()=>tom([[520+Math.random()*200,.1,0]],'sine');
+
+/* ---------- toque e confete ---------- */
+document.addEventListener('pointerdown',e=>{const r=document.createElement('i');r.className='tapr';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(()=>r.remove(),650);},{passive:true});
+function confete(n){if(calmo())return;const fx=$('#fx');const cs=['#EE4F7B','#F7A823','#3FA535','#2490D6','#8752C8','#16A3B0','#FFD43B'];for(let i=0;i<(n||70);i++){const c=document.createElement('i');c.className='conf';c.style.left=Math.random()*100+'vw';c.style.background=cs[i%cs.length];c.style.animationDuration=(1.8+Math.random()*1.8)+'s';c.style.animationDelay=Math.random()*.5+'s';fx.appendChild(c);setTimeout(()=>c.remove(),4200);}}
+
+/* ---------- telas ---------- */
+const V={home:$('#v-home'),map:$('#v-map'),game:$('#v-game')};
+function show(v){for(const k in V)V[k].hidden=k!==v;$('#btnMapa').hidden=v!=='game';$('#btnVila').hidden=v!=='home';window.scrollTo({top:0});}
+function rota(){if(window.speechSynthesis)speechSynthesis.cancel();pararJogo();
+  const h=location.hash.replace(/^#/,'').split('/');
+  if(h[0]==='a'&&ATR[+h[1]])abrirJogo(+h[1]);
+  else if(h[0]==='vila')abrirMapa();
+  else {abrirHome();if(h[0]==='educadores')setTimeout(()=>$('#educadores').scrollIntoView({behavior:'smooth'}),50);if(h[0]==='atracoes')setTimeout(()=>$('#trilhas').scrollIntoView({behavior:'smooth'}),50);}
+  totalStars();}
+window.addEventListener('hashchange',rota);
+$('#goHome').onclick=()=>{location.hash='';};
+$('#btnVila').onclick=()=>{location.hash='vila';};
+$('#btnMapa').onclick=()=>{location.hash='vila';};
+$('#btnNivel').onclick=()=>{if(M&&M.abrirAjustes)M.abrirAjustes();};
+document.querySelectorAll('[data-nivel]').forEach(b=>b.onclick=()=>{setNivel(+b.dataset.nivel);falar(+b.dataset.nivel===1?'Pré um: brincadeiras para quatro anos.':'Pré dois: brincadeiras para cinco e seis anos.');});
+
+/* ---------- começo ---------- */
+function abrirHome(){show('home');$('#brandSub').textContent='Coleção Mundo Encantado';document.title='Turminha do Bem-Estar';
+  const L='BEM-ESTAR',cores=['--c1','--c2','--c3','--red','--c4','--c5','--c6','--c2'];
+  $('#tiles').innerHTML=[...L].map((c,i)=>c==='-'?'<span class="tile gap"></span>':`<button type="button" class="tile" style="--tc:var(${cores[i]});animation-delay:${i*.08}s" aria-label="${c}">${c}</button>`).join('');
+  $('#tiles').querySelectorAll('.tile:not(.gap)').forEach(b=>b.onclick=()=>{falar(b.textContent);somPop();b.animate([{transform:'translateY(-14px)'},{transform:'none'}],{duration:350});});
+  const falas={casa:'Esta é a casa da Mimi, em forma de maçã! Lá dentro tem a Vila do Bem-Estar.',lumi:'Oi! Eu sou a fadinha Lumi. Esta é a Turminha do Bem-Estar!',mimi:'Oi! Eu sou a Mimi, a maçã. Eu cuido da Vila do Bem-Estar. Vamos brincar?',gota:'Eu sou a Gotinha! Beber água deixa o corpo fresquinho.',dente:'Eu sou o Dentinho! Mãos e dentes limpinhos espantam os germes.',coruja:'Uuuh! Eu sou a coruja Dorinha. Dormir bem dá energia!',bola:'Eu sou a Quica! Vamos pular, dançar e se mexer!'};
+  $('#pStage').innerHTML=`<div class="m" data-k="lumi" style="width:clamp(80px,10.5vw,140px)">${LUMI}</div>`+['gota','dente'].map(k=>`<div class="m" data-k="${k}">${MI(k)}</div>`).join('')+`<div class="m casa" data-k="casa"><img src="img/casa-maca.webp" alt="A casa encantada em forma de maçã" draggable="false"><span class="bolhas" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div class="m chefe" data-k="mimi">${MI('mimi')}</div>`+['coruja','bola'].map(k=>`<div class="m" data-k="${k}">${MI(k)}</div>`).join('');
+  $('#pStage').querySelectorAll('.m').forEach(m=>m.onclick=()=>{const txt=falas[m.dataset.k];$('#pBal').textContent=txt;falar(txt);bounce(m);});
+  $('#btnComecar').onclick=()=>{location.hash='vila';};
+  $('#metaTrilhas').textContent=`${ATR.length} atrações · ${ATR.length*3} brincadeiras · Pré I e Pré II`;
+  $('#cards').innerHTML=ATR.map((a,i)=>{const s=estrelas(i);const ps=a.fases.map(k=>B[k]);
+    return `<a class="card" href="#a/${i}" style="--tc:${a.cor}"><span class="num">${i+1}</span><div class="art ${'bd-'+a.bd}">${AI(i)}<div class="masc">${MI(a.masc)}</div><span class="qt">3 brincadeiras</span></div>
+    <h3>${fig(a.ic)} ${a.nome}</h3><p>${a.txt} Com ${AMIGOS[a.masc].join(', ')}.</p><div class="row"><div class="cstars">${[0,1,2].map(k=>fig('⭐',k<s?'on':'')).join('')}</div><span class="play">${s?'De novo':'Brincar'} ➜</span></div></a>`;}).join('');
+  // educadores
+  const tabs=$('#tabs');tabs.innerHTML=ATR.map((a,i)=>`<button type="button" role="tab" style="--tc:${a.cor}" aria-selected="${i===0}" data-i="${i}">${i+1}. ${a.nome}</button>`).join('');
+  const ficha=i=>{const a=ATR[i];$('#ficha').innerHTML=a.fases.map((k,j)=>{const p=B[k];return `<div class="fi"><span class="fic">${fig(p.ic)}</span><b>Fase ${j+1}: ${p.t}<span class="cod">${p.bncc}</span></b><p>${p.obj}</p><p class="sala"><b style="font-size:14px">Na sala:</b> ${p.sala}</p><p class="sala"><b style="font-size:14px">Pré I e Pré II:</b> ${NIVTXT[p.tipo]||'No Pré II há mais itens e mais etapas.'}</p></div>`;}).join('')+`<a class="abre" href="#a/${i}">Abrir a atração ${a.nome}</a>`;
+    tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));};
+  tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>ficha(+b.dataset.i));ficha(0);
+  marcaNivel();hydrate();}
+const NIVTXT={escolha:'Pré I com 3 figuras e 3 rodadas. Pré II com 4 figuras e 4 rodadas.',varias:'Pré I procura 2 respostas entre 4 figuras. Pré II procura 3 entre 6.',separar:'Pré I separa 4 figuras. Pré II separa todas.',prato:'Pré I monta o prato com 3 alimentos. Pré II com 5.',sequencia:'Pré I recebe os dois primeiros passos prontos e completa o resto. Pré II ordena tudo.',pares:'Pré I liga 3 pares. Pré II liga 4.',memoria:'Pré I com 8 cartas. Pré II com 12 cartas.',esfregar:'Pré I com menos sujeirinhas. Pré II com mais.',copos:'Pré I conta até 3. Pré II conta até 5.',carneiros:'Pré I conta até 3. Pré II conta até 5.',torneiras:'Pré I fecha 3 torneiras. Pré II fecha 5.',luzes:'Pré I apaga 3 lâmpadas. Pré II apaga 5.',simnao:'Pré I responde 2 perguntas. Pré II responde todas.',respirar:'Pré I faz 2 respirações. Pré II faz 3.',mexer:'Pré I faz 3 movimentos contando até 3. Pré II faz 5 movimentos.',estatua:'Pré I com 2 rodadas. Pré II com 3.',corpo:'Pré I acha 3 partes do corpo. Pré II segue também um comando de duas etapas.',coracao:'No Pré II é preciso correr mais para encher a barra.'};
+
+/* ---------- mapa da Vila ---------- */
+function pontos(n,largo){const P=[];const tot=n+2;
+  if(largo){const W=1000,cols=4,rows=Math.ceil(tot/cols),H=rows*230+30;
+    for(let k=0;k<tot;k++){const r=k/cols|0,c=k%cols;const cc=r%2?cols-1-c:c;P.push([130+cc*247,135+r*230]);}return {W,H,P};}
+  const W=400,H=tot*135+50;for(let k=0;k<tot;k++)P.push([k%2?285:115,85+k*135]);return {W,H,P};}
+function caminho(P){let d=`M${P[0][0]} ${P[0][1]}`;for(let i=1;i<P.length;i++){const [x0,y0]=P[i-1],[x1,y1]=P[i];
+  if(y0===y1)d+=` L${x1} ${y1}`;else{const sx=x0>500||x0===x1&&x0>200?1:-1;const bx=x0+sx*110;d+=` C${bx} ${y0} ${bx} ${y1} ${x1} ${y1}`;}}return d;}
+function abrirMapa(){show('map');$('#brandSub').textContent='Vila do Bem-Estar';document.title='Vila do Bem-Estar · Turminha do Bem-Estar';
+  document.documentElement.style.setProperty('--tc','#E5484D');
+  const f=feitas(),n=ATR.length;const proxima=ATR.findIndex((a,i)=>!estrelas(i));
+  $('#mMasc').innerHTML=MI('mimi');$('#mMasc').setAttribute('aria-label','Mimi');
+  $('#mTit').textContent='Vila do Bem-Estar';
+  const sub=f===n?'Você visitou todas as atrações! Pode brincar de novo.':f?'Muito bem! A próxima atração está piscando.':'Eu sou a Mimi. Toque na primeira atração para começar!';
+  $('#mSub').textContent=sub;$('#mFill').style.width=(f/n*100)+'%';$('#mProg').textContent=`${f} de ${n} atrações`;
+  $('#mOuvir').onclick=()=>falar(sub);$('#mMasc').onclick=()=>{falar('Oi! Eu sou a Mimi, a maçã. Cada atração tem três brincadeiras.');bounce($('#mMasc'));};
+  const largo=matchMedia('(min-width:700px)').matches;const {W,H,P}=pontos(n,largo);const d=caminho(P);
+  let deco='';const dec=['🌼','🌳','🌷','🦋','🍄','🌻','🐞','🌿','🐦','🌳','🌸','🐝'];
+  const fx=largo?[[3,2],[28,3],[55,2],[84,3],[16,32],[44,34],[70,31],[94,33],[10,64],[38,66],[62,64],[86,65],[24,97],[50,97],[76,97]]:[[6,2],[92,7],[50,14],[8,30],[92,40],[50,50],[6,62],[92,72],[50,82],[8,94]];
+  fx.forEach(([x,y],i)=>{deco+=`<span class="mdeco${dec[i%dec.length]==='🦋'||dec[i%dec.length]==='🐦'?' voa':''}" style="left:${x}%;top:${y}%" data-k="${i}">${fig(dec[i%dec.length])}</span>`;});
+  let html=`<svg class="road" viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${d}" fill="none" stroke="#D8A850" stroke-width="64" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#F8DFA0" stroke-width="52" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="14 18" stroke-linecap="round" opacity=".8"/></svg>${deco}`;
+  const pos=i=>`left:${P[i][0]/W*100}%;top:${P[i][1]/H*100}%`;
+  html+=`<div class="stop end casa" style="${pos(0)}"><span class="ring"><img class="simg" src="img/casa-maca.webp" alt="" draggable="false"></span><span class="lab">Casa da Mimi</span></div>`;
+  ATR.forEach((a,i)=>{const s=estrelas(i);const lock=i>0&&!estrelas(i-1)&&!s;const nx=i===proxima;
+    html+=`<a class="stop${lock?' locked':''}${nx?' next':''}" style="--tc:${a.cor};${pos(i+1)}" href="${lock?'#vila':'#a/'+i}" aria-label="${i+1}. ${a.nome}${lock?', fechada':''}" data-lock="${lock?1:''}"><span class="ring">${AI(i,'simg')}<span class="badge">${i+1}</span>${s?`<span class="stars">${Array.from({length:s},()=>fig('⭐')).join('')}</span>`:''}</span><span class="lab">${a.nome}</span></a>`;});
+  html+=`<div class="stop end" style="--tc:#F7A823;${pos(n+1)}"><span class="ring">${fig('🏆')}</span><span class="lab">${f===n?'Parabéns!':'Faltam '+(n-f)}</span></div>`;
+  const wi=proxima<0?n+1:proxima+1;
+  html+=`<div class="walker" style="${pos(Math.max(0,wi-1))}">${MI('mimi')}</div>`;
+  const map=$('#map');map.innerHTML=html;map.style.aspectRatio=W+'/'+H;
+  map.querySelectorAll('.stop[data-lock="1"]').forEach(a=>a.onclick=e=>{e.preventDefault();falar('Essa atração ainda está fechada. Primeiro brinque na que está piscando!');a.animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'none'}],{duration:350});});
+  map.querySelectorAll('.mdeco').forEach(m=>{m.style.pointerEvents='auto';m.style.cursor='pointer';m.onclick=()=>{somPop();m.animate([{transform:'scale(1)'},{transform:'scale(1.5) rotate(-15deg)'},{transform:'scale(1)'}],{duration:500});};});
+  setTimeout(()=>{const w=map.querySelector('.walker');if(w){w.style.left=P[wi][0]/W*100+'%';w.style.top=P[wi][1]/H*100+'%';}},400);
+  const fim=$('#fimTrilha');
+  if(f===n){fim.hidden=false;fim.innerHTML=`<div class="medal">${MEDALHA('#E5484D')}</div><h2>Medalha Amigo do Bem-Estar!</h2><p>Você visitou todas as atrações da Vila do Bem-Estar.</p>`;}else fim.hidden=true;
+  hydrate(V.map);
+  if(!S._vis){S._vis=1;save();setTimeout(()=>falar('Bem-vindo à Vila do Bem-Estar! Eu sou a Mimi. Cada atração tem três brincadeiras.'),500);} }
+function bounce(el){el.classList.remove('feliz');void el.offsetWidth;el.classList.add('feliz');setTimeout(()=>el.classList.remove('feliz'),1200);}
+window.addEventListener('resize',()=>{if(!V.map.hidden){clearTimeout(window._rz);window._rz=setTimeout(abrirMapa,200);}});
+
+/* ---------- motor: cada atração tem 3 fases seguidas ---------- */
+let G=null;
+function pararJogo(){if(G&&G.stop)G.stop.forEach(f=>{try{f()}catch(e){}});G=null;selecionada=null;document.querySelectorAll('.win,.fasebox').forEach(w=>w.remove());}
+function abrirJogo(i){show('game');const a=ATR[i];
+  document.documentElement.style.setProperty('--tc',a.cor);$('#brandSub').textContent=a.nome;
+  $('#gMasc').innerHTML=MI(a.masc);$('#gMasc').setAttribute('aria-label','Pedir ajuda para '+AMIGOS[a.masc][0]);
+  const bd=$('#bd');bd.className='bd bd-'+a.bd;bd.innerHTML=cenario(a.bd);
+  G={a,i,f:0,erros:0,stop:[],last:'',stage:$('#stage'),bd};
+  $('#gBack').onclick=$('#gBack2').onclick=()=>{location.hash='vila';};
+  $('#gOuvir').onclick=()=>falar(G&&G.last);$('#gHelp').onclick=ajuda;$('#gMasc').onclick=ajuda;
+  $('#gNivel').textContent=NIVEL===1?'Pré I':'Pré II';if(M&&M.pre2)NIVEL=M.pre2()?2:1;
+  stars(3);try{M&&M.parei('atracao-'+i,{titulo:a.nome,url:'/bem-estar/#a/'+i});}catch(e){}fase();}
+function fase(){const {a,f}=G;const p=ajustar(B[a.fases[f]]);G.p=p;G.help=null;
+  if(G.stop.length){G.stop.forEach(x=>{try{x()}catch(e){}});G.stop=[];}
+  document.title=p.t+' · '+a.nome;$('#gTit').textContent=a.nome;$('#gFase').innerHTML=a.fases.map((k,j)=>`<i class="${j<f?'on':j===f?'cur':''}">${fig(B[k].ic)}</i>`).join('');$('#gSub').textContent=`Fase ${f+1} de 3 · ${p.t}`;
+  $('#tipTxt').textContent=p.dica;$('#tipCod').textContent='BNCC '+p.bncc+' · '+p.obj;
+  const stage=G.stage;stage.innerHTML='';stage.className='stage kid';fb('');
+  if(G.bd.querySelector('.dark'))G.bd.querySelector('.dark').style.opacity=0;
+  (J[p.tipo]||J.escolha)(p,stage);hydrate(V.game);}
+function ajuda(){if(!G)return;bounce($('#gMasc'));if(G.help){G.help();}else falar(G.last);}
+function diz(txt){if(!G)return;G.last=txt;$('#gTxt').textContent=txt;falar(txt);}
+function fb(txt,ruim){const e=$('#pfb');if(!txt){e.hidden=true;return;}e.hidden=false;e.textContent=txt;e.classList.toggle('no',!!ruim);}
+function stars(n){$('#gStars').innerHTML=[0,1,2].map(k=>fig('⭐',k<n?'on':'')).join('');}
+function nStars(){return G.erros<=2?3:G.erros<=5?2:1;}
+function acerto(msg){somOk();try{M&&M.estrela();}catch(e){}bounce($('#gMasc'));if(msg){fb(msg);falar(msg);}}
+function erro(msg){if(!G)return;G.erros++;somNo();stars(nStars());const m=$('#gMasc');m.classList.remove('triste');void m.offsetWidth;m.classList.add('triste');setTimeout(()=>m.classList.remove('triste'),500);if(msg){fb(msg,true);falar(msg);}}
+function concluir(){if(!G)return;
+  if(G.f<2){const g=G;somFim();confete(30);g.f++;const box=document.createElement('div');box.className='fasebox';box.innerHTML=`<div class="box">${fig(B[g.a.fases[g.f-1]].ic,'big')}<b>Fase ${g.f} completa!</b><span>Agora: ${B[g.a.fases[g.f]].t}</span></div>`;document.body.appendChild(box);falar('Fase completa! Agora: '+B[g.a.fases[g.f]].t);
+    setTimeout(()=>{box.remove();if(G===g)fase();},2600);return;}
+  const {a,i}=G;const s=nStars();S.a[i]=Math.max(estrelas(i),s);save();totalStars();
+  try{M&&M.terminei('atracao-'+i,{titulo:a.nome,url:'/bem-estar/#a/'+i,figurinha:{id:'bem-estar-'+(i+1),img:'/bem-estar/'+ATRIMG[i],emoji:a.ic,nome:a.nome},descoberta:DESC[i]});}catch(e){}
+  somFim();confete();const ult=i===ATR.length-1;
+  const msgs=['Muito bem!','Que legal!','Você conseguiu!','Parabéns!','Arrasou!'];const m=msgs[Math.random()*msgs.length|0];
+  const w=document.createElement('div');w.className='win';w.innerHTML=`<div class="box" role="dialog" aria-label="${m}"><div class="masc feliz">${MI(a.masc)}</div><div class="wimg">${AI(i)}</div><h2>${m}</h2><div class="st">${[0,1,2].map(k=>fig('⭐',k<s?'':'off')).join('')}</div><span class="sticker">${fig(a.ic)} Figurinha: ${a.nome}</span><div class="bts">${ult?`<a class="btn" href="#vila">Ver a Vila ➜</a>`:`<a class="btn" href="#a/${i+1}">Próxima atração ➜</a>`}<button class="btn soft" type="button" data-a="rep">Brincar de novo</button><a class="btn soft" href="#vila">Vila</a></div></div>`;
+  document.body.appendChild(w);w.querySelector('[data-a="rep"]').onclick=()=>{w.remove();abrirJogo(i);};
+  setTimeout(()=>falar(m+(ult?' Você visitou todas as atrações!':' Vamos para a próxima atração?')),300);}
+
+function cenario(k){let h='<span class="foto"></span>';
+  if(k==='limpo')for(let i=0;i<7;i++)h+=`<span class="bolha" style="left:${6+i*13}%;animation-delay:${i*1.1}s;--t:${(7+i%3*1.5)}s"></span>`;
+  if(k==='sono')for(let i=0;i<10;i++)h+=`<span class="star" style="left:${(i*37)%90+4}%;top:${(i*17)%30+4}%;animation-delay:${i%5*.4}s"></span>`;
+  if(k==='agua'||k==='mexer')h+=`<span class="nuvem" style="left:8%;top:6%"></span><span class="nuvem" style="left:62%;top:3%;scale:.7;animation-delay:-6s"></span>`;
+  if(k==='comer')h+=`<span class="folha" style="left:4%;top:8%"></span><span class="folha" style="right:6%;top:14%;animation-delay:-2s"></span>`;
+  return h+'<span class="veu"></span>';}
+
+/* peças */
+function peca(e,cls,label){const b=document.createElement('button');b.type='button';b.className='pc '+(cls||'');b.innerHTML=fig(e)+(label!==false&&nm(e)?`<span class="nm">${label||nm(e)}</span>`:'');b.dataset.e=e;return b;}
+const J={};
+
+/* 1. escolha: toque na figura certa */
+J.escolha=function(p,st){let r=0;
+  function rodada(){const R=p.rodadas[r];st.innerHTML='';
+    if(p.sombra){const f=document.createElement('div');f.className='frame';f.innerHTML=fig(R.ops[R.c],'big sombra');st.appendChild(f);}
+    const o=document.createElement('div');o.className='opts palette';
+    R.ops.forEach((e,k)=>{const b=peca(e,'',false);b.style.animationDelay=k*.08+'s';
+      b.onclick=()=>{if(b.classList.contains('ok'))return;
+        if(k===R.c){b.classList.add('ok');if(p.sombra){const s=st.querySelector('.sombra');s&&s.classList.remove('sombra');}const n=nm(e);
+          acerto(R.ok||('Isso! '+(p.sombra?'É '+art(n)+' '+n+'!':'É '+art(n)+' '+n+'.')));o.style.pointerEvents='none';
+          setTimeout(()=>{r++;fb('');o.style.pointerEvents='';if(r<p.rodadas.length)rodada();else concluir();},1700);}
+        else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro(nm(e)?'Esse é '+art(nm(e))+' '+nm(e)+'. Tente de novo!':'Tente de novo!');}};
+      o.appendChild(b);});
+    st.appendChild(o);hydrate(st);diz(R.q);
+    G.help=()=>{const b=o.children[R.c];b.animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:500,iterations:2});falar(R.q);};}
+  rodada();};
+function art(n){if(!n)return'';const fem=/a$|ã$|uva|água|chave|meia|árvore|torneira|pipa|escova|bala|bola|bicicleta|lâmpada|televisão|cama|lua|estrela|vaca|galinha|abelha|criança|planta|pera|laranja|manga/.test(n)&&!/^(sofá|dia|cacto)$/.test(n);return fem?'a':'o';}
+
+/* 2. várias: escolha todas as certas */
+J.varias=function(p,st){const R=p.rodadas[0];let achou=0;st.innerHTML='';
+  const o=document.createElement('div');o.className='opts palette';
+  R.ops.forEach((e,k)=>{const b=peca(e,'sm');b.style.animationDelay=k*.06+'s';b.onclick=()=>{if(b.classList.contains('ok'))return;
+    if(R.certas.includes(k)){b.classList.add('ok');achou++;somOk();bounce($('#gMasc'));const n=nm(e);fb(`${n[0].toUpperCase()+n.slice(1)}! Falta${R.precisa-achou===1?'':'m'} ${R.precisa-achou}.`);falar(n);
+      if(achou>=R.precisa){o.style.pointerEvents='none';fb('Isso! Você escolheu muito bem!');falar('Isso! Você escolheu muito bem!');setTimeout(concluir,1500);}}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro(R.errou);}};o.appendChild(b);});
+  st.appendChild(o);hydrate(st);diz(R.q);
+  G.help=()=>{const k=R.certas.find(k=>!o.children[k].classList.contains('ok'));if(k!=null)o.children[k].animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:500,iterations:2});falar(R.q);};};
+
+/* arrastar (com toque-toque também) */
+function arrastavel(b,alvos,soltar){let sx,sy,ox,oy,moveu=false,ativo=false;
+  b.addEventListener('pointerdown',e=>{if(b.classList.contains('done'))return;ativo=true;moveu=false;sx=e.clientX;sy=e.clientY;b.setPointerCapture(e.pointerId);});
+  b.addEventListener('pointermove',e=>{if(!ativo)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(!moveu&&Math.hypot(dx,dy)<8)return;moveu=true;b.classList.add('drag');b.style.translate=`${dx}px ${dy}px`;
+    alvos().forEach(a=>a.classList.toggle('hot',dentro(a,e)));});
+  const fim=e=>{if(!ativo)return;ativo=false;b.classList.remove('drag');b.style.translate='';alvos().forEach(a=>a.classList.remove('hot'));
+    if(moveu){const a=alvos().find(a=>dentro(a,e));if(a)soltar(a);}else{selecionar(b);}};
+  b.addEventListener('pointerup',fim);b.addEventListener('pointercancel',()=>{ativo=false;b.classList.remove('drag');b.style.translate='';});}
+function dentro(a,e){const r=a.getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom;}
+let selecionada=null;
+function selecionar(b){if(selecionada)selecionada.classList.remove('sel');selecionada=b===selecionada?null:b;if(selecionada){selecionada.classList.add('sel');falar(nm(b.dataset.e));}}
+
+/* 3. separar em cestos */
+J.separar=function(p,st){st.innerHTML='';selecionada=null;let resta=p.itens.length;
+  const bins=document.createElement('div');bins.className='bins';
+  p.cestos.forEach((c,k)=>{const d=document.createElement('div');d.className='bin';d.style.setProperty('--bc',c.c);d.dataset.k=k;d.innerHTML=`<div class="bh">${fig(c.ic)}<span>${c.n}</span></div><div class="in"></div>`;bins.appendChild(d);});
+  const tray=document.createElement('div');tray.className='tray palette';
+  shuf(p.itens).forEach(([e,k],j)=>{const b=peca(e,'xs');b.dataset.k=k;b.style.animationDelay=j*.05+'s';tray.appendChild(b);
+    arrastavel(b,()=>[...bins.children],a=>pôr(b,a));});
+  bins.querySelectorAll('.bin').forEach(a=>a.onclick=()=>{if(selecionada)pôr(selecionada,a);});
+  function pôr(b,a){selecionada&&selecionada.classList.remove('sel');selecionada=null;const n=nm(b.dataset.e);
+    if(a.dataset.k===b.dataset.k){a.querySelector('.in').insertAdjacentHTML('beforeend',fig(b.dataset.e));b.remove();resta--;acerto(`${cap(n)}: ${p.cestos[+a.dataset.k].n.toLowerCase()}!`);
+      if(!resta){setTimeout(concluir,1200);}}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro(`Hmm, ${art(n)} ${n} vai no outro cesto. Tente de novo!`);}}
+  st.appendChild(bins);st.appendChild(tray);hydrate(st);diz(p.inicio);
+  G.help=()=>{const b=tray.querySelector('.pc');if(!b)return;const c=p.cestos[+b.dataset.k];falar(`${cap(nm(b.dataset.e))} vai no cesto ${c.n}.`);bins.children[b.dataset.k].animate([{transform:'scale(1)'},{transform:'scale(1.06)'},{transform:'scale(1)'}],{duration:500,iterations:2});};};
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+
+/* 4. montar o prato */
+J.prato=function(p,st){st.innerHTML='';selecionada=null;let pos=0;
+  const plate=document.createElement('div');plate.className='bins';plate.innerHTML=`<div class="bin plate"><div class="in"></div></div>`;const alvo=plate.firstChild;
+  const cont=document.createElement('div');cont.className='meter';cont.innerHTML='<i></i>';
+  const tray=document.createElement('div');tray.className='tray palette';
+  shuf(p.itens).forEach((e,j)=>{const b=peca(e,'xs');b.style.animationDelay=j*.04+'s';tray.appendChild(b);arrastavel(b,()=>[alvo],()=>pôr(b));});
+  alvo.onclick=()=>{if(selecionada)pôr(selecionada);};
+  function pôr(b){selecionada&&selecionada.classList.remove('sel');selecionada=null;const e=b.dataset.e;
+    if(p.nao.includes(e)){b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro(p.naoMsg);return;}
+    alvo.querySelector('.in').insertAdjacentHTML('beforeend',fig(e));b.remove();pos++;cont.firstChild.style.width=pos/p.meta*100+'%';
+    acerto(`${cap(nm(e))}! ${pos<p.meta?'Falta'+(p.meta-pos>1?'m ':' ')+(p.meta-pos)+'.':''}`);
+    if(pos>=p.meta){tray.style.pointerEvents='none';setTimeout(()=>{fb('Que prato colorido e gostoso!');falar('Que prato colorido e gostoso!');},900);setTimeout(concluir,2200);}}
+  st.appendChild(plate);st.appendChild(cont);st.appendChild(tray);hydrate(st);diz(p.inicio);
+  G.help=()=>falar('Arraste o arroz, o feijão, a cenoura, o brócolis ou o ovo para o prato.');};
+
+/* 5. sequência */
+J.sequencia=function(p,st){st.innerHTML='';let k=0;
+  const slots=document.createElement('div');slots.className='slots';
+  p.passos.forEach((s,i)=>{const d=document.createElement('div');d.className='slot';d.innerHTML=`<b>${i+1}</b>`;slots.appendChild(d);});
+  const o=document.createElement('div');o.className='opts palette';o.style.marginTop='26px';
+  shuf(p.passos.map((s,i)=>[s,i])).forEach(([[e,txt],i],j)=>{const b=peca(e,'sm',txt);b.style.animationDelay=j*.06+'s';
+    b.onclick=()=>{if(i===k){const sl=slots.children[k];sl.classList.add('fill');sl.innerHTML=`<b>${k+1}</b>${fig(e)}<span class="t">${txt}</span>`;b.classList.add('done');k++;acerto(`${k}. ${txt}!`);
+      if(k===p.passos.length){setTimeout(()=>{falar('Isso! '+p.passos.map(s=>s[1]).join(', ')+'.');fb('Você acertou toda a ordem!');},900);setTimeout(concluir,3200);}}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro(`Ainda não. O que vem ${k===0?'primeiro':'depois de '+p.passos[k-1][1].toLowerCase()}?`);}};o.appendChild(b);});
+  st.appendChild(slots);st.appendChild(o);
+  if(p.pre){for(;k<p.pre;k++){const [e,txt]=p.passos[k];const sl=slots.children[k];sl.classList.add('fill','pre');sl.innerHTML=`<b>${k+1}</b>${fig(e)}<span class="t">${txt}</span>`;[...o.children].find(b=>b.querySelector('.nm').textContent===txt).remove();}}
+  hydrate(st);diz(p.pre?`Os ${p.pre} primeiros passos já estão prontos: ${p.passos.slice(0,p.pre).map(x=>x[1].toLowerCase()).join(' e ')}. O que vem depois?`:p.inicio);
+  G.help=()=>{const alvo=[...o.children].find(b=>b.querySelector('.nm').textContent===p.passos[k][1]);falar('Agora é '+p.passos[k][1].toLowerCase()+'.');alvo&&alvo.animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:500,iterations:2});};};
+
+/* 6. pares: toque num e depois no outro */
+J.pares=function(p,st){st.innerHTML='';let sel=null,feitos=0;const cores=['#EE4F7B','#2490D6','#8752C8','#F7A823'];
+  const g=document.createElement('div');g.className='pares';
+  const esq=shuf(p.pares.map((x,i)=>[x[0],i])),dir=shuf(p.pares.map((x,i)=>[x[1],i]));
+  g.style.gridTemplateColumns=`repeat(${esq.length},auto)`;
+  esq.forEach(([e,i])=>{const a=peca(e,'xs');a.dataset.i=i;a.dataset.l='a';g.appendChild(a);});
+  dir.forEach(([e,i])=>{const b=peca(e,'xs');b.dataset.i=i;b.dataset.l='b';g.appendChild(b);});
+  g.querySelectorAll('.pc').forEach(b=>b.onclick=()=>{if(b.classList.contains('matched'))return;
+    if(!sel||sel.dataset.l===b.dataset.l){sel&&sel.classList.remove('sel');sel=b;b.classList.add('sel');falar(nm(b.dataset.e));return;}
+    if(sel.dataset.i===b.dataset.i){const c=cores[feitos%4];[sel,b].forEach(x=>{x.classList.remove('sel');x.classList.add('matched');x.style.setProperty('--pc',c);x.insertAdjacentHTML('beforeend',`<span class="tag" style="background:${c}">${feitos+1}</span>`);});
+      const A=sel.dataset.l==='a'?sel:b,B=A===sel?b:sel;feitos++;acerto(`${cap(nm(A.dataset.e))} e ${nm(B.dataset.e)}!`);sel=null;
+      if(feitos===p.pares.length)setTimeout(concluir,1500);}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro('Esses dois não combinam. Tente outro!');sel.classList.remove('sel');sel=null;}});
+  st.appendChild(g);hydrate(st);diz(p.inicio);
+  G.help=()=>{const a=[...g.querySelectorAll('.pc[data-l="a"]:not(.matched)')][0];if(!a)return;const b=g.querySelector(`.pc[data-l="b"][data-i="${a.dataset.i}"]`);falar(`${cap(nm(a.dataset.e))} combina com ${nm(b.dataset.e)}.`);[a,b].forEach(x=>x.animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:500,iterations:2}));};};
+
+/* 7. memória */
+J.memoria=function(p,st){st.innerHTML='';let up=[],got=0,trava=false;
+  const g=document.createElement('div');g.className='memo';if(p.cartas.length>4&&matchMedia('(min-width:700px)').matches)g.style.gridTemplateColumns='repeat(6,clamp(70px,10vw,112px))';
+  shuf([...p.cartas,...p.cartas]).forEach(e=>{const c=document.createElement('button');c.type='button';c.className='mc';c.dataset.e=e;c.setAttribute('aria-label','carta');c.innerHTML=`<span class="in"><span class="f">?</span><span class="b">${fig(e)}</span></span>`;
+    c.onclick=()=>{if(trava||c.classList.contains('up')||c.classList.contains('got'))return;c.classList.add('up');somPop();falar(nm(e));up.push(c);
+      if(up.length===2){trava=true;const [a,b]=up;if(a.dataset.e===b.dataset.e){setTimeout(()=>{a.classList.add('got');b.classList.add('got');got++;acerto('Achou! '+cap(nm(e))+'!');up=[];trava=false;if(got===p.cartas.length)setTimeout(concluir,1200);},500);}
+        else{setTimeout(()=>{a.classList.remove('up');b.classList.remove('up');up=[];trava=false;G.erros+= .34;stars(nStars());},1100);}}};g.appendChild(c);});
+  st.appendChild(g);hydrate(st);diz(p.inicio);G.help=()=>falar('Vire duas cartas. Se forem iguais, ficam abertas. Tente lembrar onde estava cada figura!');};
+
+/* 8. esfregar (mãos e dentes) */
+const SV_MAOS=`<svg viewBox="0 0 400 300" aria-hidden="true">
+<g stroke="#C98A63" stroke-width="3" stroke-linejoin="round" fill="#FFD3B0">
+<path d="M70 290 L80 200 Q60 170 54 120 Q50 100 66 98 Q80 98 84 120 L92 150 L86 70 Q84 50 100 50 Q116 50 116 70 L120 140 L124 50 Q126 32 142 34 Q156 36 156 54 L154 140 L164 66 Q168 50 182 52 Q196 56 192 74 L180 160 Q176 210 160 240 L150 290 Z"/>
+<path d="M330 290 L320 200 Q340 170 346 120 Q350 100 334 98 Q320 98 316 120 L308 150 L314 70 Q316 50 300 50 Q284 50 284 70 L280 140 L276 50 Q274 32 258 34 Q244 36 244 54 L246 140 L236 66 Q232 50 218 52 Q204 56 208 74 L220 160 Q224 210 240 240 L250 290 Z"/></g>
+<g fill="#FFE7D6" opacity=".9"><ellipse cx="100" cy="58" rx="7" ry="5"/><ellipse cx="141" cy="42" rx="7" ry="5"/><ellipse cx="180" cy="60" rx="6" ry="4.5"/><ellipse cx="300" cy="58" rx="7" ry="5"/><ellipse cx="259" cy="42" rx="7" ry="5"/><ellipse cx="220" cy="60" rx="6" ry="4.5"/></g>
+<path d="M60 286h112M228 286h112" stroke="#8752C8" stroke-width="14" stroke-linecap="round"/></svg>`;
+const SV_DENTES=`<svg viewBox="0 0 400 300" aria-hidden="true">
+<ellipse cx="200" cy="150" rx="190" ry="135" fill="#E5484D" stroke="#B8315A" stroke-width="5"/>
+<ellipse cx="200" cy="152" rx="160" ry="108" fill="#5A1530"/>
+<path d="M60 112 Q200 40 340 112 L340 128 Q200 76 60 128z" fill="#FF8FAB"/><path d="M60 192 Q200 264 340 192 L340 176 Q200 228 60 176z" fill="#FF8FAB"/>
+<ellipse cx="200" cy="196" rx="70" ry="30" fill="#EE4F7B"/><path d="M200 176v30" stroke="#C2185B" stroke-width="3"/>
+<g fill="#fff" stroke="#BFD7E8" stroke-width="2.5">
+<rect x="78" y="96" width="38" height="44" rx="12" transform="rotate(-14 97 118)"/><rect x="120" y="80" width="38" height="50" rx="12" transform="rotate(-7 139 105)"/><rect x="162" y="72" width="36" height="56" rx="12"/><rect x="202" y="72" width="36" height="56" rx="12"/><rect x="242" y="80" width="38" height="50" rx="12" transform="rotate(7 261 105)"/><rect x="284" y="96" width="38" height="44" rx="12" transform="rotate(14 303 118)"/>
+<rect x="84" y="164" width="38" height="40" rx="12" transform="rotate(14 103 184)"/><rect x="126" y="174" width="36" height="44" rx="12" transform="rotate(7 144 196)"/><rect x="166" y="178" width="32" height="44" rx="12"/><rect x="202" y="178" width="32" height="44" rx="12"/><rect x="238" y="174" width="36" height="44" rx="12" transform="rotate(-7 256 196)"/><rect x="278" y="164" width="38" height="40" rx="12" transform="rotate(-14 297 184)"/></g></svg>`;
+J.esfregar=function(p,st){st.innerHTML='';const maos=p.cena==='maos';
+  const box=document.createElement('div');box.className='scrub';box.innerHTML=`<div class="base">${maos?SV_MAOS:SV_DENTES}</div><div class="tool">${fig(maos?'🧼':'🪥')}</div>`;
+  const spots=maos?[[24,30],[34,18],[45,24],[28,58],[40,70],[76,30],[66,18],[55,24],[72,58],[60,70]]:[[24,38],[35,32],[45,30],[55,30],[65,32],[76,38],[26,61],[37,66],[47,68],[57,68],[67,66],[74,61]];
+  const cores=['#8BD34A','#B4E05A','#7CC6A0','#C6D84A'];
+  const gs=spots.filter((x,i)=>!p.poucos||i%2===0).map(([x,y],i)=>{const g=document.createElement('div');g.className='germ';g.style.left=x+'%';g.style.top=y+'%';g.innerHTML=maos?GERME(cores[i%4]):`<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="#D8B45A" opacity=".85"/><circle cx="14" cy="16" r="4" fill="#C49A3A"/><circle cx="25" cy="24" r="3" fill="#B8862E"/>${i%3===0?'<circle cx="16" cy="19" r="2.6" fill="#1F2A44"/><circle cx="24" cy="19" r="2.6" fill="#1F2A44"/><path d="M15 26q5 4 10 0" stroke="#1F2A44" stroke-width="2" fill="none"/>':''}</svg>`;g._v=maos?14:10;box.appendChild(g);return g;});
+  const met=document.createElement('div');met.className='meter';met.innerHTML='<i></i>';
+  const tool=box.querySelector('.tool');let limpos=0,ativo=false,last=0;
+  const mover=e=>{const r=box.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;tool.style.left=x+'px';tool.style.top=y+'px';
+    if(!ativo&&e.pointerType!=='mouse')return;
+    const now=performance.now();if(now-last>70){last=now;const bb=document.createElement('i');bb.className='bub';bb.style.left=(x-9+Math.random()*30-15)+'px';bb.style.top=(y-9+Math.random()*20-10)+'px';box.appendChild(bb);setTimeout(()=>bb.remove(),1000);}
+    gs.forEach(g=>{if(g._v<=0)return;const gr=g.getBoundingClientRect();const cx=gr.left+gr.width/2-r.left,cy=gr.top+gr.height/2-r.top;if(Math.hypot(cx-x,cy-y)<Math.max(36,gr.width*.9)){g._v--;g.style.opacity=Math.max(.15,g._v/(maos?14:10));g.style.scale=.6+.4*g._v/(maos?14:10);
+      if(g._v<=0){g.style.opacity=0;limpos++;somPop();met.firstChild.style.width=limpos/gs.length*100+'%';
+        if(limpos===gs.length){ativo=false;acerto(maos?'Mãos limpinhas! Os germes foram embora!':'Dentes brilhando! Que sorriso lindo!');box.style.pointerEvents='none';setTimeout(concluir,1600);}
+        else if(limpos===Math.ceil(gs.length/2))fb('Metade! Continue esfregando!');}}});};
+  box.addEventListener('pointerdown',e=>{ativo=true;box.setPointerCapture(e.pointerId);mover(e);});
+  box.addEventListener('pointermove',mover);box.addEventListener('pointerup',()=>{ativo=false;});
+  st.appendChild(box);st.appendChild(met);hydrate(st);tool.style.left='50%';tool.style.top='50%';diz(p.inicio);
+  G.help=()=>falar(maos?'Passe o dedo por cima das mãos, esfregando onde estão os germes verdinhos.':'Passe o dedo nos dentes, esfregando as manchinhas até sumirem.');};
+
+/* 9. copos d'água */
+const COPO=`<svg viewBox="0 0 60 80" aria-hidden="true"><defs><clipPath id="cpc"><path d="M8 6h44l-6 70H14z"/></clipPath></defs><g clip-path="url(#cpc)"><rect class="wl" x="0" y="16" width="60" height="64" fill="#4DB0EC"/><rect class="wl" x="0" y="16" width="60" height="6" fill="#9FDBFF"/></g><path d="M8 6h44l-6 70H14z" fill="rgba(255,255,255,.35)" stroke="#1B2A5E" stroke-width="2.6" stroke-linejoin="round"/><path d="M16 14l4 54" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/></svg>`;
+J.copos=function(p,st){st.innerHTML='';let n=0;const sc=document.createElement('div');sc.className='scene';
+  const jar=document.createElement('div');jar.className='jarra';jar.innerHTML=fig('🫗');
+  const num=document.createElement('div');num.className='cnum';num.textContent='0';
+  const cups=[];for(let i=0;i<p.n;i++){const c=document.createElement('button');c.type='button';c.className='cup';c.setAttribute('aria-label','copo '+(i+1));c.innerHTML=COPO+`<span class="n">${i+1}</span>`;
+    c.onclick=()=>{if(c.classList.contains('full'))return;if(cups.indexOf(c)!==n){const prox=cups[n];prox.animate([{transform:'translateY(0)'},{transform:'translateY(-12px)'},{transform:'none'}],{duration:400});}
+      const alvo=cups[n];alvo.classList.add('full');n++;num.textContent=n;jar.classList.add('pour');setTimeout(()=>jar.classList.remove('pour'),500);tom([[400+n*80,.25,0]],'sine');falar(['um','dois','três','quatro','cinco','seis'][n-1]);
+      if(n===p.n){setTimeout(()=>acerto(`${p.n} copos de água! A água deixa o corpo fresquinho.`),800);setTimeout(concluir,2600);}};
+    cups.push(c);sc.appendChild(c);}
+  st.appendChild(jar);st.appendChild(sc);st.appendChild(num);hydrate(st);diz(p.inicio);G.help=()=>falar('Toque em um copo de cada vez, e vamos contando.');};
+
+/* 10. torneiras */
+J.torneiras=function(p,st){st.innerHTML='';let n=0;const sc=document.createElement('div');sc.className='scene';
+  for(let i=0;i<p.n;i++){const t=document.createElement('button');t.type='button';t.className='tap';t.innerHTML=`<span class="ic">${fig('🚰')}</span><span class="drop" style="animation-delay:${i*.25}s"></span><span class="st">Pingando</span>`;
+    t.onclick=()=>{if(t.classList.contains('off'))return;t.classList.add('off');t.querySelector('.st').textContent='Fechada';n++;somOk();falar(['uma','duas','três','quatro','cinco','seis'][n-1]);
+      if(n===p.n){setTimeout(()=>acerto('Todas fechadas! Você economizou água.'),700);setTimeout(concluir,2400);}};sc.appendChild(t);}
+  st.appendChild(sc);hydrate(st);diz(p.inicio);G.help=()=>falar('Toque em cada torneira que está pingando.');};
+
+/* 11. luzes */
+J.luzes=function(p,st){st.innerHTML='';let n=0;const sc=document.createElement('div');sc.className='scene';const dark=G.bd.querySelector('.dark');
+  for(let i=0;i<p.n;i++){const l=document.createElement('button');l.type='button';l.className='lamp';l.innerHTML=`<span class="glow"></span>${fig('💡')}<span class="st">Acesa</span>`;
+    l.onclick=()=>{if(l.classList.contains('off'))return;l.classList.add('off');l.querySelector('.st').textContent='Apagada';n++;tom([[500-n*60,.2,0]],'sine');dark.style.opacity=n/p.n*.55;
+      if(n===p.n){setTimeout(()=>acerto('Boa noite! Agora o quarto está escurinho para dormir.'),600);setTimeout(concluir,2600);}};sc.appendChild(l);}
+  st.appendChild(sc);hydrate(st);diz(p.inicio);G.help=()=>falar('Toque nas lâmpadas acesas para apagar.');};
+
+/* 12. carneirinhos */
+J.carneiros=function(p,st){st.innerHTML='';let n=0;const pa=document.createElement('div');pa.className='pasto';
+  pa.innerHTML=`<svg class="cerca" viewBox="0 0 150 90" aria-hidden="true"><g fill="#F2D6A6" stroke="#8A5A2B" stroke-width="3"><rect x="10" y="10" width="16" height="80" rx="4"/><rect x="67" y="10" width="16" height="80" rx="4"/><rect x="124" y="10" width="16" height="80" rx="4"/><rect x="4" y="28" width="142" height="12" rx="4"/><rect x="4" y="58" width="142" height="12" rx="4"/></g></svg><div class="cnum" style="position:absolute;top:0;left:50%;translate:-50% 0">0</div>`;
+  const ov=document.createElement('button');ov.type='button';ov.className='sheep';ov.innerHTML=fig('🐑');ov.setAttribute('aria-label','carneirinho');pa.appendChild(ov);
+  let busy=false;ov.onclick=()=>{if(busy)return;busy=true;ov.classList.add('jump');ov.style.left='72%';setTimeout(()=>{n++;pa.querySelector('.cnum').textContent=n;falar(['um','dois','três','quatro','cinco'][n-1]);tom([[300+n*70,.3,0]],'triangle');},500);
+    setTimeout(()=>{ov.classList.remove('jump');if(n<p.n){ov.style.transition='none';ov.style.left='6%';void ov.offsetWidth;ov.style.transition='';busy=false;}else{acerto('Cinco carneirinhos! Ahhh... que soninho!');setTimeout(concluir,2000);}},1050);};
+  st.appendChild(pa);hydrate(st);diz(p.inicio);G.help=()=>falar('Toque no carneirinho para ele pular.');};
+
+/* 13. sim ou não */
+J.simnao=function(p,st){let r=0;
+  function rodada(){const R=p.rodadas[r];st.innerHTML='';
+    const q=document.createElement('div');q.className='qcard';q.innerHTML=`<div class="figs">${R.figs.map(e=>fig(e)).join('')}</div><p>${R.q}</p>`;
+    const sn=document.createElement('div');sn.className='simnao';sn.innerHTML=`<button type="button" class="sn s" data-v="1">${fig('👍')}<span>SIM</span></button><button type="button" class="sn n" data-v="0">${fig('👎')}<span>NÃO</span></button>`;
+    sn.querySelectorAll('.sn').forEach(b=>b.onclick=()=>{if((b.dataset.v==='1')===R.r){sn.style.pointerEvents='none';acerto(R.exp);setTimeout(()=>{r++;fb('');if(r<p.rodadas.length)rodada();else concluir();},2600);}
+      else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');erro('Pense de novo... '+R.q);}});
+    st.appendChild(q);st.appendChild(sn);hydrate(st);diz(R.q);G.help=()=>falar(R.q+' Toque em sim ou em não.');}
+  rodada();};
+
+/* 14. respirar */
+const BALAO=`<svg viewBox="0 0 120 170" aria-hidden="true"><path d="M60 128q-6 14 4 22q8 8 0 18" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M60 6C28 6 10 34 10 62C10 96 36 122 60 126C84 122 110 96 110 62C110 34 92 6 60 6z" fill="#A576E0" stroke="#5B2F96" stroke-width="3"/><path d="M54 126h12l-6 8z" fill="#5B2F96"/><path d="M30 40q8-18 26-22" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55" fill="none"/>${FACE(60,66,1.05,'#FFB3C6')}</svg>`;
+J.respirar=function(p,st){st.innerHTML='';let c=0,t0=0,cheio=false;
+  const bal=document.createElement('div');bal.className='balloon';bal.innerHTML=BALAO;
+  const dots=document.createElement('div');dots.className='dots';dots.innerHTML='<i></i>'.repeat(p.ciclos);
+  const h=document.createElement('button');h.type='button';h.className='hold';h.innerHTML=`<span>${fig('🌸')} Segure: puxe o ar</span>`;
+  let timer=null;
+  h.addEventListener('pointerdown',e=>{e.preventDefault();h.setPointerCapture(e.pointerId);h.classList.add('on');t0=performance.now();bal.classList.add('big');h.innerHTML=`<span>${fig('👃')} Puxe o ar... 1, 2, 3</span>`;hydrate(h);falar('Puxe o ar pelo nariz... um, dois, três.');
+    timer=setTimeout(()=>{cheio=true;h.innerHTML=`<span>${fig('🕯️')} Agora solte!</span>`;hydrate(h);},2600);});
+  const solta=()=>{if(!h.classList.contains('on'))return;h.classList.remove('on');clearTimeout(timer);
+    if(cheio){cheio=false;bal.classList.remove('big');falar('Assopre devagar, como se fosse apagar uma vela.');tom([[440,.8,0]],'sine');
+      dots.children[c].classList.add('on');c++;h.style.pointerEvents='none';
+      setTimeout(()=>{h.style.pointerEvents='';h.innerHTML=`<span>${fig('🌸')} Segure: puxe o ar</span>`;hydrate(h);
+        if(c>=p.ciclos){h.remove();acerto('Que calma! Seu corpo está tranquilo, pronto para descansar.');setTimeout(concluir,2400);}else falar('De novo! Segure o botão.');},3000);}
+    else{bal.classList.remove('big');h.innerHTML=`<span>${fig('🌸')} Segure mais um pouquinho</span>`;hydrate(h);falar('Segure mais um pouquinho, até o balão encher.');}};
+  h.addEventListener('pointerup',solta);h.addEventListener('pointercancel',solta);h.addEventListener('contextmenu',e=>e.preventDefault());
+  st.appendChild(bal);st.appendChild(dots);st.appendChild(h);hydrate(st);diz(p.inicio);G.help=()=>falar('Aperte e segure o botão roxo enquanto puxa o ar. Depois solte o botão e assopre.');};
+
+/* 15. mexer: siga a Quica */
+J.mexer=function(p,st){let a=0;
+  function rodada(){const [e,txt,n,an]=p.acoes[a];st.innerHTML='';
+    const c=document.createElement('div');c.className='acao';c.innerHTML=`${fig(e,'big anim-'+an)}<span class="t">${txt}</span><div class="cont">${Array.from({length:n},(_,i)=>`<i>${i+1}</i>`).join('')}</div>`;
+    const ok=document.createElement('button');ok.type='button';ok.className='btn';ok.innerHTML='Fiz! ✔';ok.hidden=true;
+    st.appendChild(c);st.appendChild(ok);hydrate(st);diz(txt);
+    let k=0;const ts=[];const conta=()=>{if(!G)return;const is=c.querySelectorAll('.cont i');if(k<n){is[k].classList.add('on');falar(['um','dois','três','quatro','cinco'][k]);tom([[500+k*90,.2,0]],'triangle');k++;ts.push(setTimeout(conta,1300));}else{ok.hidden=false;}};
+    ts.push(setTimeout(conta,2200));G.stop.push(()=>ts.forEach(clearTimeout));
+    ok.onclick=()=>{acerto(['Muito bem!','Isso aí!','Que energia!','Uau!','Demais!'][a%5]);a++;setTimeout(()=>{fb('');if(a<p.acoes.length)rodada();else concluir();},1200);};
+    G.help=()=>falar(txt+' Faça junto comigo e conte em voz alta.');}
+  rodada();};
+
+/* 16. estátua */
+J.estatua=function(p,st){let r=0,tocando=false,loop=null,fimT=null;st.innerHTML='';
+  const d=document.createElement('div');d.className='dancer';d.innerHTML=MASC.bola;
+  const notes=document.createElement('div');notes.className='notes';
+  const btn=document.createElement('button');btn.type='button';btn.className='btn red';btn.innerHTML='Virei estátua!';
+  const dots=document.createElement('div');dots.className='dots';dots.innerHTML='<i></i>'.repeat(p.rodadas);
+  const mel=[523,587,659,523,659,698,784,659,587,523,494,523];
+  function musica(){if(!som)return;let i=0;loop=setInterval(()=>{tom([[mel[i%mel.length],.22,0]],'square');i++;},260);}
+  function comeca(){tocando=true;d.classList.add('dance');notes.innerHTML=fig('🎵')+fig('🎶')+fig('🎵');diz('Dance! Dance! A música está tocando!');musica();
+    fimT=setTimeout(()=>{tocando=false;clearInterval(loop);d.classList.remove('dance');notes.innerHTML='';diz('ESTÁTUA! Fique paradinho e toque no botão.');},4000+Math.random()*3500);}
+  btn.onclick=()=>{if(tocando){erro('A música ainda está tocando! Continue dançando.');return;}
+    dots.children[r].classList.add('on');r++;acerto('Que estátua bonita!');
+    if(r<p.rodadas)setTimeout(comeca,1800);else{btn.remove();setTimeout(concluir,1500);}};
+  st.appendChild(notes);st.appendChild(d);st.appendChild(dots);st.appendChild(btn);hydrate(st);
+  G.stop.push(()=>{clearInterval(loop);clearTimeout(fimT);});
+  diz(p.inicio);setTimeout(()=>{if(G&&G.p===p)comeca();},2600);
+  G.help=()=>falar('Enquanto a música toca, dance. Quando a música parar, fique parado como estátua e toque no botão vermelho.');};
+
+/* 17. partes do corpo */
+const CRIANCA=`<svg class="kidbody" viewBox="0 0 200 320" aria-label="desenho de uma criança">
+<g data-p="pes"><path d="M58 300q0-16 22-16h12v18H64q-6 0-6-2z" fill="#EE4F7B" stroke="#1B2A5E" stroke-width="2.4"/><path d="M142 300q0-16-22-16h-12v18h28q6 0 6-2z" fill="#EE4F7B" stroke="#1B2A5E" stroke-width="2.4"/><path d="M64 296h28M108 296h28" stroke="#fff" stroke-width="3"/></g>
+<g data-p="pernas"><rect x="74" y="210" width="20" height="78" rx="8" fill="#FFD3B0" stroke="#C98A63" stroke-width="2"/><rect x="106" y="210" width="20" height="78" rx="8" fill="#FFD3B0" stroke="#C98A63" stroke-width="2"/></g>
+<g data-p="joelhos"><ellipse cx="84" cy="252" rx="13" ry="10" fill="#FFBF94" stroke="#C98A63" stroke-width="2"/><ellipse cx="116" cy="252" rx="13" ry="10" fill="#FFBF94" stroke="#C98A63" stroke-width="2"/></g>
+<path d="M66 196h68l4 30H62z" fill="#2490D6" stroke="#1B2A5E" stroke-width="2.4"/>
+<g data-p="bracos"><path d="M62 130q-24 18-30 56" stroke="#FFD3B0" stroke-width="18" stroke-linecap="round" fill="none"/><path d="M138 130q24 18 30 56" stroke="#FFD3B0" stroke-width="18" stroke-linecap="round" fill="none"/></g>
+<g data-p="barriga"><path d="M62 124q38-12 76 0l-2 76H64z" fill="#F7A823" stroke="#1B2A5E" stroke-width="2.4"/><path d="M80 150q20 10 40 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/><circle cx="100" cy="176" r="3" fill="#B86A00"/></g>
+<g data-p="maos"><circle cx="31" cy="196" r="13" fill="#FFD3B0" stroke="#C98A63" stroke-width="2.4"/><circle cx="169" cy="196" r="13" fill="#FFD3B0" stroke="#C98A63" stroke-width="2.4"/></g>
+<g data-p="cabeca"><rect x="88" y="100" width="24" height="20" fill="#FFD3B0"/><circle cx="100" cy="66" r="44" fill="#FFD3B0" stroke="#C98A63" stroke-width="2.4"/><path d="M56 64Q54 18 100 20Q146 18 144 64Q130 40 100 42Q70 40 56 64z" fill="#6B3E1E"/><circle cx="56" cy="70" r="8" fill="#FFD3B0" stroke="#C98A63" stroke-width="2"/><circle cx="144" cy="70" r="8" fill="#FFD3B0" stroke="#C98A63" stroke-width="2"/>
+<ellipse cx="76" cy="88" rx="7" ry="4.5" fill="#FF8FAB" opacity=".7"/><ellipse cx="124" cy="88" rx="7" ry="4.5" fill="#FF8FAB" opacity=".7"/><path d="M90 92q10 9 20 0" stroke="#C2185B" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<g data-p="olhos"><ellipse cx="84" cy="70" rx="10" ry="11" fill="#fff" stroke="#1B2A5E" stroke-width="2"/><ellipse cx="116" cy="70" rx="10" ry="11" fill="#fff" stroke="#1B2A5E" stroke-width="2"/><circle cx="85" cy="72" r="5.4" fill="#1F2A44"/><circle cx="117" cy="72" r="5.4" fill="#1F2A44"/><circle cx="87" cy="70" r="1.8" fill="#fff"/><circle cx="119" cy="70" r="1.8" fill="#fff"/></g></svg>`;
+J.corpo=function(p,st){let r=0,sub=0;st.innerHTML=CRIANCA;const svg=st.querySelector('svg');
+  const NP={cabeca:'a cabeça',olhos:'os olhos',maos:'as mãos',pes:'os pés',barriga:'a barriga',joelhos:'os joelhos',pernas:'as pernas',bracos:'os braços'};
+  const SEU={olhos:'nos seus olhos',maos:'nas suas mãos',barriga:'na sua barriga',joelhos:'nos seus joelhos',pes:'nos seus pés',cabeca:'na sua cabeça'};
+  const alvos=()=>p.rodadas[r][0].split('+');
+  svg.querySelectorAll('[data-p]').forEach(g=>g.addEventListener('click',e=>{e.stopPropagation();if(!p.rodadas[r])return;const al=alvos(),alvo=al[sub];
+    if(g.dataset.p===alvo){g.classList.remove('hit');void g.getBBox();g.classList.add('hit');sub++;
+      if(sub<al.length){somOk();fb('Isso! Agora o próximo.');falar(cap(NP[alvo].split(' ')[1])+'! E agora?');return;}
+      sub=0;r++;acerto(al.length>1?'Muito bem! Você fez os dois comandos!':`Isso! ${cap(NP[alvo])}! Agora toque ${SEU[alvo]} também.`);
+      if(r<p.rodadas.length)setTimeout(()=>{fb('');diz(p.rodadas[r][1]);},2600);else setTimeout(concluir,2400);}
+    else{g.classList.remove('miss');void g.getBBox();g.classList.add('miss');sub=0;erro(`Aqui são ${NP[g.dataset.p]}.`.replace(/são (a )/,'é $1')+' '+p.rodadas[r][1]);}}));
+  diz(p.rodadas[0][1]);G.help=()=>{const g=svg.querySelector(`[data-p="${alvos()[sub]}"]`);g.classList.remove('hit');void g.getBBox();g.classList.add('hit');falar(p.rodadas[r][1]);};};
+
+/* 18. coração */
+const CORACAO=`<svg viewBox="0 0 120 110" aria-hidden="true"><path d="M60 104C24 78 6 58 6 34C6 16 20 4 36 4C46 4 55 10 60 18C65 10 74 4 84 4C100 4 114 16 114 34C114 58 96 78 60 104z" fill="#E5484D" stroke="#9E1F2C" stroke-width="3"/><path d="M22 30q2-14 16-16" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55" fill="none"/>${FACE(60,44,1,'#FFB3C6')}</svg>`;
+J.coracao=function(p,st){st.innerHTML='';let v=0,fase=1,tick=null;
+  const h=document.createElement('div');h.className='heart';h.innerHTML=CORACAO;h.style.setProperty('--bt','1.2s');
+  const met=document.createElement('div');met.className='meter';met.innerHTML='<i></i>';
+  const run=document.createElement('button');run.type='button';run.className='runbtn';run.innerHTML=fig('👟');run.setAttribute('aria-label','correr');
+  run.onclick=()=>{if(fase!==1)return;v=Math.min(100,v+(p.passo||7));somPop();upd();if(v>=100){fase=2;run.remove();acerto('Ufa! Sentiu? Quando a gente corre, o coração bate bem rápido!');
+      setTimeout(()=>{diz('Agora descanse. Respire devagar e veja o coração se acalmar.');fase=3;},3000);}};
+  function upd(){met.firstChild.style.width=v+'%';h.style.setProperty('--bt',(1.2-v/100*.85).toFixed(2)+'s');}
+  tick=setInterval(()=>{if(fase===1&&v>0){v=Math.max(0,v-1.5);upd();}if(fase===3){v=Math.max(0,v-4);upd();if(v<=0){fase=4;clearInterval(tick);acerto('Coração calminho de novo! Exercício e descanso fazem bem ao corpo.');setTimeout(concluir,2400);}}},250);
+  G.stop.push(()=>clearInterval(tick));
+  st.appendChild(h);st.appendChild(met);st.appendChild(run);hydrate(st);diz(p.inicio);G.help=()=>falar('Toque no tênis bem rápido, muitas vezes, até a barra encher.');};
+
+/* ---------- começar ---------- */
+setSom();hydrate();rota();
+window.__bemestar={irFase:n=>{if(G){G.f=n;fase();}},get p(){return G&&G.p},get f(){return G&&G.f}}; /* atalho para testes */
+})();
+</script>
+</body>
+</html>
