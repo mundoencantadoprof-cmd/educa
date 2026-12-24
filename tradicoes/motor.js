@@ -209,8 +209,9 @@ J.memoria=async(palco,cfg,api)=>{
 /* Cada um na sua sombra: arraste a figura até a sombra igual */
 J.sombra=async(palco,cfg,api)=>{
   const itens=cfg.itens;let feitos=0,erros=0;
-  const cima=el('div',{class:'grade',style:`grid-template-columns:repeat(${itens.length},clamp(76px,19vw,170px))`});
-  const baixo=el('div',{class:'grade',style:`grid-template-columns:repeat(${itens.length},clamp(76px,19vw,170px));margin-top:26px`});
+  const cols=matchMedia('(max-width:600px)').matches?Math.min(3,itens.length):itens.length;
+  const cima=el('div',{class:'grade',style:`grid-template-columns:repeat(${cols},minmax(0,170px));width:100%`});
+  const baixo=el('div',{class:'grade',style:`grid-template-columns:repeat(${cols},minmax(0,170px));width:100%;margin-top:26px`});
   const alvos=embaralhar(itens).map(([n])=>{const a=el('div',{class:'alvo','data-n':n,'aria-label':'Sombra'},fig(n,'silhueta'));cima.append(a);return a});
   const soltar=async(it,a)=>{
     if(a.classList.contains('cheio'))return;
