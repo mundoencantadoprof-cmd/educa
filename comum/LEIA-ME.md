@@ -23,13 +23,15 @@ Mundo.parei('pescaria', { titulo: 'Pescaria Encantada' });   // ao abrir a ativi
 Mundo.estrela();                                              // cada acerto: +1 estrela
 Mundo.terminei('pescaria', {                                  // ao terminar
   titulo: 'Pescaria Encantada',
-  figurinha: { id: 'peixe-dourado', emoji: '🐟', nome: 'Peixe dourado' },   // true se nova
+  figurinha: { id: 'peixe-dourado', img: '/numeros/figurinhas/peixe-dourado.webp', nome: 'Peixe dourado' },
   descoberta: 'Eu contei 5 peixinhos!'                         // vai para "Minhas descobertas"
 });
 Mundo.favorita('pescaria', { titulo: 'Pescaria Encantada' }); // coração (liga/desliga)
 ```
 
-- Figurinha com região/grupo (Brasil Encantado): `figurinha:{ id:'boto', emoji:'🐬', nome:'Boto', grupo:'norte' }`.
+- Figurinha: use desenho próprio (`img`: WebP/PNG transparente, ou `svg`: texto do SVG), como pede o
+  guia de arte. `emoji` só como reserva. `terminei` devolve true se a figurinha é nova.
+- Figurinha com região/grupo (Brasil Encantado): `figurinha:{ id:'boto', img:'/brasil/figurinhas/boto.webp', nome:'Boto', grupo:'norte' }`.
   Com figurinhas em `norte, nordeste, centro-oeste, sudeste, sul` a medalha Viajante do Brasil chega sozinha.
 - Medalhas do catálogo (`Mundo.MEDALHAS`) chegam sozinhas pelo que a criança fez. Para dar uma direto: `Mundo.medalha('id')`.
 - `Mundo.progresso()` devolve o que a criança já fez neste mundo (para acender paradas no mapa do mundo).

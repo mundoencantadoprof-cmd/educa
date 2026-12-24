@@ -163,10 +163,11 @@
     estrela: function (n) { n = n || 1; return mexer(function (p) { mundoDo(p, atual).estrelas += n; }); },
 
     /* Figurinha nova no álbum. Devolve true se é nova, false se a criança já tinha.
-       info = { emoji:'🐠', nome:'Peixe-palhaço', grupo:'norte' (opcional, p.ex. região) } */
+       info = { img:'/mar/figurinhas/peixe.webp' (ou svg:'<svg…>'), nome:'Peixe-palhaço',
+       grupo:'norte' (opcional, p.ex. região), emoji:'🐠' (só reserva, se não houver desenho) } */
     figurinha: function (id, info) {
       info = info || {}; var nova = false;
-      mexer(function (p) { var f = mundoDo(p, atual).figurinhas; if (!f[id]) { nova = true; f[id] = { emoji: info.emoji || '⭐', nome: info.nome || '', grupo: info.grupo || '', em: Date.now() }; } });
+      mexer(function (p) { var f = mundoDo(p, atual).figurinhas; if (!f[id]) { nova = true; f[id] = { emoji: info.emoji || '', img: info.img || '', svg: info.svg || '', nome: info.nome || '', grupo: info.grupo || '', em: Date.now() }; } });
       if (nova) avisar('figurinha', { mundo: atual, id: id, info: info });
       return nova;
     },
