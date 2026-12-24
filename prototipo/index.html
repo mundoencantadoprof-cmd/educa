@@ -61,7 +61,6 @@ body::before{content:"";position:fixed;inset:-40px;z-index:-1;background:url(img
 .balao::after{content:"";position:absolute;left:-10px;bottom:22px;width:20px;height:20px;background:#fff;transform:rotate(45deg);box-shadow:-3px 3px 0 0 #B394F0;border-radius:0 0 0 5px}
 .balao.cauda-dir::after{left:auto;right:-10px;box-shadow:3px -3px 0 0 #B394F0}
 .balao.mostra{opacity:1;transform:scale(1)}
-.lumi-ouvir{position:absolute;z-index:6;left:1.2%;bottom:2%;display:flex;gap:8px}
 
 /* ---------- animações (todas param no modo calmo) ---------- */
 .deriva{animation:deriva linear infinite}
@@ -111,6 +110,30 @@ body::before{content:"";position:fixed;inset:-40px;z-index:-1;background:url(img
 .mundo.perto .corpo,.mundo:focus-visible .corpo{transform:scale(1.05)}
 .mundo.perto .luz,.mundo:focus-visible .luz,.mundo.escolhido .luz{opacity:.9}
 .mundo.escolhido .corpo{animation:boing .7s}
+/* porta do castelo: abre ao escolher, entreabre ao passar o dedo */
+.folha-porta{transform-box:fill-box;transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.3,.7,.3,1),filter 1.1s}
+.mundo.perto .folha-porta{transform:scaleX(.9) skewY(-2deg)}
+.mundo.escolhido .folha-porta{transform:scaleX(.16) skewY(-12deg);filter:brightness(.75)}
+/* trenzinho e coelho Nino */
+.trem-anda{animation:tremVai 7s ease-in-out infinite}
+@keyframes tremVai{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}
+.fumaca circle{transform-box:fill-box;transform-origin:center;animation:fumaca 2.7s ease-out infinite;opacity:0}
+@keyframes fumaca{0%{transform:translate(0,0) scale(.5);opacity:.9}100%{transform:translate(10px,-26px) scale(1.8);opacity:0}}
+.nino-braco{transform-box:fill-box;transform-origin:40% 100%;animation:acena 1.6s ease-in-out infinite}
+@keyframes acena{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(18deg)}}
+.mundo.escolhido .nino-pula,.mundo.perto .nino-pula{animation:ninoPula .6s ease-in-out 2}
+@keyframes ninoPula{50%{transform:translateY(-12px)}}
+/* patinhos boiando */
+.boia{transform-box:fill-box;transform-origin:50% 100%;animation:boia 4s ease-in-out infinite}
+@keyframes boia{0%,100%{transform:translateX(0) rotate(-1.5deg)}50%{transform:translateX(8px) rotate(1.5deg)}}
+/* Lumi nova (comum/lumi): posição em % do mapa, tamanho pela largura do mapa */
+#lumiGuia{position:absolute!important;z-index:6;--lm-largura:11%;width:var(--lm-largura);left:0;top:0}
+.alto #lumiGuia{--lm-largura:19%}
+#lumiGuia .lm-balao{display:none!important}
+/* coruja Lola pisca */
+.palpebra{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:piscaCoruja 5s infinite}
+.palpebra+.palpebra{animation-delay:.02s}
+@keyframes piscaCoruja{0%,90%,100%{transform:scaleY(0)}94%{transform:scaleY(1)}}
 @keyframes boing{0%{transform:scale(1)}30%{transform:scale(1.09,.94)}55%{transform:scale(.97,1.05)}80%{transform:scale(1.02,.99)}100%{transform:scale(1.03)}}
 .mundo.pronto .luz{opacity:.55;animation:aura 3s ease-in-out infinite}
 @keyframes aura{50%{opacity:.95}}
@@ -149,29 +172,16 @@ body::before{content:"";position:fixed;inset:-40px;z-index:-1;background:url(img
 @keyframes sobe{from{transform:scale(.5)}to{transform:translate(var(--dx),-80px) scale(1.2) rotate(90deg);opacity:0}}
 
 /* Lumi */
-.lumi{will-change:transform}
-.lumi-voo{animation:paira 3s ease-in-out infinite alternate}
 @keyframes paira{from{transform:translateY(0)}to{transform:translateY(-10px)}}
-.lumi.voando .lumi-voo{animation:voa .4s ease-in-out infinite alternate}
 @keyframes voa{from{transform:translateY(-6px) rotate(-5deg)}to{transform:translateY(-18px) rotate(5deg)}}
-.lumi .asa-e,.lumi .asa-d{transform-box:fill-box;transform-origin:100% 50%;animation:lumiAsa .3s ease-in-out infinite alternate}
-.lumi.voando .asa-e,.lumi.voando .asa-d{animation-duration:.12s}
-@keyframes lumiAsa{to{transform:scaleX(.82)}}
-.lumi .a-up,.lumi .ey-joy{display:none}
-.lumi.feliz .a-up,.lumi.feliz .ey-joy{display:inline}.lumi.feliz .a-idle,.lumi.feliz .ey{display:none}
-.lumi .a-wave{transform-origin:49px 86px;animation:acena 1.6s ease-in-out infinite}
 @keyframes acena{50%{transform:rotate(20deg)}}
-.lumi .ey{transform-box:fill-box;transform-origin:center;animation:olho 4.4s infinite}
-.lumi .vara-brilho{transform-box:fill-box;transform-origin:center;animation:pisca 1.6s ease-in-out infinite}
-.lumi.gira .lumi-voo{animation:lumiGira 1s ease-in-out}
-@keyframes lumiGira{50%{transform:rotate(-12deg) scale(1.15)}}
-#lumiToque{position:absolute;z-index:6;width:1px;height:1px;opacity:0;pointer-events:none}
 
 /* modo calmo: para tudo o que se mexe sozinho */
 html.me-calmo *,html.me-calmo *::before,html.me-calmo *::after{animation:none!important;transition-duration:.01s!important}
 @media (prefers-reduced-motion: reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
+<link rel="stylesheet" href="../comum/lumi/lumi.css">
 </head>
 <body>
 <h1 class="so-leitor">Mundo Encantado: mapa dos mundos</h1>
@@ -189,13 +199,10 @@ html.me-calmo *,html.me-calmo *::before,html.me-calmo *::after{animation:none!im
     <a class="adultos" href="../index.html#orientacoes">Para adultos</a>
   </div>
   <div class="balao" id="balao" role="status" aria-live="polite"></div>
+  <div id="lumiGuia"></div>
 </div>
-<button id="lumiToque" type="button" aria-label="Fadinha Lumi"></button>
+<script src="../comum/lumi/lumi.js"></script>
 <script src="arte.js"></script>
 <script src="mapa.js"></script>
-<script>
-/* a Lumi também é tocável: o clique nela aciona o botão da Lumi */
-document.getElementById('cena').addEventListener('click',e=>{if(e.target.closest('#lumi'))document.getElementById('lumiToque').click();});
-</script>
 </body>
 </html>

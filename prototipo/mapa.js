@@ -28,14 +28,14 @@ const LAYOUT={
  largo:{W:1600,H:900,fundo:'img/paisagem-larga.webp',
   m:[[330,450,250],[800,450,290],[1300,450,280],[1330,715,300],[790,715,290],[312,715,300]],
   placa:[[330,500],[800,500],[1300,500],[1330,765],[790,765],[312,765]],
-  roda:[662,290,76],
+  roda:[636,262,90],
   caminho:[[90,520],[330,506],[560,500],[800,506],[960,505],[1068,500],[1180,508],[1300,506],[1470,560],[1500,680],[1330,770],[1180,770],[1040,762],[900,770],[790,770],[560,770],[312,770],[120,760]],
   pontes:[[1068,494,.62,0],[1040,756,.62,-6]],
-  ini:[560,200],sol:[1430,170,46],arco:[800,330,380,16],logo:[16,10,150]},
+  ini:[455,175],sol:[1430,170,46],arco:[800,330,380,16],logo:[16,10,150]},
  alto:{W:1080,H:1920,fundo:'img/paisagem-alta.webp',
   m:[[312,560,350],[772,760,390],[312,1000,380],[772,1220,390],[312,1440,390],[772,1700,400]],
   placa:[[312,598],[772,798],[312,1038],[772,1258],[312,1478],[772,1738]],
-  roda:[560,500,76],
+  roda:[556,470,84],
   caminho:[[30,620],[300,604],[540,700],[790,804],[560,930],[300,1044],[540,1150],[790,1262],[560,1370],[300,1482],[540,1620],[790,1742],[1060,1790]],
   pontes:[[632,736,.62,22],[482,962,.62,-24],[652,1200,.62,24],[440,1424,.62,-24],[572,1640,.62,28]],
   ini:[620,300],sol:[930,120,56],arco:[540,330,300,14],logo:[24,24,190]}
@@ -45,16 +45,21 @@ const LAYOUT={
 function letraFlutua(x,y,l,c,d,s){return `<g transform="translate(${x} ${y}) scale(${s||1})"><g class="flutua-letra" style="animation-delay:-${d}s"><text x="0" y="0" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="38" fill="${c}" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">${l}</text></g></g>`;}
 function bloco(x,y,l,c,c2,s){return `<g transform="translate(${x} ${y}) scale(${s})">${A.sombra(-4,2,26,6)}<path d="M-20 0v-30l10-8h30v30l-10 8z" fill="${c2}"/><path d="M-20 -30l10-8h30l-10 8z" fill="#fff" opacity=".55"/><path d="M10 -30l10-8v30l-10 8z" fill="#000" opacity=".14"/><path d="M-20 -30h30v30h-30z" fill="${c}" stroke="${c2}" stroke-width="1.6" stroke-linejoin="round"/><path d="M-17 -27h24" stroke="#fff" stroke-width="2" opacity=".5" stroke-linecap="round"/><text x="-5" y="-7" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="24" fill="#fff" stroke="${c2}" stroke-width="1.4" paint-order="stroke">${l}</text></g>`;}
 
-function rodaGigante(cx,cy,R){const cores=['#EE4F7B','#F7A823','#3FA535','#2490D6','#8752C8','#16A3B0','#E5484D','#FFC93C','#5DB843','#58B3E6'];
- let raios='',cab='';
- for(let i=0;i<10;i++){const a=(i*36-90)*Math.PI/180,x=f(Math.cos(a)*R),y=f(Math.sin(a)*R);
-  raios+=`<path d="M0 0L${x} ${y}" stroke="${i%2?'#FFFFFF':'#FFE27A'}" stroke-width="3" stroke-linecap="round"/>`;
-  cab+=`<g transform="translate(${x} ${y})"><g class="cabine"><path d="M0 0v7" stroke="#5A4A8A" stroke-width="2"/><path d="M-13 7h26l-2 18q-11 5-22 0z" fill="${cores[i]}" stroke="#3B2F66" stroke-width="1.6" stroke-linejoin="round"/><path d="M-14 7q14-8 28 0" fill="#fff" stroke="#3B2F66" stroke-width="1.4"/><rect x="-8" y="11" width="16" height="9" rx="3" fill="#fff" opacity=".9"/><text x="0" y="19.4" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="11" fill="#1B2A5E">${i+1}</text></g></g>`;}
- return `<g transform="translate(${cx} ${cy})" class="roda-gigante">${A.sombra(-10,R+44,R*.9,10)}
- <path d="M-6 0L${-R*.62} ${R+40}M6 0L${R*.62} ${R+40}" stroke="#3B2F66" stroke-width="9" stroke-linecap="round"/><path d="M-6 0L${-R*.62} ${R+40}M6 0L${R*.62} ${R+40}" stroke="#8C6BD9" stroke-width="5.6" stroke-linecap="round"/><path d="M${-R*.42} ${R*.85}H${R*.42}" stroke="#8C6BD9" stroke-width="4" stroke-linecap="round"/>
- <g class="gira-roda"><circle r="${R}" fill="none" stroke="#3B2F66" stroke-width="7"/><circle r="${R}" fill="none" stroke="#FFB52E" stroke-width="4.4"/><circle r="${R}" fill="none" stroke="#FFF3A6" stroke-width="1.6" stroke-dasharray="2 8" stroke-linecap="round"/><circle r="${R*.62}" fill="none" stroke="#FFD23F" stroke-width="2.4"/>${raios}${cab}</g>
- <circle r="9" fill="#FFC93C" stroke="#3B2F66" stroke-width="2"/><circle r="3" fill="#fff"/></g>`;}
+function rodaGigante(cx,cy,R){/* aro, pés e cabines são ilustrações separadas (img/pecas); os números 1 a 10 ficam em SVG por cima */
+ const cab=['rosa','amarela','azul','verde'],Ra=R*1.18,tam=Ra*2/.97,cw=R*.46,ch=cw*160/145,ph=R+48,pw=ph*318/420;
+ let cabs='';
+ for(let i=0;i<10;i++){const a=(i*36-90)*Math.PI/180,x=f(Math.cos(a)*Ra*.93),y=f(Math.sin(a)*Ra*.93);
+  cabs+=`<g transform="translate(${x} ${y})"><g class="cabine"><image href="img/pecas/cabine-${cab[i%4]}.webp" x="${f(-cw/2)}" y="${f(-cw*.08)}" width="${f(cw)}" height="${f(ch)}"/>
+   <circle cx="0" cy="${f(ch*.66)}" r="${f(cw*.2)}" fill="#fff" stroke="#3B2F66" stroke-width="1.2"/><text x="0" y="${f(ch*.66+cw*.14)}" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="${f(cw*.36)}" fill="#1B2A5E">${i+1}</text></g></g>`;}
+ return `<g transform="translate(${cx} ${cy})" class="roda-gigante">${A.sombra(-6,ph-4,R*.95,10)}
+ <image href="img/pecas/roda-pes.webp" x="${f(-pw/2)}" y="${f(-R*.08)}" width="${f(pw)}" height="${f(ph)}"/>
+ <g class="gira-roda"><image href="img/pecas/roda-aro.webp" x="${f(-tam/2)}" y="${f(-tam/2)}" width="${f(tam)}" height="${f(tam)}"/>${cabs}</g></g>`;}
 
+const PECA_TAM={"patos": 0.734, "sapinho": 0.784, "flores": 0.8, "poste": 1.882, "casa-cogumelo": 1.032, "serelepe": 1.27, "carrinho-flores": 0.887, "passarinhos": 0.716};
+function peca(n,x,y,w,toca,cls){const h=w*PECA_TAM[n];return `<g class="toca" data-toca="${toca}"><g class="tq">${A.sombra(x,y-2,w*.42,w*.06,.7)}<image class="${cls||''}" href="img/pecas/${n}.webp" x="${f(x-w/2)}" y="${f(y-h)}" width="${f(w)}" height="${f(h)}"/></g></g>`;}
+function decoracao(alto){return alto?
+ peca('patos',704,1118,120,'pato','boia')+peca('sapinho',410,1380,86,'sapo')+peca('casa-cogumelo',560,1900,112,'casinha')+peca('carrinho-flores',390,1800,110,'carrinho')+peca('passarinhos',960,560,96,'passarinho')+peca('flores',140,1640,100,'flor')+peca('serelepe',960,1060,70,'esquilo')
+ :peca('patos',1008,612,96,'pato','boia')+peca('sapinho',872,866,66,'sapo')+peca('casa-cogumelo',1560,612,78,'casinha')+peca('serelepe',112,478,56,'esquilo')+peca('poste',590,500,40,'poste')+peca('poste',1210,512,40,'poste')+peca('carrinho-flores',1110,880,88,'carrinho')+peca('passarinhos',1545,392,78,'passarinho')+peca('flores',38,640,80,'flor')+peca('flores',690,886,70,'flor');}
 function florEmocao(x,y,s,tipo){const T={
  alegria:{p:'#FFD84A',b:'#D9A400',boca:'<path d="M-7 3q7 9 14 0q-7 3-14 0z" fill="#C2185B" stroke="#7A3A12" stroke-width="1.2" stroke-linejoin="round"/>',olho:'arco'},
  tristeza:{p:'#8EC9F2',b:'#3E8FCC',boca:'<path d="M-6 7q6-5 12 0" stroke="#7A3A12" stroke-width="2" fill="none" stroke-linecap="round"/>',olho:'triste'},
@@ -78,10 +83,22 @@ function abelha(x,y,s,d){return `<g transform="translate(${x} ${y}) scale(${s})"
 function extras(m,x,y,w,i){const h=w/m.ar,L=x-w/2,T=y-h,P=(px,py)=>[f(L+px*w),f(T+py*h)];
  if(m.id==='letras'){const [ax,ay]=P(.06,.2),[bx,by]=P(.94,.16),[cx2,cy2]=P(.5,-.03),[dx,dy]=P(.16,.48),[ex,ey]=P(.86,.44);
   const [b1x,b1y]=P(.78,.97),[b2x,b2y]=P(.9,.95),[b3x,b3y]=P(.84,.88),[px,py]=P(.5,.82);
-  return letraFlutua(ax,ay,'A','#EE4F7B',0,w/240)+letraFlutua(bx,by,'B','#2490D6',1.2,w/240)+letraFlutua(cx2,cy2,'C','#3FA535',2.1,w/240)+letraFlutua(dx,dy,'D','#F7A823',.6,w/300)+letraFlutua(ex,ey,'E','#8752C8',1.7,w/300)
+  const k=w/807,X=v=>f(L+v*k),Y=v=>f(T+v*k),pw=137*k,ph=227*k,ar=pw/2;
+  const porta=`<g class="porta-castelo"><defs><radialGradient id="gPortaLuz" cx=".5" cy=".75" r=".7"><stop offset="0" stop-color="#FFF6C8"/><stop offset=".45" stop-color="#FFCB52"/><stop offset="1" stop-color="#C9661E"/></radialGradient></defs>
+   <path d="M${X(335)} ${Y(749)}V${f(T+522*k+ar)}a${f(ar)} ${f(ar)} 0 0 1 ${f(pw)} 0V${Y(749)}z" fill="url(#gPortaLuz)"/>
+   ${[0,1,2].map(j=>A.brilhinho(L+(370+j*34)*k,T+(640-j*30)*k,9*k,'pisca-brilho',j*.4)).join('')}
+   <image class="folha-porta" href="img/castelo-porta.webp" x="${X(335)}" y="${Y(522)}" width="${f(pw)}" height="${f(ph)}"/></g>`;
+  const olhos=[[382,315],[424.5,315]].map(([ox,oy])=>`<ellipse class="palpebra" cx="${X(ox)}" cy="${Y(oy)}" rx="${f(14*k)}" ry="${f(14*k)}" fill="url(#gPalpebra)"/>`).join('');
+  const coruja=`<g class="coruja-pisca"><defs><linearGradient id="gPalpebra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C6A3C"/><stop offset=".7" stop-color="#E6C9A0"/><stop offset="1" stop-color="#C9A27A"/></linearGradient></defs>${olhos}</g>`;
+  return porta+coruja+letraFlutua(ax,ay,'A','#EE4F7B',0,w/240)+letraFlutua(bx,by,'B','#2490D6',1.2,w/240)+letraFlutua(cx2,cy2,'C','#3FA535',2.1,w/240)+letraFlutua(dx,dy,'D','#F7A823',.6,w/300)+letraFlutua(ex,ey,'E','#8752C8',1.7,w/300)
    +`<g class="particulas">${[0,1,2,3,4,5].map(k=>A.brilhinho(px+(k%3-1)*w*.06,py-(k>2?w*.08:0),w*.022,'sobe-brilho',k*.5)).join('')}</g>`
    +bloco(b1x,b1y,'A','#EE4F7B','#A3243F',w/300)+bloco(b2x,b2y,'B','#2490D6','#1B5E96',w/300)+bloco(b3x,b3y-w*.06,'C','#3FA535','#2B7A24',w/330);}
- if(m.id==='numeros'){const [bx,by]=P(.9,.12);return `<g class="baloes-num">${[['#EE4F7B',0],['#FFC93C',1],['#2490D6',2]].map(([c,k])=>`<g class="flutua" style="animation-delay:-${k*.8}s"><path d="M${f(bx+k*12-12)} ${f(by+k*6)}q-12 0-12 13c0 9 8 14 12 17c4-3 12-8 12-17c0-13-12-13-12-13z" fill="${c}" stroke="#7A2A3A" stroke-width="1.2" transform="scale(1)"/><path d="M${f(bx+k*12-12)} ${f(by+k*6+30)}q-4 16 ${f(14-k*10)} 30" stroke="#7A5A4A" stroke-width="1" fill="none"/></g>`).join('')}</g>`;}
+ if(m.id==='numeros'){const [bx,by]=P(.9,.12),[tx,ty]=P(.26,.80),[nx,ny]=P(.8,.97),tw=w*.19,nh=w*.27,nw=nh*119/300;
+  const vag=[['verde',155],['amarelo',181],['azul',119]].map(([c,hh],k)=>`<image href="img/pecas/trem-${c}.webp" x="${f(k*tw*.96)}" y="${f(-tw*hh/260)}" width="${f(tw)}" height="${f(tw*hh/260)}"/>`).join('');
+  const lw=tw*1.08,lh=lw*177/260;
+  const trem=`<g transform="translate(${tx} ${ty})"><g class="trem-anda">${A.sombra(tw*2,2,tw*2.1,5,.6)}${vag}<g class="fumaca">${[0,1,2].map(k=>`<circle cx="${f(tw*2.88+lw*.72)}" cy="${f(-lh*1.02)}" r="${f(w*.012)}" fill="#fff" opacity=".85" style="animation-delay:${k*.9}s"/>`).join('')}</g><image href="img/pecas/trem-loco.webp" x="${f(tw*2.88)}" y="${f(-lh)}" width="${f(lw)}" height="${f(lh)}"/></g></g>`;
+  const nino=`<g class="nino" transform="translate(${nx} ${ny})">${A.sombra(0,-2,nw*.45,5,.7)}<g class="nino-pula"><image href="img/pecas/nino.webp" x="${f(-nw/2)}" y="${f(-nh)}" width="${f(nw)}" height="${f(nh)}"/><g transform="translate(${f(nw*.3)} ${f(-nh*.52)})"><image class="nino-braco" href="img/pecas/nino-braco.webp" x="${f(-nh*.06)}" y="${f(-nh*.3)}" width="${f(nh*.205)}" height="${f(nh*.3)}"/></g></g></g>`;
+  return trem+nino+`<g class="baloes-num">${[['#EE4F7B',0],['#FFC93C',1],['#2490D6',2]].map(([c,k])=>`<g class="flutua" style="animation-delay:-${k*.8}s"><path d="M${f(bx+k*12-12)} ${f(by+k*6)}q-12 0-12 13c0 9 8 14 12 17c4-3 12-8 12-17c0-13-12-13-12-13z" fill="${c}" stroke="#7A2A3A" stroke-width="1.2" transform="scale(1)"/><path d="M${f(bx+k*12-12)} ${f(by+k*6+30)}q-4 16 ${f(14-k*10)} 30" stroke="#7A5A4A" stroke-width="1" fill="none"/></g>`).join('')}</g>`;}
  if(m.id==='tradicoes'){const [kx,ky]=P(.2,-.12),[sx,sy]=P(.32,.62);return pipa(kx,ky,w/300)+`<path d="M${kx} ${f(ky+30*w/300)}Q${f(kx+40)} ${f(ky+120)} ${sx} ${f(sy-20)}" stroke="#fff" stroke-width="1" fill="none" opacity=".7"/>`+`<g class="particulas">${[0,1,2,3,4,5].map(k=>A.brilhinho(sx+(k%3-1)*w*.07,sy-w*.04-(k>2?w*.06:0),w*.024,'sobe-brilho',k*.45)).join('')}</g>`;}
  if(m.id==='bem-estar'){const [bx,by]=P(.62,.66);return bolhas(bx,by,7);}
  if(m.id==='emocoes'){const t=['alegria','tristeza','medo','raiva','surpresa','calma'],c=[[.32,.75],[.47,.73],[.62,.75],[.3,.89],[.47,.9],[.64,.89]];
@@ -100,9 +117,9 @@ function marcasCaminho(alto){const p=$('#trilha'),Lt=p.getTotalLength(),out=[];c
   else out.push(`<g transform="translate(${f(q.x+(k%2?6:-6))} ${f(q.y+(k%3?3:-2))}) scale(${s*.45})">${A.pedra(0,0,1)}</g>`);}
  $('#marcas').innerHTML=out.join('');}
 
-/* ---------- Lumi (rascunho; a versão final vem de comum/lumi/) ---------- */
-let LUMI='';
-fetch('lumi-rascunho.svg').then(r=>r.text()).then(t=>{LUMI=t.replace(/<svg[^>]*>/,'').replace('</svg>','');const g=$('#lumiArte');if(g)g.innerHTML=LUMI;}).catch(()=>{});
+/* ---------- Lumi (componente comum/lumi: 10 poses ilustradas) ---------- */
+const lumi=window.Lumi?Lumi.criar($('#lumiGuia'),{pose:'boas-vindas',balao:'direita',aoTocar:()=>tocouLumi()}):null;
+function poseLumi(n,op){if(lumi)lumi.pose(n,op||{});}
 
 /* ---------- montar o mapa ---------- */
 let L=null,alto=false,onde=-1,ocupado=false;
@@ -133,12 +150,11 @@ function montar(){
    <rect x="${f(x-w/2)}" y="${f(y-h)}" width="${w}" height="${f(h)}" fill="transparent"/></g>`;});
  s+=`<g class="mundos">${mund}</g>`;
  // primeiro plano: bichinhos e flores de descoberta
+ s+=`<g class="decoracao">${decoracao(alto)}</g>`;
  s+=alto?`<g class="frente">${A.borboleta(220,1080,.9,'#F28AB2','#A576E0',0)}${A.borboleta(900,1330,.8,'#FFD84A','#2490D6',4)}${A.joaninha(160,1700,1.4,0)}${A.coelho(980,1760,1.5)}${A.passarinho(80,1450,1.4,'#58B3E6',0)}${A.cogumelo(60,1850,1.6)}${A.flor(1000,1880,1.5,'#EE4F7B','#B8285A',0)}${A.flor(260,1880,1.4,'#A576E0','#6A3BAA',.6)}</g>`
   :`<g class="frente">${A.borboleta(560,610,.8,'#F28AB2','#A576E0',0)}${A.borboleta(1100,610,.7,'#FFD84A','#2490D6',4)}${A.borboleta(1520,450,.6,'#A576E0','#7CC8F2',7)}${A.joaninha(600,850,1,0)}${A.coelho(1450,860,1.1)}${A.passarinho(150,640,1,'#58B3E6',0)}${A.passarinho(990,390,.8,'#F7861A',.7)}${A.cogumelo(460,875,1.2)}${A.tulipa(250,890,1.3,'#EE4F7B','#B8285A',0)}${A.flor(1240,885,1.2,'#FFD84A','#D9A400',.4)}${A.flor(720,885,1.1,'#A576E0','#6A3BAA',.8)}</g>`;
  // placas (sempre por cima dos mundos)
  s+=`<g class="placas">${MUNDOS.map((m,i)=>`<g class="placa-mundo" data-i="${i}" role="presentation">${A.placa(L.placa[i][0],L.placa[i][1]+(alto?18:0),m.placa,{pronto:!!m.href})}${m.href?'':`<g transform="translate(${L.placa[i][0]+Math.max(150,m.placa.length*11.2+44)/2+48} ${L.placa[i][1]+(alto?18:0)+2}) scale(.6)">${A.obra(0,0,1)}</g>`}</g>`).join('')}</g>`;
- // Lumi
- s+=`<g id="lumi" class="lumi"><g class="lumi-voo"><g transform="translate(-${alto?80:62} -${alto?168:136}) scale(${alto?1.05:.85})"><g id="lumiArte">${LUMI}</g></g></g></g>`;
  svg.innerHTML=s;
  if(alto)svg.querySelectorAll('.placa').forEach(p=>p.setAttribute('transform',p.getAttribute('transform')+' scale(1.35)'));
  marcasCaminho(alto);
@@ -150,7 +166,8 @@ function montar(){
  const p=onde<0?L.ini:pontoDo(onde);posLumi(p,false);
 }
 function pontoDo(i){const [x,y]=L.m[i];return [x-(alto?40:20)-L.m[i][2]*.42,y-(alto?80:60)];}
-function posLumi([x,y],anim){const g=$('#lumi');g.style.transition=anim&&!calmo()?'transform 1.1s cubic-bezier(.45,.05,.3,1)':'none';g.style.transform=`translate(${x}px,${y}px)`;g.dataset.x=x;g.dataset.y=y;}
+function posLumi([x,y],anim,depois){const g=$('#lumiGuia');g.dataset.x=x;g.dataset.y=y;const w=L.W*(alto?.19:.11),h=w*990/926,l=((x-w*.5)/L.W*100)+'%',t=((y-h*.92)/L.H*100)+'%';
+ if(anim&&lumi&&!calmo())return lumi.voarAte(l,t,{ms:1050,depois:depois||'apontando',espelhar:false});g.style.transition='none';g.style.left=l;g.style.top=t;return Promise.resolve();}
 
 /* ---------- som e voz (mesmas chaves das Letras: bcl:som e bcl:acc.calmo) ---------- */
 const ler=(k,d)=>{try{const v=localStorage.getItem('bcl:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},gravar=(k,v)=>{try{localStorage.setItem('bcl:'+k,JSON.stringify(v))}catch(e){}};
@@ -162,7 +179,7 @@ let voz=null;function acharVoz(){const v=('speechSynthesis' in window)?speechSyn
 if('speechSynthesis' in window){acharVoz();speechSynthesis.onvoiceschanged=acharVoz;}
 let ultimaFala='';
 function falar(t,semBalao){ultimaFala=t;if(!semBalao)mostrarBalao(t);if(!somLigado()||!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';if(voz)u.voice=voz;u.rate=.92;u.pitch=1.15;u.volume=volume;speechSynthesis.speak(u);}
-function mostrarBalao(t){const g=$('#lumi'),r=mapa.getBoundingClientRect(),k=r.width/L.W;let x=+g.dataset.x*k,y=+g.dataset.y*k;
+function mostrarBalao(t){const g=$('#lumiGuia'),r=mapa.getBoundingClientRect(),k=r.width/L.W;let x=+g.dataset.x*k,y=+g.dataset.y*k;
  balao.textContent=t.toUpperCase();balao.classList.add('mostra');
  const vx0=Math.max(0,-r.left),vw=Math.min(r.width,innerWidth),bw=Math.min(balao.offsetWidth,vw-20),esq=x>vx0+vw*.6;
  let bx=esq?x-bw-30*k:x+40*k;bx=Math.max(vx0+10,Math.min(bx,vx0+vw-bw-10));const bb=document.querySelector('.barra'),topo=bb?bb.getBoundingClientRect().bottom-r.top+8:10;let by=Math.max(topo,y-(alto?150:110)*k-balao.offsetHeight*.5);
@@ -173,30 +190,31 @@ function mostrarBalao(t){const g=$('#lumi'),r=mapa.getBoundingClientRect(),k=r.w
 const espera=ms=>new Promise(r=>setTimeout(r,ms));
 async function escolher(i){if(ocupado)return;ocupado=true;const m=MUNDOS[i],g=svg.querySelector(`.mundo[data-i="${i}"]`);
  svg.querySelectorAll('.mundo').forEach(x=>x.classList.remove('escolhido'));void g.getBBox();g.classList.add('escolhido');
- plim(m.href?[660,880,1320]:[523,659,784]);$('#lumi').classList.add('voando');posLumi(pontoDo(i),true);onde=i;
- await espera(calmo()?100:1100);$('#lumi').classList.remove('voando');
+ plim(m.href?[660,880,1320]:[523,659,784]);posLumi(pontoDo(i),true,m.href?'comemorando':'explicando');onde=i;
+ await espera(calmo()?100:1100);
  brilhos(g);falar(m.fala);
- if(m.href){$('#lumi').classList.add('feliz');await espera(calmo()?600:2600);entrar(i);}
+ if(m.href){await espera(calmo()?600:2600);entrar(i);}
  ocupado=false;}
 function entrar(i){const m=MUNDOS[i],[x,y,w]=L.m[i];plim([880,1320,1760]);
- if(calmo()){location.href=m.href;return;}
+ const ir=()=>{try{(window.top||window).location.href=new URL(m.href,location.href).href}catch(e){location.href=m.href}};
+ if(calmo()){ir();return;}
  mapa.style.setProperty('--zx',(x/L.W*100)+'%');mapa.style.setProperty('--zy',((y-w*.4)/L.H*100)+'%');mapa.classList.add('entrando');
- setTimeout(()=>{location.href=m.href},900);}
+ setTimeout(ir,900);}
 function brilhos(g){if(calmo())return;const r=g.getBoundingClientRect(),mr=mapa.getBoundingClientRect();for(let k=0;k<9;k++){const s=document.createElement('span');s.className='estrela-voa';s.style.left=(r.left-mr.left+r.width*(.15+.7*Math.random()))+'px';s.style.top=(r.top-mr.top+r.height*(.2+.4*Math.random()))+'px';s.style.setProperty('--dx',((Math.random()-.5)*80)+'px');s.style.animationDelay=(k*.05)+'s';mapa.appendChild(s);setTimeout(()=>s.remove(),1400);}}
 
 /* ---------- toques de descoberta pelo mapa ---------- */
-const FALAS={sol:['Bom dia, sol!','O sol deu um sorriso para você!'],nuvem:['Olha! A nuvem parece um carneirinho!','A nuvem é fofinha como algodão!','Plic, plic! Uma chuvinha!'],arco:['Vermelho, laranja, amarelo, verde, azul e roxo!'],balao:['O balão está voando bem alto!'],
+const FALAS={pato:['Quá, quá! A mamãe pata e os patinhos estão nadando!','Conte os patinhos: um, dois, três!'],sapo:['Croac! O sapinho pulou na folha!'],casinha:['Quem mora nesta casinha de cogumelo? Toc, toc!'],esquilo:['O esquilo achou uma semente!'],poste:['A lanterna acendeu! Que luz bonita!'],carrinho:['Um carrinho cheio de flores para você!'],sol:['Bom dia, sol!','O sol deu um sorriso para você!'],nuvem:['Olha! A nuvem parece um carneirinho!','A nuvem é fofinha como algodão!','Plic, plic! Uma chuvinha!'],arco:['Vermelho, laranja, amarelo, verde, azul e roxo!'],balao:['O balão está voando bem alto!'],
  arvore:['Caiu uma frutinha!','A árvore balançou!'],flor:['A flor se abriu!','Que flor cheirosa!'],arbusto:['Tem alguém escondido aí?'],cogumelo:['Um cogumelo com pintinhas!','Surpresa! Uma estrelinha saiu do cogumelo!'],estrela:['Você achou uma estrela!'],
  borboleta:['A borboleta levantou voo!'],joaninha:['Uma joaninha! Conte as pintinhas: um, dois, três, quatro!'],coelho:['O coelho deu um pulinho!'],passarinho:['Piu, piu! Um passarinho!'],muda:['A plantinha cresceu! Obrigado por regar!']};
 const vez={};const frase=k=>{const l=FALAS[k]||['Que legal!'];vez[k]=((vez[k]??-1)+1)%l.length;return l[vez[k]];};
-const SONS={sol:[523,659,784],nuvem:[880,740,660],arco:[523,587,659,698,784,880],balao:[660,880],arvore:[392,330],flor:[784,988],arbusto:[440,554],cogumelo:[988,1319],estrela:[1047,1319,1568],borboleta:[1175,1568],joaninha:[880,988],coelho:[523,784],passarinho:[1568,1760,1568],muda:[523,659,784,1047]};
+const SONS={pato:[660,622,660],sapo:[330,247],casinha:[784,659,523],esquilo:[1175,1397],poste:[1047,1319],carrinho:[523,659],sol:[523,659,784],nuvem:[880,740,660],arco:[523,587,659,698,784,880],balao:[660,880],arvore:[392,330],flor:[784,988],arbusto:[440,554],cogumelo:[988,1319],estrela:[1047,1319,1568],borboleta:[1175,1568],joaninha:[880,988],coelho:[523,784],passarinho:[1568,1760,1568],muda:[523,659,784,1047]};
 svg.addEventListener('click',e=>{const a=e.target.closest('[data-toca]');if(!a||ocupado)return;const k=a.dataset.toca,tq=a.querySelector('.tq')||a;
  tq.classList.remove('ai');void tq.getBBox();tq.classList.add('ai');setTimeout(()=>tq.classList.remove('ai'),1300);plim(SONS[k]||[660,880]);
  if(k==='estrela'||k==='cogumelo')brilhos(a);
  if(k==='nuvem'&&!calmo()){const g=a.querySelector('.tq');for(let n=0;n<6;n++){const d=document.createElementNS('http://www.w3.org/2000/svg','path');d.setAttribute('d',`M${-50+n*20} ${26+(n%2)*6}q-5 8 0 11q5-3 0-11z`);d.setAttribute('fill','#58C7E8');d.setAttribute('class','gota');d.style.animationDelay=(n*.08)+'s';g.appendChild(d);setTimeout(()=>d.remove(),1500);}}
  falar(frase(k));});
-$('#lumiToque').addEventListener('click',()=>{const g=$('#lumi');g.classList.remove('gira');void g.getBBox();g.classList.add('gira','feliz');setTimeout(()=>{g.classList.remove('gira');if(onde<0||!MUNDOS[onde].href)g.classList.remove('feliz')},1000);plim([988,1319,1568,1976]);
- falar(['Oi! Eu sou a Lumi! Toque num lugar do mapa para brincar!','Plim! Um pouco de pó de fada para você!','Hi, hi! Isso faz cócegas!'][(vez.lumi=((vez.lumi??-1)+1)%3)]);});
+function tocouLumi(){plim([988,1319,1568,1976]);poseLumi('estrela');setTimeout(()=>poseLumi(onde>=0?'explicando':'boas-vindas'),1600);
+ falar(['Oi! Eu sou a Lumi! Toque num lugar do mapa para brincar!','Plim! Um pouco de pó de fada para você!','Hi, hi! Isso faz cócegas!'][(vez.lumi=((vez.lumi??-1)+1)%3)]);}
 
 /* ---------- interface ---------- */
 const bSom=$('#bSom'),bCalmo=$('#bCalmo');
@@ -205,7 +223,7 @@ bSom.onclick=()=>{gravar('som',!somLigado());if(!somLigado()&&'speechSynthesis' 
 bCalmo.onclick=()=>{const a=ler('acc',{})||{};a.calmo=!calmo();gravar('acc',a);atualizarBotoes();falar(calmo()?'Modo calmo ligado. Menos movimento e sons mais baixinhos.':'Modo calmo desligado.');};
 $('#vol').addEventListener('input',e=>{volume=+e.target.value;gravar('vol',volume);});
 $('#bTela').onclick=()=>{const el=document.documentElement;if(!document.fullscreenElement){(el.requestFullscreen||el.webkitRequestFullscreen||function(){}).call(el);}else{(document.exitFullscreen||document.webkitExitFullscreen).call(document);}};
-$('#bInicio').onclick=()=>{onde=-1;posLumi(L.ini,true);falar('Voltei para o começo do mapa! Escolha um lugar para brincar.');};
+$('#bInicio').onclick=()=>{onde=-1;posLumi(L.ini,true,'acenando');falar('Voltei para o começo do mapa! Escolha um lugar para brincar.');};
 $('#bOuvir').onclick=()=>falar(ultimaFala||'Olá! Eu sou a fadinha Lumi. Toque num lugar do mapa para brincar!');
 atualizarBotoes();
 let ult=null;function ver(){const a=matchMedia('(orientation: portrait)').matches;if(a!==ult){ult=a;montar();}}
@@ -213,3 +231,6 @@ addEventListener('resize',ver);ver();
 setTimeout(()=>{if(onde<0)falar('Olá! Eu sou a fadinha Lumi. Toque num lugar do mapa para brincar!',false)},900);
 window.MAPA={MUNDOS,LAYOUT,montar};
 })();
+
+/* dentro da página completa: "Para adultos" leva às seções da própria página */
+if(window.top!==window){const a=document.querySelector('.adultos');if(a){a.href='pagina-completa.html#orientacoes';a.target='_top';}}
