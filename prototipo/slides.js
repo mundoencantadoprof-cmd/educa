@@ -2,22 +2,22 @@
    Mesmas preferências do mapa e das Letras: bcl:som, bcl:vol, bcl:acc.calmo. */
 (function(){
 const MUNDOS=[
- {id:'letras',placa:'Castelo das Letras',nome:'Brincando com as Letras',img:'img/castelo-letras.webp',cor:'#EE4F7B',href:'../letras/index.html',pose:'apontando',
+ {id:'letras',placa:'Castelo das Letras',nome:'Brincando com as Letras',img:'img/castelo-letras-completo.webp',cor:'#EE4F7B',href:'../letras/index.html',pose:'apontando',
   fala:'Este é o Castelo das Letras! A corujinha Lola adora ler. Aqui a gente brinca com o nosso nome e descobre as letras.',
   telas:['Escolha da trilha','Trilha do Meu Nome']},
  {id:'numeros',placa:'Parque dos Números',nome:'O Reino dos Números',img:'img/parque-numeros-completo.webp',cor:'#2490D6',href:null,pose:'explicando',
   fala:'O Parque dos Números está quase pronto! O coelhinho Nino conta as cabines da roda-gigante, os vagões do trenzinho e os peixinhos da pescaria.',
   telas:['O coelhinho Nino','As atrações do parque']},
- {id:'tradicoes',placa:'Vila das Tradições',nome:'Baú das Tradições',img:'img/vila-tradicoes.webp',cor:'#8752C8',href:null,pose:'livro',
+ {id:'tradicoes',placa:'Vila das Tradições',nome:'Baú das Tradições',img:'img/vila-tradicoes-completo.webp',cor:'#8752C8',href:null,pose:'livro',
   fala:'Que baú cheio de surpresas! Tem pião, peteca, pipa e boneca de pano. O tatu-bola Tatá vai abrir o baú com a gente.',
   telas:['O caminho da vila','Lendas e brincadeiras']},
- {id:'natureza',placa:'Floresta dos Guardiões',nome:'Guardiões Mirins da Natureza',img:'img/floresta-guardioes.webp',cor:'#3FA535',href:null,pose:'acenando',
+ {id:'natureza',placa:'Floresta dos Guardiões',nome:'Guardiões Mirins da Natureza',img:'img/floresta-guardioes-completo.webp',cor:'#3FA535',href:null,pose:'acenando',
   fala:'Na Floresta dos Guardiões a gente planta, rega e cuida dos bichos. A tartaruguinha Tuca já está esperando!',
   telas:['A Tuca diz oi','A trilha da Tuca']},
- {id:'emocoes',placa:'Jardim das Emoções',nome:'O Jardim das Emoções',img:'img/jardim-emocoes.webp',cor:'#E0609A',href:null,pose:'incentivando',
+ {id:'emocoes',placa:'Jardim das Emoções',nome:'O Jardim das Emoções',img:'img/jardim-emocoes-completo.webp',cor:'#E0609A',href:null,pose:'incentivando',
   fala:'No Jardim das Emoções as flores sentem como a gente: alegria, tristeza, medo, raiva, surpresa e calma. O ursinho Bento vai contar tudo!',
   telas:['A entrada do jardim','O ursinho Bento']},
- {id:'bem-estar',placa:'Vila do Bem-Estar',nome:'Turminha do Bem-Estar',img:'img/vila-bem-estar.webp',cor:'#E5484D',href:null,pose:'comemorando',
+ {id:'bem-estar',placa:'Vila do Bem-Estar',nome:'Turminha do Bem-Estar',img:'img/vila-bem-estar-completo.webp',cor:'#E5484D',href:null,pose:'comemorando',
   fala:'Na Vila do Bem-Estar a casa é uma maçã! Com a Mimi a gente aprende a comer bem, beber água, escovar os dentes e descansar.',
   telas:['A turminha','As atrações da vila']}
 ];
