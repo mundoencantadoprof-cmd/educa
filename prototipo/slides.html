@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mundo Encantado: os mundos em slides (protótipo)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@700;800;900&display=swap">
+<link rel="stylesheet" href="../comum/lumi/lumi.css">
+<style>
+/* Protótipo: cada mundo num slide, apresentado pela Lumi. Dados e comportamento em slides.js. */
+:root{--tinta:#1B2A5E;--display:"Baloo 2",Nunito,system-ui,sans-serif;--texto:Nunito,system-ui,sans-serif;--cor:#EE4F7B}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;color:var(--tinta);font:700 16px/1.4 var(--texto);background:#BFE7FB}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.palco{position:relative;width:100%;height:100%;min-height:520px;overflow:hidden;isolation:isolate}
+.fundo{position:absolute;inset:-12px;z-index:-2;background:url(img/paisagem-larga.webp) center 70%/cover;filter:blur(5px) saturate(1.05)}
+.palco::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,250,240,.5),rgba(255,250,240,.12) 45%,rgba(255,248,232,.55));pointer-events:none}
+/* barra (some quando a página está dentro do site: lá os botões vão para a faixa bege) */
+.barra{position:absolute;right:1.2%;top:2%;z-index:6;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.embutido .barra{display:none}
+html:not(.embutido) .slide{padding-top:76px}
+html:not(.embutido) .trilho{top:0}
+.bt{width:50px;height:50px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;background:rgba(255,255,255,.92);box-shadow:0 3px 0 rgba(27,42,94,.18),0 6px 14px rgba(27,42,94,.18)}
+.bt svg{width:58%;height:58%}.bt[aria-pressed="false"] .on,.bt[aria-pressed="true"] .off{display:none}
+#bPausa[aria-pressed="false"] .on{display:none}#bPausa[aria-pressed="false"] .off{display:inline}#bPausa[aria-pressed="true"] .off{display:none}#bPausa[aria-pressed="true"] .on{display:inline}
+.vol{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.92);border-radius:999px;padding:0 12px;height:50px}
+.adultos{height:50px;border-radius:999px;padding:0 16px;display:inline-flex;align-items:center;text-decoration:none;color:var(--tinta);font-weight:800;background:rgba(255,255,255,.92)}
+:focus-visible{outline:4px solid #FFD23F;outline-offset:3px}
+
+/* trilho dos slides */
+.trilho{position:absolute;inset:0 0 clamp(96px,17%,150px) 0}
+.slide{position:absolute;inset:0;display:grid;grid-template-columns:54% 46%;grid-template-rows:minmax(0,1fr);align-items:center;padding:2% 7% 0 7%;opacity:0;visibility:hidden;transform:translateX(6%);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1),visibility 0s .7s}
+.slide.atras{transform:translateX(-6%)}
+.slide.ativo{opacity:1;visibility:visible;transform:none;transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.cena{position:relative;height:100%;min-height:0}
+.cena .brilho{position:absolute;left:7%;width:86%;aspect-ratio:1.6;bottom:6%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.4) 60%,transparent);z-index:0}
+.cena img.mundo{position:absolute;z-index:1;left:4%;right:4%;top:4%;bottom:12%;width:92%;height:84%;object-fit:contain;object-position:center bottom;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(27,42,94,.22));animation:flutua 6s ease-in-out infinite}
+@keyframes flutua{50%{transform:translateY(-1.4%)}}
+.placa{position:absolute;z-index:2;bottom:2%;left:50%;transform:translateX(-50%) rotate(-1.5deg);background:linear-gradient(#E9B877,#C98B45);color:#4A2A0E;font:800 clamp(18px,2.1vw,30px)/1 var(--display);padding:.45em 1.1em .35em;border-radius:14px;border:3px solid #8C5A26;box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 6px 0 #7A4A1C,0 10px 16px rgba(0,0,0,.2);white-space:nowrap}
+.placa::before,.placa::after{content:"";position:absolute;top:50%;width:9px;height:9px;border-radius:50%;background:#7A4A1C;transform:translateY(-50%)}
+.placa::before{left:9px}.placa::after{right:9px}
+.lado{position:relative;display:flex;flex-direction:column;gap:clamp(10px,1.6vh,18px);padding-left:4%}
+.fala{position:relative;display:flex;align-items:flex-end;gap:2%}
+.guia{position:relative;flex:none;width:24%;--lm-largura:100%;aspect-ratio:626/860}
+.guia .lm-balao{display:none!important}
+.bal{flex:1;background:#fff;border-radius:24px;padding:clamp(12px,1.6vw,22px) clamp(14px,1.8vw,26px);font:800 clamp(14px,1.25vw,20px)/1.4 var(--texto);text-transform:uppercase;letter-spacing:.3px;box-shadow:0 0 0 4px #B394F0,0 10px 22px rgba(135,82,200,.2);position:relative;margin-bottom:22%}
+.bal::before{content:"";position:absolute;left:-16px;bottom:22px;border:10px solid transparent;border-right:16px solid #B394F0}
+.bal::after{content:"";position:absolute;left:-10px;bottom:24px;border:8px solid transparent;border-right:12px solid #fff}
+.titulo{margin:0;font:800 clamp(24px,2.9vw,44px)/1.05 var(--display);color:var(--cor);text-shadow:0 2px 0 #fff,0 0 12px rgba(255,255,255,.9)}
+.estado{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.entrar{display:inline-flex;align-items:center;gap:10px;background:#3FA535;color:#fff;text-decoration:none;font:800 clamp(17px,1.6vw,24px)/1 var(--display);padding:.7em 1.3em .6em;border-radius:999px;box-shadow:0 5px 0 #23781E,0 10px 18px rgba(35,120,30,.3);border:0;cursor:pointer}
+.entrar:hover{transform:translateY(-2px)}
+.breve{display:inline-flex;align-items:center;gap:8px;background:#FFF4D6;color:#8A5A00;border:3px dashed #F2B53A;font:800 clamp(15px,1.3vw,19px)/1 var(--texto);padding:.65em 1.1em;border-radius:999px}
+.dentro{margin:0;font:800 clamp(13px,1.05vw,16px)/1 var(--texto);color:#55628A;text-transform:uppercase;letter-spacing:.6px}
+.telas{display:flex;gap:4%;max-width:min(100%,calc(30vh * 1.9))}
+.tela{flex:1;border:0;padding:0;background:#fff;border-radius:12px;padding:6px 6px 8px;box-shadow:0 6px 16px rgba(27,42,94,.22);cursor:zoom-in;transform:rotate(-2deg);transition:transform .25s}
+.tela:nth-child(2){transform:rotate(2deg)}
+.tela:hover{transform:rotate(0) scale(1.04)}
+.tela img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px}
+/* setas e bolinhas */
+.seta{position:absolute;top:42%;z-index:5;width:clamp(48px,4.6vw,70px);height:clamp(48px,4.6vw,70px);border-radius:50%;border:0;background:#fff;box-shadow:0 4px 0 rgba(27,42,94,.2),0 8px 18px rgba(27,42,94,.2);cursor:pointer;display:grid;place-items:center}
+.seta svg{width:46%;height:46%}
+.seta.esq{left:1.2%}.seta.dir{right:1.2%}
+.indice{position:absolute;left:0;right:0;bottom:2.5%;z-index:5;display:flex;justify-content:center;gap:clamp(6px,1vw,14px);padding:0 10px}
+.ind{position:relative;border:0;background:rgba(255,255,255,.82);border-radius:18px;padding:6px 8px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;width:clamp(64px,8vw,118px);box-shadow:0 3px 0 rgba(27,42,94,.14);transition:transform .25s,background .25s}
+.ind img{height:clamp(34px,5.2vh,58px);width:auto;max-width:100%;object-fit:contain}
+.ind span{font:800 clamp(10px,.85vw,13px)/1.1 var(--texto);text-align:center}
+.ind[aria-current="true"]{background:#fff;transform:translateY(-6px);box-shadow:0 0 0 3px var(--c),0 6px 12px rgba(27,42,94,.2)}
+.ind .prog{position:absolute;left:12px;right:12px;bottom:-7px;height:4px;border-radius:4px;background:rgba(27,42,94,.12);overflow:hidden;opacity:0}
+.ind[aria-current="true"] .prog{opacity:1}
+.ind .prog i{display:block;height:100%;width:0;background:var(--c)}
+.correndo .ind[aria-current="true"] .prog i{animation:enche var(--tempo,10s) linear forwards}
+@keyframes enche{to{width:100%}}
+/* foto grande */
+.zoom{position:absolute;inset:0;z-index:20;background:rgba(27,42,94,.55);display:grid;place-items:center;padding:4%}
+.zoom[hidden]{display:none}
+.zoom figure{margin:0;background:#fff;border-radius:18px;padding:10px;max-width:min(980px,92%);box-shadow:0 18px 40px rgba(0,0,0,.35);position:relative}
+.zoom img{display:block;width:100%;height:auto;border-radius:10px}
+.zoom figcaption{font:800 15px/1.3 var(--texto);padding:8px 4px 0;text-align:center}
+.zoom button{position:absolute;top:-16px;right:-16px;width:46px;height:46px;border-radius:50%;border:0;background:#E5484D;color:#fff;font:900 24px/1 var(--texto);cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+/* celular e tablet em pé */
+@media (orientation:portrait){
+ .trilho{inset:0 0 0 0;bottom:clamp(92px,13vh,120px)}
+ .slide{grid-template-columns:1fr;grid-template-rows:auto auto auto auto auto auto;align-content:start;padding:clamp(14px,3vh,28px) 5% 0;gap:1.4vh}
+ .titulo{text-align:center;order:-1}
+ .cena{height:33vh;min-height:0}
+ .cena img.mundo{top:0;bottom:16%;height:84%}
+ .placa{bottom:0}
+ .lado{padding:0;display:contents}
+ .lado .fala{order:3}.lado .estado{order:4;justify-content:center}.lado .dentro{order:5;text-align:center}.lado .telas{order:6;padding:0 4%}
+ .guia{width:24%}
+ .bal{font-size:clamp(13px,3.6vw,18px);margin-bottom:14%;border-radius:18px}
+ .seta{top:24%;width:44px;height:44px}
+ .indice{bottom:1.2%;gap:4px;flex-wrap:nowrap}
+ .ind{width:15.5%;padding:4px 2px 3px;border-radius:12px}
+ .ind span{display:none}
+ .ind img{height:clamp(30px,5vh,48px)}
+ .placa{font-size:clamp(15px,4.4vw,22px)}
+}
+@media (orientation:portrait) and (max-height:700px){.dentro,.telas{display:none}}
+@media (orientation:portrait){html:not(.embutido) .slide{padding-top:120px}}
+/* menos movimento */
+html.me-calmo *,html.me-calmo *::before,html.me-calmo *::after{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){.cena img.mundo{animation:none}.slide{transition:opacity .3s}}
+</style>
+</head>
+<body>
+<div class="palco" id="palco" aria-roledescription="carrossel" aria-label="Os mundos da coleção">
+  <div class="fundo" aria-hidden="true"></div>
+  <div class="barra" role="toolbar" aria-label="Controles">
+    <button class="bt" id="bOuvir" type="button" aria-label="Ouvir de novo" title="Ouvir de novo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8q0-3 3-3h16q3 0 3 3v10q0 3-3 3h-9l-6 5v-5H8q-3 0-3-3z" fill="#FFF6D6" stroke="#D48A0A" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 13a5 5 0 1 0 2-4" fill="none" stroke="#2490D6" stroke-width="2.4" stroke-linecap="round"/><path d="M10 6.5l3.4 2.6-3.6 2" fill="none" stroke="#2490D6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="bt" id="bSom" type="button" aria-pressed="true" aria-label="Ligar ou desligar o som"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 12h5l7-6v20l-7-6H6z" fill="#F7A823" stroke="#B5730A" stroke-width="1.6" stroke-linejoin="round"/><path class="on" d="M22 12q3 4 0 8" stroke="#B5730A" stroke-width="2.6" fill="none" stroke-linecap="round"/><path class="off" d="M22 12l7 8M29 12l-7 8" stroke="#E5484D" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+    <label class="vol"><span class="so-leitor">Volume</span><svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path d="M6 12h5l7-6v20l-7-6H6z" fill="#55628A"/></svg><input id="vol" type="range" min="0" max="1" step="0.1" value="0.7"></label>
+    <button class="bt" id="bCalmo" type="button" aria-pressed="false" aria-label="Modo calmo: menos movimento e som"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27c-7-4-11-9-11-14a6 6 0 0 1 11-3a6 6 0 0 1 11 3c0 5-4 10-11 14z" fill="#9FE0B9" stroke="#3FA56B" stroke-width="1.8"/><path d="M11 15q2 2 4 0M17 15q2 2 4 0" stroke="#1F5F3A" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></button>
+    <button class="bt" id="bPausa" type="button" aria-pressed="false" aria-label="Pausar a passagem dos mundos" title="Pausar"><svg viewBox="0 0 32 32" aria-hidden="true"><g class="off"><rect x="9" y="7" width="5" height="18" rx="2" fill="#2490D6"/><rect x="18" y="7" width="5" height="18" rx="2" fill="#2490D6"/></g><path class="on" d="M10 6l15 10-15 10z" fill="#3FA535" stroke="#23781E" stroke-width="1.5" stroke-linejoin="round"/></svg></button>
+    <a class="bt" href="../passaporte/" aria-label="Meu Passaporte Encantado"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="4" width="18" height="24" rx="3" fill="#8752C8" stroke="#5A2E96" stroke-width="1.6"/><circle cx="16" cy="14" r="5" fill="none" stroke="#FFD23F" stroke-width="2"/><path d="M16 9v10M11 14h10" stroke="#FFD23F" stroke-width="1.2"/><path d="M11 23h10" stroke="#FFD23F" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="bt" id="bTela" type="button" aria-label="Tela cheia"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6" stroke="#16A3B0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <a class="adultos" href="../index.html#orientacoes">Para adultos</a>
+  </div>
+
+  <div class="trilho" id="trilho" aria-live="off"></div>
+  <button class="seta esq" id="ant" type="button" aria-label="Mundo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4L7 12l8 8" stroke="#1B2A5E" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="seta dir" id="prox" type="button" aria-label="Próximo mundo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" stroke="#1B2A5E" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <div class="indice" id="indice" role="tablist" aria-label="Escolha um mundo"></div>
+  <div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="Tela do mundo"><figure><img alt=""><figcaption></figcaption><button type="button" aria-label="Fechar">×</button></figure></div>
+</div>
+<script src="../comum/lumi/lumi.js"></script>
+<script src="slides.js"></script>
+</body>
+</html>
