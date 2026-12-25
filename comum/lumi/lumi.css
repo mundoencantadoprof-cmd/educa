@@ -1,0 +1,114 @@
+/* Fadinha Lumi: estilos e animações (ver lumi.js). Tudo para em "menos movimento". */
+.lumi{position:relative;display:inline-block;width:var(--lm-largura,220px);aspect-ratio:926/990;pointer-events:none;
+  -webkit-tap-highlight-color:transparent;--lm-fonte:clamp(16px,1.1vw + 9px,23px)}
+.lumi .lm-arte{display:block;width:100%;height:100%;overflow:visible}
+.lumi image{pointer-events:none}
+.lumi .lm-toque{fill:transparent;pointer-events:auto;cursor:pointer}
+.lumi.lm-espelho .lm-arte{transform:scaleX(-1)}
+
+/* troca de pose: uma some enquanto a outra aparece */
+.lumi .lm-cena{transition:opacity .32s ease}
+.lumi .lm-cena.lm-entra,.lumi .lm-cena.lm-sai{opacity:0}
+.lumi .lm-cena.lm-sai{pointer-events:none}
+.lumi .lm-cena.lm-sai .lm-toque{pointer-events:none}
+
+/* tudo que gira usa o próprio ponto (0 0) como eixo */
+.lumi .lm-flutua,.lumi .lm-corpo,.lumi .lm-bate,.lumi .lm-parte,.lumi .lm-palpebra,.lumi .lm-sombra,
+.lumi .lm-cintila,.lumi .lm-sobe,.lumi .lm-bolha,.lumi .lm-aura{transform-box:fill-box;transform-origin:50% 50%}
+.lumi .lm-bate,.lumi .lm-parte{transform-box:view-box;transform-origin:0 0}
+.lumi .lm-corpo{transform-box:view-box;transform-origin:312px 860px}
+
+/* asas: batem devagar; mais rápido quando ela voa */
+.lumi .lm-bate-e{animation:lm-asa-e 1.6s ease-in-out infinite}
+.lumi .lm-bate-d{animation:lm-asa-d 1.6s ease-in-out infinite}
+.lumi .lm-a-voo .lm-bate-e,.lumi .lm-a-voo .lm-bate-d{animation-duration:.42s}
+@keyframes lm-asa-e{0%,100%{transform:rotate(0) scale(1,1)}50%{transform:rotate(-7deg) scale(.86,1)}}
+@keyframes lm-asa-d{0%,100%{transform:rotate(0) scale(1,1)}50%{transform:rotate(-7deg) scale(.86,1)}}
+
+/* corpo: flutua; cada pose tem o seu movimento principal */
+.lumi .lm-flutua{animation:lm-flutua 3.2s ease-in-out infinite alternate}
+.lumi .lm-sombra{animation:lm-sombra 3.2s ease-in-out infinite alternate}
+@keyframes lm-flutua{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+@keyframes lm-sombra{from{transform:scale(1);opacity:.2}to{transform:scale(.9);opacity:.14}}
+.lumi .lm-a-balanca .lm-corpo{animation:lm-balanca 4.6s ease-in-out infinite alternate}
+@keyframes lm-balanca{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}
+.lumi .lm-a-inclina .lm-corpo{animation:lm-inclina 2.4s ease-in-out infinite alternate}
+@keyframes lm-inclina{from{transform:rotate(0)}to{transform:rotate(2deg)}}
+.lumi .lm-a-acena-cabeca .lm-corpo{animation:lm-acena-cabeca 2.2s ease-in-out infinite}
+@keyframes lm-acena-cabeca{0%,100%{transform:rotate(0)}30%{transform:rotate(2.2deg)}60%{transform:rotate(-.6deg)}}
+.lumi .lm-a-pulo .lm-flutua{animation:lm-pulo .9s cubic-bezier(.3,.7,.4,1) infinite alternate}
+.lumi .lm-a-pulo .lm-sombra{animation:lm-sombra-pulo .9s cubic-bezier(.3,.7,.4,1) infinite alternate}
+@keyframes lm-pulo{from{transform:translateY(0)}to{transform:translateY(-34px)}}
+@keyframes lm-sombra-pulo{from{transform:scale(1);opacity:.2}to{transform:scale(.78);opacity:.1}}
+.lumi .lm-a-voo .lm-flutua{animation:lm-voo 1.8s ease-in-out infinite alternate}
+@keyframes lm-voo{from{transform:translate(0,0) rotate(-1deg)}to{transform:translate(6px,-22px) rotate(2deg)}}
+
+/* mãos e varinha recortadas: mexem sozinhas */
+.lumi .lm-p-aceno{animation:lm-aceno .9s ease-in-out infinite alternate}
+@keyframes lm-aceno{from{transform:rotate(-14deg)}to{transform:rotate(12deg)}}
+.lumi .lm-p-aponta{animation:lm-aponta 1.3s ease-in-out infinite}
+@keyframes lm-aponta{0%,100%{transform:rotate(0) translateX(0)}50%{transform:rotate(-5deg) translateX(5px)}}
+.lumi .lm-p-gesto{animation:lm-gesto 2s ease-in-out infinite}
+@keyframes lm-gesto{0%,100%{transform:rotate(0)}40%{transform:rotate(-10deg)}70%{transform:rotate(3deg)}}
+.lumi .lm-p-mexe{animation:lm-mexe .45s ease-in-out infinite alternate}
+@keyframes lm-mexe{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+.lumi .lm-p-varinha{animation:lm-varinha .45s ease-in-out infinite alternate}
+@keyframes lm-varinha{from{transform:rotate(-7deg)}to{transform:rotate(6deg)}}
+
+/* olhos: pálpebra desce e sobe (o JavaScript escolhe a hora) */
+.lumi .lm-palpebra{transform-box:view-box;transform-origin:0 0}
+.lumi .lm-pisca .lm-palpebra{animation:lm-pisca .19s ease-in-out}
+@keyframes lm-pisca{0%,100%{transform:translateY(var(--sobe))}45%,55%{transform:translateY(0)}}
+
+/* brilhos (somem na baixa estimulação: classe me-enfeite) */
+.lumi .lm-cintila{animation:lm-cintila 2.2s ease-in-out infinite}
+@keyframes lm-cintila{0%,100%{transform:scale(.4) rotate(0);opacity:.2}50%{transform:scale(1) rotate(20deg);opacity:1}}
+.lumi .lm-sobe{animation:lm-sobe 2.4s ease-out infinite}
+@keyframes lm-sobe{0%{transform:translateY(0) scale(.5);opacity:0}30%{opacity:1}100%{transform:translateY(-90px) scale(1);opacity:0}}
+.lumi .lm-bolha{animation:lm-bolha 3s ease-in-out infinite}
+@keyframes lm-bolha{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1)}}
+.lumi .lm-aura{animation:lm-aura 2.6s ease-in-out infinite alternate}
+@keyframes lm-aura{from{opacity:.55;transform:scale(.9)}to{opacity:1;transform:scale(1.06)}}
+
+/* falando: cabeça balança de leve; toque: pulinho */
+.lumi.lm-falando .lm-arte{animation:lm-fala .5s ease-in-out infinite alternate}
+.lumi.lm-espelho.lm-falando .lm-arte{animation-name:lm-fala-esp}
+@keyframes lm-fala{from{transform:rotate(-.8deg)}to{transform:rotate(.8deg)}}
+@keyframes lm-fala-esp{from{transform:scaleX(-1) rotate(-.8deg)}to{transform:scaleX(-1) rotate(.8deg)}}
+.lumi.lm-pulinho{animation:lm-pulinho .55s cubic-bezier(.3,1.6,.5,1)}
+@keyframes lm-pulinho{0%{transform:translateY(0)}40%{transform:translateY(-6%)}100%{transform:translateY(0)}}
+
+/* balão de fala: arredondado, ligado à Lumi por uma pontinha */
+.lumi .lm-balao{position:absolute;z-index:2;width:max-content;max-width:var(--lm-balao-largura,15em);
+  font:800 var(--lm-fonte)/1.18 "Baloo 2",Nunito,system-ui,sans-serif;letter-spacing:.02em;color:#1B2A5E;
+  text-transform:uppercase;text-align:center;padding:.6em .95em .55em;border-radius:1.2em;
+  background:linear-gradient(180deg,#fff 0%,#FFF9FD 60%,#FCEFFA 100%);
+  border:3px solid #F4B7D3;box-shadow:0 6px 0 rgba(203,120,170,.22),0 10px 24px rgba(40,30,90,.14);
+  opacity:0;transform:scale(.6);transition:opacity .25s ease,transform .35s cubic-bezier(.3,1.5,.5,1);pointer-events:none}
+.lumi .lm-balao.lm-mostra{opacity:1;transform:scale(1)}
+.lumi .lm-balao::before{content:"";position:absolute;width:22px;height:22px;background:#FFFBFD;
+  border:3px solid #F4B7D3;border-top:0;border-left:0;border-radius:0 0 7px 0}
+.lumi .lm-balao::after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,#FFF6C2,#FFD54F 55%,#F2A81D);box-shadow:0 0 0 3px #fff}
+/* à direita da cabeça */
+.lumi[data-balao="direita"] .lm-balao{left:84%;top:4%;transform-origin:0 70%}
+.lumi[data-balao="direita"] .lm-balao::before{left:-13px;top:58%;transform:rotate(135deg)}
+.lumi[data-balao="direita"] .lm-balao::after{right:-6px;top:-6px}
+/* à esquerda */
+.lumi[data-balao="esquerda"] .lm-balao{right:84%;top:4%;transform-origin:100% 70%}
+.lumi[data-balao="esquerda"] .lm-balao::before{right:-13px;top:58%;transform:rotate(-45deg)}
+.lumi[data-balao="esquerda"] .lm-balao::after{left:-6px;top:-6px}
+/* em cima */
+.lumi[data-balao="cima"] .lm-balao{left:50%;bottom:98%;translate:-50% 0;transform-origin:50% 100%}
+.lumi[data-balao="cima"] .lm-balao::before{left:calc(50% - 11px);bottom:-13px;transform:rotate(45deg)}
+.lumi[data-balao="cima"] .lm-balao::after{right:-6px;top:-6px}
+/* embaixo */
+.lumi[data-balao="baixo"] .lm-balao{left:50%;top:96%;translate:-50% 0;transform-origin:50% 0}
+.lumi[data-balao="baixo"] .lm-balao::before{left:calc(50% - 11px);top:-13px;transform:rotate(-135deg)}
+.lumi[data-balao="baixo"] .lm-balao::after{right:-6px;top:-6px}
+
+/* menos movimento: para tudo o que é contínuo (a base comum põe html.me-calmo) */
+.lumi.lm-calmo *,html.me-calmo .lumi *,.lumi.lm-calmo,html.me-calmo .lumi{animation:none!important}
+.lumi.lm-calmo .lm-balao,html.me-calmo .lumi .lm-balao{transition:opacity .2s ease}
+@media (prefers-reduced-motion:reduce){.lumi *,.lumi{animation:none!important}}
+html.me-baixo .lumi .me-enfeite,.lumi.lm-baixo .me-enfeite{display:none}
