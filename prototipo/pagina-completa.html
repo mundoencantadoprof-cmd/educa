@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protótipo: página inicial completa · Mundo Encantado</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="../prototipo-secoes/secoes.css">
+<style>
+/* página completa do protótipo: o mapa novo (prototipo/index.html) entra no lugar dele */
+body{margin:0;background:#FFF8EC}
+.pc-mapa{display:block;width:100%;height:56.25vw;min-height:320px;border:0;background:#8ED0FA}
+@media (orientation:portrait){.pc-mapa{height:min(177.78vw,calc(100svh - 40px))}}
+/* faixa bege reta (sem ondinhas) com os botões do mapa; o mapa começa logo abaixo */
+.lv-topo{position:relative;z-index:3}
+.lv-topo::after{display:none!important}
+.lv-topo #som{display:none}
+.pc-faixa{position:relative;z-index:2;background:var(--lv-papel,#FFF8EC);border-bottom:3px solid #EAD6AE;box-shadow:0 6px 14px rgba(27,42,94,.10)}
+.pc-controles{max-width:1240px;margin:0 auto;padding:6px 22px 10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;min-height:56px}
+.pc-controles:empty{display:none}
+.pc-controles .bt{width:48px;height:48px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;background:#fff;box-shadow:0 2px 0 rgba(27,42,94,.14),0 4px 10px rgba(27,42,94,.12)}
+.pc-controles .bt svg{width:58%;height:58%}
+.pc-controles .bt[aria-pressed="false"] .on,.pc-controles .bt[aria-pressed="true"] .off{display:none}
+.pc-controles .vol{display:flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:0 14px;height:48px;box-shadow:0 2px 0 rgba(27,42,94,.14)}
+.pc-controles .vol input{width:110px;accent-color:#2490D6}
+.pc-controles .adultos{height:48px;border-radius:999px;padding:0 18px;display:inline-flex;align-items:center;text-decoration:none;color:#1B2A5E;font:800 16px Nunito,sans-serif;background:#fff;box-shadow:0 2px 0 rgba(27,42,94,.14)}
+.pc-controles .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:600px){.pc-controles{gap:6px;padding:4px 10px 8px}.pc-controles .bt{width:42px;height:42px}.pc-controles .vol{display:none}.pc-controles .adultos{display:none}}
+#mapa{position:relative;z-index:1;line-height:0}
+/* fala da Lumi na faixa bege, nunca em cima dos mundos */
+.pc-fala{max-width:900px;margin:0 auto;padding:0 22px 12px;display:flex;align-items:center;gap:12px}
+.pc-fala img{width:54px;height:auto;flex:none;filter:drop-shadow(0 3px 4px rgba(27,42,94,.2))}
+.pc-fala p{margin:0;flex:1;background:#fff;border-radius:18px;padding:10px 18px;font:800 clamp(15px,1.5vw,19px)/1.35 Nunito,sans-serif;color:#1B2A5E;box-shadow:0 0 0 3px #B394F0,0 6px 14px rgba(135,82,200,.18);letter-spacing:.3px}
+.pc-pisca p{animation:pcFala .35s ease-out}
+@keyframes pcFala{from{transform:scale(.96);opacity:.4}to{transform:none;opacity:1}}
+@media (max-width:600px){.pc-fala{padding:0 10px 8px}.pc-fala img{width:40px}.pc-fala p{font-size:14px;padding:8px 12px}}
+[hidden]{display:none!important}
+</style>
+<script src="/config.js"></script>
+<script>if(window.ME_CONFIG&&ME_CONFIG.venda===false)document.documentElement.classList.add('sem-venda');</script>
+</head>
+<body id="topo">
+
+<header class="lv-topo">
+ <div class="lv-barra">
+  <a class="lv-marca" href="#topo" aria-label="Coleção Mundo Encantado, início">
+    <img src="/logo-ceu.webp" width="64" height="64" alt="">
+    <span>Mundo <span class="wm"><i style="color:#EE4F7B">E</i><i style="color:#F7A823">n</i><i style="color:#3FA535">c</i><i style="color:#2490D6">a</i><i style="color:#8752C8">n</i><i style="color:#16A3B0">t</i><i style="color:#EE4F7B">a</i><i style="color:#F7A823">d</i><i style="color:#3FA535">o</i></span><small>Coleção para 4 e 5 anos</small></span>
+  </a>
+  <div class="lv-acoes">
+    <button class="lv-redondo" id="som" type="button" aria-pressed="true" aria-label="Ligar ou desligar o som"><span class="on" data-arte="somLigado"></span><span class="off" data-arte="somDesligado"></span></button>
+    <button class="lv-redondo lv-so-venda" id="abrirCarrinho" type="button" aria-label="Abrir carrinho"><span data-arte="sacola"></span><span class="qtd" id="qtd">0</span></button>
+  </div>
+  <nav class="lv-menu" aria-label="Seções">
+    <a href="#mapa"><span data-arte="mapa"></span>Mundos</a>
+    <a href="#orientacoes"><span data-arte="livro"></span>Como usar</a>
+    <a href="#objetivos"><span data-arte="broto"></span>Objetivos</a>
+    <a href="#redes"><span data-arte="escola"></span>Prefeituras</a>
+    <a class="pc-educador" href="../educador/" hidden><span data-arte="livro"></span>Portal do Educador</a>
+    <a class="lv-so-venda" href="#loja"><span data-arte="sacola"></span>Loja</a>
+  </nav>
+ </div>
+</header>
+
+<div class="pc-faixa"><div class="pc-controles" id="pcControles" role="toolbar" aria-label="Botões do mapa"></div>
+ <div class="pc-fala" id="pcFala" role="status" aria-live="polite"><img src="../comum/lumi/img/boas-vindas.webp" alt="" width="626" height="860"><p class="pc-fala-texto">OLÁ! EU SOU A FADINHA LUMI. TOQUE NUM LUGAR DO MAPA PARA BRINCAR!</p></div></div>
+<section id="mapa" aria-label="Mapa dos mundos"><iframe class="pc-mapa" src="index.html" title="Mapa dos mundos: toque num mundo para brincar" allow="fullscreen; autoplay"></iframe></section>
+
+<main class="lv-livro">
+
+  <!-- 1. A COLEÇÃO -->
+  <section class="lv-sec" id="colecao" aria-labelledby="lvTitColecao">
+   <div class="lv-in">
+    <div class="lv-centro">
+      <p class="lv-olho">A coleção</p>
+      <h2 class="lv-tit" id="lvTitColecao">Seis mundos para aprender brincando</h2>
+      <p class="lv-lead">Letras, números, festas do Brasil, natureza, sentimentos e cuidados com o corpo. Cada mundo tem um mascote, brincadeiras curtas e fichas para continuar na sala ou em casa.</p>
+    </div>
+    <div class="lv-cena">
+      <img class="lv-img" src="../prototipo-secoes/img/livro-aberto.webp" width="1400" height="1244" loading="lazy" decoding="async" alt="Livro aberto com um castelo, árvores, um caminho de pedras e um arco-íris saindo das páginas">
+      <p class="lv-nota" style="--nc:#C0335E"><span data-arte="seta"></span><b>Tudo é falado</b><span>Os comandos são lidos em voz alta. A criança brinca antes de saber ler.</span></p>
+      <p class="lv-nota" style="--nc:#2A7A22"><span data-arte="seta"></span><b>Com a BNCC</b><span>Cada brincadeira indica o objetivo de aprendizagem da Educação Infantil que trabalha.</span></p>
+      <p class="lv-nota" style="--nc:#985E00"><span data-arte="seta"></span><b>Aqui só se ganha</b><span>Estrelas e figurinhas mostram o caminho feito. Ninguém perde ponto nem fica para trás.</span></p>
+      <p class="lv-nota" style="--nc:#0E747E"><span data-arte="seta"></span><b>Sem anúncios</b><span>Não pedimos cadastro da criança. O progresso fica guardado só no aparelho.</span></p>
+    </div>
+   </div>
+   <span class="lv-borboleta lv-voa" style="left:7%;top:150px" data-arte="borboleta:rosa"></span>
+   <span class="lv-borboleta lv-voa" style="right:9%;top:110px;animation-delay:-3s" data-arte="borboleta:azul"></span>
+  </section>
+
+  <!-- 2. COMO USAR -->
+  <section class="lv-sec" id="orientacoes" aria-labelledby="lvTitOri">
+   <div class="lv-in">
+    <div class="lv-centro">
+      <p class="lv-olho">Orientações</p>
+      <h2 class="lv-tit" id="lvTitOri">Como brincar junto com a criança</h2>
+      <p class="lv-lead">Poucos minutos por dia e um adulto por perto fazem toda a diferença.</p>
+    </div>
+    <div class="lv-marcadores abas" role="tablist" aria-label="Para quem">
+      <button role="tab" id="abaFam" aria-controls="pFam" aria-selected="true" type="button" style="--mc:#E2416C"><img src="../prototipo-secoes/img/familia.webp" alt="" width="58" height="58" loading="lazy">Para famílias</button>
+      <button role="tab" id="abaProf" aria-controls="pProf" aria-selected="false" type="button" tabindex="-1" style="--mc:#2179BE"><img src="../prototipo-secoes/img/roda.webp" alt="" width="58" height="58" loading="lazy">Para professores</button>
+    </div>
+    <div class="lv-pagina" role="tabpanel" id="pFam" aria-labelledby="abaFam">
+      <img class="lv-img" src="../prototipo-secoes/img/familia.webp" width="1400" height="1233" loading="lazy" decoding="async" alt="Mãe e filha numa almofada grande olhando um tablet, com um gatinho dormindo ao lado">
+      <ol class="lv-trilha">
+        <li><span class="lv-pedra" data-arte="pedra:1"></span><div><b>Brinque junto</b><p>Nos primeiros dias, sente ao lado. Mostre como tocar, ouvir e repetir. Aos poucos a criança ganha autonomia.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:2"></span><div><b>Pouco tempo, todo dia</b><p>De 15 a 20 minutos por vez bastam. A Sociedade Brasileira de Pediatria recomenda, de 2 a 5 anos, até 1 hora de tela por dia, sempre com um adulto por perto.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:3"></span><div><b>Errar faz parte</b><p>Não corrija na hora. O mascote ajuda e a brincadeira dá outra chance. Comemore o esforço, não só o acerto.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:4"></span><div><b>Leve para a vida</b><p>Depois de brincar, procurem juntos letras nos rótulos, números na rua e cores na natureza.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:5"></span><div><b>Converse</b><p>Pergunte: “do que você mais gostou?”. Contar o que fez organiza o pensamento.</p></div></li>
+      </ol>
+    </div>
+    <div class="lv-pagina" role="tabpanel" id="pProf" aria-labelledby="abaProf" hidden>
+      <img class="lv-img" src="../prototipo-secoes/img/roda.webp" width="1400" height="1232" loading="lazy" decoding="async" alt="Professora sentada num tapete redondo com quatro crianças, uma delas segurando um tablet">
+      <ol class="lv-trilha">
+        <li><span class="lv-pedra" data-arte="pedra:1"></span><div><b>Planeje por trilha</b><p>Uma trilha por semana. Cada brincadeira tem ficha com materiais, passo a passo e perguntas para a roda.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:2"></span><div><b>Roda e pequenos grupos</b><p>Projete na TV para a turma toda ou use um tablet com 3 ou 4 crianças: uma toca, as outras ajudam e conferem.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:3"></span><div><b>Do digital para o concreto</b><p>Antes ou depois da tela, brinque com o corpo: crachás, cartazes, contagem com objetos, dança e pintura.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:4"></span><div><b>Observe e registre</b><p>Anote os avanços no portfólio. As estrelas e figurinhas ajudam a ver o percurso de cada criança.</p></div></li>
+        <li><span class="lv-pedra" data-arte="pedra:5"></span><div><b>Todas as crianças</b><p>Tudo é lido em voz alta, sem tempo limite, com letras grandes e opção de alto contraste. Envie a ficha para casa e aproxime a família.</p></div></li>
+      </ol>
+      <p class="pc-educador" hidden><a class="lv-botao" href="../educador/">Abrir o Portal do Educador</a></p>
+    </div>
+   </div>
+  </section>
+
+  <!-- 3. OBJETIVOS (BNCC) -->
+  <section class="lv-sec" id="objetivos" aria-labelledby="lvTitObj">
+   <div class="lv-in">
+    <div class="lv-centro">
+      <p class="lv-olho">Objetivos pedagógicos</p>
+      <h2 class="lv-tit" id="lvTitObj">O que a criança desenvolve em cada mundo</h2>
+      <p class="lv-lead">Os mundos seguem os direitos de aprendizagem e os campos de experiência da Base Nacional Comum Curricular para crianças pequenas (4 anos a 5 anos e 11 meses).</p>
+    </div>
+    <div class="lv-varal">
+      <ul class="lv-bandeiras" aria-label="Direitos de aprendizagem">
+        <li style="--bc:#C42F5A;--r:-3deg">Conviver</li><li style="--bc:#A85A00;--r:2deg;--d:-1s">Brincar</li><li style="--bc:#2C7F24;--r:-1deg;--d:-2s">Participar</li><li style="--bc:#1F6FB2;--r:3deg;--d:-3s">Explorar</li><li style="--bc:#7A45BC;--r:-2deg;--d:-4s">Expressar</li><li style="--bc:#0B737D;--r:2deg;--d:-5s">Conhecer-se</li>
+      </ul>
+    </div>
+    <div class="lv-caderno">
+      <div class="lv-folha" id="lvFolha"><span class="lv-espiral" aria-hidden="true"></span><span class="lv-fita" aria-hidden="true"></span></div>
+      <div class="lv-abas-mundo" id="lvAbasMundo" role="tablist" aria-label="Mundos" aria-orientation="vertical"></div>
+    </div>
+    <p class="lv-rodape-folha lv-centro">Os códigos, como EI03EF09, são os objetivos de aprendizagem da BNCC.</p>
+   </div>
+  </section>
+
+  <!-- 4. PREFEITURAS E ESCOLAS -->
+  <section class="lv-sec" id="redes" aria-labelledby="lvTitRedes">
+   <div class="lv-in">
+    <div class="lv-abre">
+      <div>
+        <p class="lv-olho">Para prefeituras e escolas</p>
+        <h2 class="lv-tit" id="lvTitRedes">A coleção em todas as turmas da rede</h2>
+        <p class="lv-lead">A secretaria leva a coleção para as turmas de Educação Infantil do município, com formação para os professores e acompanhamento das escolas. A versão para redes está em preparação.</p>
+      </div>
+      <img class="lv-img" src="../prototipo-secoes/img/escola.webp" width="1400" height="1348" loading="lazy" decoding="async" alt="Escolinha de telhado vermelho com sino, jardim, macieira e escorregador">
+    </div>
+
+    <div class="lv-carta">
+      <h3>O que a rede recebe</h3>
+      <ul class="lv-recebe">
+        <li><span data-arte="recebe.tela"></span><b>Uso nas escolas</b><span>Abre no navegador do tablet, do computador ou da TV da sala, sem instalar nada. Para a turma toda ou pequenos grupos.</span></li>
+        <li><span data-arte="recebe.prancheta"></span><b>Área do professor</b><span>Turmas com código de entrada, atividades para projetar na sala e o progresso de cada criança.</span></li>
+        <li><span data-arte="recebe.livros"></span><b>Formação dos professores</b><span>Curso curto, sequências didáticas e fichas para imprimir.</span></li>
+        <li><span data-arte="recebe.broto"></span><b>Alinhado à BNCC</b><span>Cada brincadeira indica o objetivo que trabalha. Relatórios por campo de experiência, sem nota e sem ranking.</span></li>
+        <li><span data-arte="recebe.vila"></span><b>Painel da secretaria</b><span>Escolas, turmas e uso da rede num lugar só, para planejar e prestar contas. Em preparação.</span></li>
+        <li><span data-arte="recebe.cadeado"></span><b>Dados protegidos</b><span>Sem anúncios. Só o primeiro nome da criança, contrato conforme a LGPD e dados apagados ao fim do contrato.</span></li>
+      </ul>
+    </div>
+
+    <h3 class="lv-caminho-tit">Como funciona a adesão</h3>
+    <div class="lv-caminho-wrap"><span data-arte="estrada"></span>
+    <ol class="lv-caminho">
+      <li><span class="lv-placa"><span data-arte="placa"></span><span>1</span></span><b>Proposta</b><p>A secretaria conta quantas escolas e crianças tem e recebe uma proposta.</p></li>
+      <li><span class="lv-placa"><span data-arte="placa"></span><span>2</span></span><b>Apresentação</b><p>Mostramos a coleção para a equipe pedagógica.</p></li>
+      <li><span class="lv-placa"><span data-arte="placa"></span><span>3</span></span><b>Piloto</b><p>Algumas turmas usam primeiro, com acompanhamento.</p></li>
+      <li><span class="lv-placa"><span data-arte="placa"></span><span>4</span></span><b>Toda a rede</b><p>Licença por escola, que vale para todas as turmas e professores.</p></li>
+    </ol></div>
+
+    <div class="lv-postal">
+      <span data-arte="envelope"></span>
+      <div><h3>Quer levar para o seu município?</h3><p>Conte quantas escolas e crianças a rede tem. Respondemos com uma proposta.</p></div>
+      <a class="lv-botao" href="mailto:mundo.encantado.prof@gmail.com?subject=Proposta%20para%20rede%20de%20ensino&body=Ol%C3%A1%21%20Tenho%20interesse%20na%20Cole%C3%A7%C3%A3o%20Mundo%20Encantado%20para%20a%20rede.%0A%0AMunic%C3%ADpio%20ou%20escola%3A%0AN%C3%BAmero%20de%20escolas%3A%0AN%C3%BAmero%20de%20crian%C3%A7as%20de%204%20e%205%20anos%3A%0ANome%20e%20cargo%3A%0ATelefone%3A">Pedir proposta</a>
+    </div>
+   </div>
+  </section>
+
+  <!-- 5. LOJA: continua igual no index.html (escondida enquanto config.js tiver venda:false) -->
+</main>
+
+<footer class="lv-rodape">
+ <div class="lv-rd-cena">
+  <a class="lv-rd-marca" href="#topo" aria-label="Coleção Mundo Encantado, voltar ao início">
+    <img src="/logo-ceu.webp" width="118" height="118" alt="">
+    <span>Brincadeiras para a Educação Infantil, 4 e 5 anos, alinhadas à BNCC</span>
+  </a>
+  <div class="lv-poste">
+    <nav aria-label="Atalhos">
+      <a href="#mapa">Mundos</a>
+      <a href="#orientacoes">Como usar</a>
+      <a href="#objetivos">Objetivos</a>
+      <a href="#redes">Prefeituras</a>
+      <a class="lv-so-venda" href="#loja">Loja</a>
+      <a href="/sobre.html">Quem somos</a>
+    </nav>
+    <span class="lv-pau" aria-hidden="true"></span>
+  </div>
+  <div class="lv-rd-contato">
+    <p class="lv-rd-s">Fale com a gente</p>
+    <p><a href="mailto:mundo.encantado.prof@gmail.com">mundo.encantado.prof@gmail.com</a></p>
+  </div>
+  <div class="lv-flores" data-arte="canteiro" aria-hidden="true"></div>
+ </div>
+ <div class="lv-terra">
+  <div class="lv-in">
+   <nav aria-label="Documentos"><a href="/termos.html">Termos de uso</a><a href="/privacidade.html">Política de privacidade</a><a href="/privacidade-alfabetizando.html">Privacidade do app Alfabetizando</a><a href="/sobre.html">Quem somos e contato</a></nav>
+   <p><b>WL EDUCAÇÃO, TECNOLOGIA E INOVAÇÃO LTDA</b> · CNPJ 70.294.051/0001-59 · Rua Bolívia, 88, Jardim América, Tupã-SP, CEP 17605-310</p>
+   <p class="lv-copy">© 2026 WL EDUCAÇÃO, TECNOLOGIA E INOVAÇÃO LTDA. Todos os direitos reservados.</p>
+  </div>
+ </div>
+</footer>
+
+<script src="../prototipo-secoes/secoes.js"></script>
+<script>
+/* Cópia exata dos dados do index.html (MUNDOS e OBJ). Na junção, usar os do próprio index.html. */
+const MUNDOS=[
+  {id:'letras',tema:'Alfabetização',titulo:'Brincando com as Letras',cor:'#EE4F7B'},
+  {id:'numeros',tema:'Matemática',titulo:'O Reino dos Números',cor:'#F7A823'},
+  {id:'bau',tema:'Cultura',titulo:'Baú das Tradições',cor:'#8752C8'},
+  {id:'ambiente',tema:'Meio ambiente',titulo:'Guardiões Mirins da Natureza',cor:'#3FA535'},
+  {id:'emocoes',tema:'Emoções',titulo:'O Jardim das Emoções',cor:'#F28AB2'},
+  {id:'saude',tema:'Saúde',titulo:'Turminha do Bem-Estar',cor:'#E5484D'}
+];
+const OBJ={
+ letras:{campos:['Escuta, fala, pensamento e imaginação','O eu, o outro e o nós'],metas:[['Reconhecer o próprio nome, as letras dele e os nomes dos colegas.',''],['Levantar hipóteses sobre a escrita e escrever do seu jeito.','EI03EF09'],['Ouvir, recontar e brincar com parlendas, contos e cantigas.','EI03EF01']]},
+ numeros:{campos:['Espaços, tempos, quantidades, relações e transformações'],metas:[['Relacionar números às quantidades e reconhecer o antes, o depois e o entre.','EI03ET07'],['Classificar objetos e figuras pelas semelhanças e diferenças.','EI03ET05'],['Comparar tamanhos, alturas e pesos no dia a dia.','EI03ET08']]},
+ bau:{campos:['O eu, o outro e o nós','Traços, sons, cores e formas'],metas:[['Mostrar interesse e respeito por diferentes culturas e modos de vida.','EI03EO06'],['Usar sons, músicas e instrumentos em festas e brincadeiras.','EI03TS01'],['Conhecer brinquedos, comidas e festas tradicionais do Brasil.','']]},
+ ambiente:{campos:['Espaços, tempos, quantidades, relações e transformações','O eu, o outro e o nós'],metas:[['Buscar informações sobre a natureza e sobre como cuidar dela.','EI03ET03'],['Observar mudanças nas plantas, na água e nos materiais.','EI03ET02'],['Criar hábitos de cuidado: economizar água e separar o lixo.','']]},
+ emocoes:{campos:['O eu, o outro e o nós'],metas:[['Comunicar ideias e sentimentos a pessoas e grupos.','EI03EO04'],['Usar o respeito para resolver conflitos.','EI03EO07'],['Reconhecer alegria, medo, raiva e tristeza em si e nos outros.','']]},
+ saude:{campos:['Corpo, gestos e movimentos'],metas:[['Adotar hábitos de higiene, alimentação e cuidado com o corpo.','EI03CG04'],['Controlar o corpo em brincadeiras, jogos e danças.','EI03CG02'],['Entender a importância do sono, da água e do movimento.','']]},
+};
+LV.iniciar();
+/* botões do mapa na faixa bege: cópias que acionam os botões de dentro do mapa */
+(function(){const fr=document.querySelector('.pc-mapa'),alvo=document.getElementById('pcControles');
+ function ligar(){let d;try{d=fr.contentDocument}catch(e){return}const barra=d&&d.querySelector('.barra');if(!barra||alvo.childElementCount)return;
+  [...barra.children].forEach(o=>{const c=o.cloneNode(true);c.removeAttribute('id');c.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));
+   if(o.classList.contains('vol')){const ci=c.querySelector('input'),oi=o.querySelector('input');ci.value=oi.value;ci.addEventListener('input',()=>{oi.value=ci.value;oi.dispatchEvent(new Event('input',{bubbles:true}));});}
+   else c.addEventListener('click',e=>{e.preventDefault();if(o.id==='bTela'){const f=document.fullscreenElement?document.exitFullscreen():fr.requestFullscreen&&fr.requestFullscreen();if(f&&f.catch)f.catch(()=>{});return;}o.click();setTimeout(()=>{['aria-pressed','aria-label','title'].forEach(a=>{if(o.hasAttribute(a))c.setAttribute(a,o.getAttribute(a));});},60);});
+   alvo.appendChild(c);});
+  pcTopo();}
+ fr.addEventListener('load',()=>setTimeout(ligar,300));setTimeout(ligar,1500);})();
+/* Portal do Educador: os links só aparecem quando a pasta educador/ existir no site (PR 15) */
+fetch('../educador/',{method:'HEAD'}).then(r=>{if(r.ok)document.querySelectorAll('.pc-educador').forEach(e=>e.hidden=false);}).catch(()=>{});
+/* o mapa ocupa a tela que sobra abaixo do menu */
+const pcTopo=()=>{const h=document.querySelector(".lv-topo"),fx=document.querySelector(".pc-faixa");document.documentElement.style.setProperty("--pc-topo",((h?h.offsetHeight:0)+(fx?fx.offsetHeight:0))+"px");};pcTopo();addEventListener("resize",pcTopo);
+LV.objetivos(MUNDOS,OBJ);
+/* som do protótipo: só alterna o desenho (no index.html o botão já tem o seu código) */
+document.getElementById('som').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');};
+</script>
+</body>
+</html>
