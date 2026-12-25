@@ -1,0 +1,22 @@
+/* Arte final (centrooeste): ilustrações em brasil/img/. Substitui o desenho provisório do mesmo id. */
+window.BR_ARTE = window.BR_ARTE || {};
+BR_ARTE['fundo_centrooeste'] = '/brasil/img/fundo_centrooeste.webp';
+BR_ARTE['tuiuiu'] = '/brasil/img/tuiuiu.webp';
+BR_ARTE['onca'] = '/brasil/img/onca.webp';
+BR_ARTE['capivara'] = '/brasil/img/capivara.webp';
+BR_ARTE['jacare'] = '/brasil/img/jacare.webp';
+BR_ARTE['ipe'] = '/brasil/img/ipe.webp';
+BR_ARTE['cachoeira'] = '/brasil/img/cachoeira.webp';
+BR_ARTE['pequizeiro'] = '/brasil/img/pequizeiro.webp';
+BR_ARTE['buriti'] = '/brasil/img/buriti.webp';
+BR_ARTE['chalana'] = '/brasil/img/chalana.webp';
+BR_ARTE['cidade_co'] = '/brasil/img/cidade_co.webp';
+BR_ARTE['arrozpequi'] = '/brasil/img/arrozpequi.webp';
+BR_ARTE['ing_pequi'] = '/brasil/img/ing_pequi.webp';
+BR_ARTE['ing_frango'] = '/brasil/img/ing_frango.webp';
+BR_ARTE['ing_cheiroverde'] = '/brasil/img/ing_cheiroverde.webp';
+BR_ARTE['violacocho'] = '/brasil/img/violacocho.webp';
+BR_ARTE['ganza'] = '/brasil/img/ganza.webp';
+BR_ARTE['mocho'] = '/brasil/img/mocho.webp';
+BR_ARTE['danca_siriri'] = '/brasil/img/danca_siriri.webp';
+BR_ARTE['danca_cururu'] = '/brasil/img/danca_cururu.webp';
