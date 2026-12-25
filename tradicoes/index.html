@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baú das Tradições · Coleção Mundo Encantado</title>
+<meta name="description" content="Baú das Tradições: lendas, parlendas, adivinhas e manifestações populares do Brasil em 10 brincadeiras com dois níveis (Pré I e Pré II). Coleção Mundo Encantado.">
+<meta name="author" content="Profa. Dra. Sandra Medina Benini">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%238752C8'/%3E%3Crect x='20' y='44' width='60' height='36' rx='6' fill='%23F7C53A'/%3E%3Cpath d='M20 46q0-24 30-24t30 24z' fill='%23FFE27A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="/comum/mundo.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" title="Voltar para o portal"><img src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado"><span>Baú das Tradições<small>Coleção Mundo Encantado</small></span></a>
+    <div class="top-act">
+      <a class="chip" href="/">← Portal</a>
+      <button class="chip" id="btnMapa" type="button" hidden>← Vila</button>
+      <span class="chip nivel" id="nivelPill" title="Nível escolhido pelo adulto"></span>
+      <span class="starpill" id="starPill" title="Estrelas conquistadas"><span id="starIco"></span><b id="starN">0</b></span>
+      <button class="iconbtn" id="btnSom" type="button" aria-pressed="true" aria-label="Ligar ou desligar o som" hidden></button>
+      <button class="chip" id="btnProf" type="button">Para educadores</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- ===== a vila ===== -->
+  <section id="v-vila">
+    <div class="cab">
+      <div class="lumi tata" id="cabTata" role="button" tabindex="0" aria-label="Tatá, o tatu-bola"></div>
+      <div class="balao">
+        <h1 class="kid" id="ola">Olá!</h1>
+        <p class="sub kid" id="olaSub">Siga o caminho da vila e abra o baú das tradições!</p>
+        <div class="acoes"><button class="btn sm" id="olaOuvir" type="button">▶ Ouvir</button><button class="btn sm go" id="olaIr" type="button">Começar ➜</button></div>
+      </div>
+    </div>
+    <div class="progresso"><span class="kid">Minha trilha</span><div class="barra"><i id="barra"></i></div><b id="progTxt">0 de 10</b></div>
+    <div class="mapa" id="mapa"><svg class="cena" id="cena" aria-hidden="true"></svg></div>
+    <div class="fimtrilha" id="fimTrilha" hidden></div>
+    <p class="nota">Professoras, professores e famílias: as propostas para a sala, os objetivos da BNCC e as adaptações estão em <button type="button" id="notaProf">Para educadores</button>. O nível (Pré I ou Pré II) se troca na engrenagem, no canto da tela.</p>
+  </section>
+
+  <!-- ===== brincadeira ===== -->
+  <section id="v-jogo" hidden>
+    <div class="gbar">
+      <button class="btn soft sm" id="voltar" type="button"><img class="ico-bt" src="img/bau.webp" alt="">Vila</button>
+      <h2 class="kid" id="jTitulo"></h2>
+      <button class="round" id="ouvir" type="button" aria-label="Ouvir de novo"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#fff"/><path d="M16 8q3 4 0 8M18.5 5.5q5 6.5 0 13" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="fala-jogo">
+      <div class="lumi tata" id="jTata" role="button" tabindex="0" aria-label="Pedir ajuda ao Tatá"></div>
+      <div class="balao" aria-live="polite"><p id="jFala"></p><div class="pontos" id="jPontos" aria-hidden="true"></div></div>
+    </div>
+    <div class="palco" id="palco"></div>
+    <details class="dica"><summary>Para o adulto</summary><p id="jDica"></p></details>
+  </section>
+
+  <!-- ===== educadores ===== -->
+  <section id="v-prof" class="prof" hidden>
+    <button class="btn sm soft" id="profVoltar" type="button">← Voltar para a vila</button>
+    <h1>Para educadores</h1>
+    <p class="lead">O Baú das Tradições faz parte do mapa Brasil Encantado. São 10 brincadeiras sobre folclore, lendas, parlendas, adivinhas e manifestações populares, para crianças de 4 e 5 anos. Cada brincadeira tem dois níveis: <b>Pré I (4 anos)</b>, com menos alternativas e comandos curtos, e <b>Pré II (5 anos)</b>, com mais alternativas, sequências maiores e comandos de duas etapas. O personagem do mundo é o <b>Tatá</b>, um tatu-bola contador de causos; a fadinha Lumi recebe a criança na vila.</p>
+    <div id="nivelEdu" class="ficha" style="border-left-color:#16A3B0"></div>
+    <div id="fichas"></div>
+    <p class="lead" style="margin-top:18px">Cantigas, parlendas e adivinhas marcadas como "domínio público" vêm da tradição popular. As histórias e os versos restantes são textos originais da coleção. As lendas são recontadas de forma suave, sem sustos.</p>
+  </section>
+</main>
+
+<footer class="rodape-site">
+  <div class="wrap">
+    <div style="display:flex;gap:14px;align-items:center"><img src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado"><div><b style="font-family:var(--brand);font-size:22px">Baú das Tradições</b><br><span style="font-family:var(--script);color:var(--c5)">Coleção Mundo Encantado</span></div></div>
+    <p class="cred">Educação Infantil · Pré I e Pré II · alinhado à BNCC<br>Elaboração: <b>Profa. Dra. Sandra Medina Benini</b><br>Contato: <a href="mailto:mundo.encantado.prof@gmail.com">mundo.encantado.prof@gmail.com</a></p>
+  </div>
+</footer>
+
+<script src="/comum/mundo.js"></script>
+<script src="/comum/ajustes.js"></script>
+<script src="desenhos.js"></script>
+<script src="motor.js"></script>
+<script src="dados.js"></script>
+<script src="vila.js"></script>
+</body>
+</html>
