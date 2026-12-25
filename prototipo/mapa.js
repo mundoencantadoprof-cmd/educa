@@ -26,12 +26,12 @@ const MUNDOS=[
 /* ---------- posições: tela larga (1600x900) e tela em pé (1080x1920) ---------- */
 const LAYOUT={
  largo:{W:1600,H:900,fundo:'img/paisagem-larga.webp',
-  m:[[330,428,240],[820,428,280],[1300,428,270],[1330,805,280],[790,805,270],[312,805,280]],
-  placa:[[330,472],[820,472],[1300,472],[1330,847],[790,847],[312,847]],
-  roda:[575,232,74],
-  caminho:[[90,500],[330,488],[560,482],[820,488],[960,486],[1066,482],[1180,488],[1300,488],[1470,560],[1515,700],[1330,856],[1180,856],[1040,852],[960,856],[790,856],[560,856],[312,856],[120,846]],
+  m:[[255,428,236],[815,428,276],[1345,428,262],[1345,805,272],[800,805,264],[272,805,272]],
+  placa:[[255,472],[815,472],[1345,472],[1345,847],[800,847],[272,847]],
+  roda:[548,236,72],
+  caminho:[[50,500],[255,488],[548,482],[815,488],[960,486],[1066,482],[1200,488],[1345,488],[1505,560],[1550,700],[1345,856],[1180,856],[1040,852],[960,856],[800,856],[548,856],[272,856],[80,846]],
   pontes:[[1066,478,.62,0],[848,852,.95,0]],
-  ini:[748,178],sol:[1430,170,46],arco:[800,372,350,16],logo:[16,10,150]},
+  ini:[700,178],sol:[1512,160,42],arco:[800,372,350,16],logo:[16,10,150]},
  alto:{W:1080,H:1920,fundo:'img/paisagem-alta.webp',
   m:[[312,560,350],[772,760,390],[312,1000,380],[772,1220,390],[312,1440,390],[772,1700,400]],
   placa:[[312,598],[772,798],[312,1038],[772,1258],[312,1478],[772,1738]],
@@ -178,11 +178,14 @@ let voz=null;function acharVoz(){const v=('speechSynthesis' in window)?speechSyn
 if('speechSynthesis' in window){acharVoz();speechSynthesis.onvoiceschanged=acharVoz;}
 let ultimaFala='';
 function falar(t,semBalao){ultimaFala=t;if(!semBalao)mostrarBalao(t);if(!somLigado()||!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';if(voz)u.voice=voz;u.rate=.92;u.pitch=1.15;u.volume=volume;speechSynthesis.speak(u);}
-function mostrarBalao(t){const g=$('#lumiGuia'),r=mapa.getBoundingClientRect(),k=r.width/L.W;let x=+g.dataset.x*k,y=+g.dataset.y*k;
+function falaFora(t){try{if(window.top===window)return false;const pf=parent.document.getElementById('pcFala');if(!pf)return false;pf.querySelector('.pc-fala-texto').textContent=t.toUpperCase();pf.hidden=false;pf.classList.remove('pc-pisca');void pf.offsetWidth;pf.classList.add('pc-pisca');return true;}catch(e){return false;}}
+function mostrarBalao(t){if(falaFora(t))return;const g=$('#lumiGuia'),r=mapa.getBoundingClientRect(),k=r.width/L.W;let x=+g.dataset.x*k,y=+g.dataset.y*k;
  balao.textContent=t.toUpperCase();balao.classList.add('mostra');
  const vx0=Math.max(0,-r.left),vw=Math.min(r.width,innerWidth),bw=Math.min(balao.offsetWidth,vw-20),esq=x>vx0+vw*.6;
  let bx=esq?x-bw-30*k:x+40*k;bx=Math.max(vx0+10,Math.min(bx,vx0+vw-bw-10));const bb=document.querySelector('.barra'),topo=bb?bb.getBoundingClientRect().bottom-r.top+8:10;let by=Math.max(topo,y-(alto?150:110)*k-balao.offsetHeight*.5);
- if(alto&&by+balao.offsetHeight>y-150*k){by=topo;}balao.style.left=bx+'px';balao.style.top=by+'px';balao.classList.toggle('cauda-dir',esq);
+ if(alto&&by+balao.offsetHeight>y-150*k){by=topo;}if(onde>=0){const wg=svg.querySelector(`.mundo[data-i="${onde}"] image`);if(wg){const wr=wg.getBoundingClientRect(),bh=balao.offsetHeight,bate=(X,Y)=>!(X+bw<wr.left-r.left||X>wr.right-r.left||Y+bh<wr.top-r.top||Y>wr.bottom-r.top);
+  if(bate(bx,by)){const cands=[[x-bw-30*k,by],[x+40*k,by],[bx,topo],[bx,wr.bottom-r.top+10],[bx,wr.top-r.top-bh-10]];for(const [cx,cy] of cands){const X=Math.max(vx0+10,Math.min(cx,vx0+vw-bw-10)),Y=Math.max(topo,Math.min(cy,r.height-bh-10));if(!bate(X,Y)){bx=X;by=Y;break;}}}}}
+ balao.style.left=bx+'px';balao.style.top=by+'px';balao.classList.toggle('cauda-dir',esq);
  clearTimeout(mostrarBalao.t);mostrarBalao.t=setTimeout(()=>balao.classList.remove('mostra'),Math.max(4500,t.length*85));}
 
 /* ---------- escolher um mundo ---------- */
