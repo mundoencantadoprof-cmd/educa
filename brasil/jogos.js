@@ -19,7 +19,22 @@
     var ultima = '';
     function calmo() { try { return localStorage.getItem('me:calmo') === '1' || matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } }
     function somOn() { try { return localStorage.getItem('me:som') !== '0'; } catch (e) { return true; } }
-    function falar(t) { if (!somOn() || !t) return; try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = 'pt-BR'; u.rate = .95; u.pitch = 1.1; speechSynthesis.speak(u); } catch (e) {} }
+    /* mesma escolha de voz da base comum: sempre voz feminina em português; se só houver masculina, o tom sobe */
+    var VF = /francisca|thalita|maria|luciana|leila|yara|vit[oó]ria|brenda|elza|fernanda|giovanna|manuela|let[ií]cia|raquel|camila|joana|google portugu[eê]s|female|feminin|mulher/i,
+        VM = /daniel|ant[oô]nio|felipe|val[eé]rio|humberto|donato|f[aá]bio|julio|nicolau|male|masculin|homem/i,
+        PREF = ['francisca', 'thalita', 'google', 'luciana', 'maria'], voz = null, vozF = false;
+    function acharVoz() {
+      try {
+        var v = speechSynthesis.getVoices(), br = v.filter(function (x) { return /^pt[-_]BR/i.test(x.lang); }), pt = v.filter(function (x) { return /^pt/i.test(x.lang); });
+        var nota = function (x) { var n = x.name.toLowerCase(), i = -1; PREF.some(function (q, k) { if (n.indexOf(q) >= 0) { i = k; return true; } return false; }); return (i < 0 ? 9 : i) - (/natural|online|neural/.test(n) ? .5 : 0); };
+        var fem = function (l) { return l.filter(function (x) { return VF.test(x.name) && !/\bmale\b/i.test(x.name); }).sort(function (a, b) { return nota(a) - nota(b); })[0] || null; };
+        var neutra = function (l) { return l.filter(function (x) { return !VM.test(x.name); })[0] || null; };
+        voz = fem(br) || fem(pt) || neutra(br) || neutra(pt) || br[0] || pt[0] || null;
+        vozF = !!(voz && VF.test(voz.name) && !/\bmale\b/i.test(voz.name));
+      } catch (e) {}
+    }
+    try { acharVoz(); speechSynthesis.addEventListener('voiceschanged', acharVoz); } catch (e) {}
+    function falar(t) { if (!somOn() || !t) return; try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = 'pt-BR'; if (voz) u.voice = voz; u.rate = .95; u.pitch = vozF ? 1.15 : 1.35; speechSynthesis.speak(u); } catch (e) {} }
     return {
       reserva: true,
       iniciar: function () { document.documentElement.classList.toggle('me-calmo', calmo()); },
