@@ -135,13 +135,29 @@
 
   /* fala da Lumi (voz do aparelho, em português). Respeita o botão de som. */
   var vozPt = null;
-  function acharVoz() { try { var vs = speechSynthesis.getVoices(); vozPt = vs.filter(function (v) { return /^pt(-|_)BR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null; } catch (e) {} }
-  try { acharVoz(); speechSynthesis.onvoiceschanged = acharVoz; } catch (e) {}
+  /* A Lumi é uma fada: a fala usa sempre uma voz feminina em português (Francisca ou Maria no Windows,
+     Luciana no iPhone, Google português no Android). Se o aparelho só tiver voz masculina, o tom sobe. */
+  var VOZ_FEM = /francisca|thalita|maria|luciana|leila|yara|vit[oó]ria|brenda|elza|fernanda|giovanna|manuela|let[ií]cia|raquel|camila|joana|google portugu[eê]s|female|feminin|mulher/i,
+      VOZ_MASC = /daniel|ant[oô]nio|felipe|val[eé]rio|humberto|donato|f[aá]bio|julio|nicolau|male|masculin|homem/i,
+      PREF = ['francisca', 'thalita', 'google', 'luciana', 'maria'];
+  function acharVoz() {
+    try {
+      var v = speechSynthesis.getVoices();
+      var br = v.filter(function (x) { return /^pt[-_]BR/i.test(x.lang); }), pt = v.filter(function (x) { return /^pt/i.test(x.lang); });
+      var nota = function (x) { var n = x.name.toLowerCase(), i = -1; PREF.some(function (p, k) { if (n.indexOf(p) >= 0) { i = k; return true; } return false; }); return (i < 0 ? 9 : i) - (/natural|online|neural/.test(n) ? 0.5 : 0); };
+      var fem = function (l) { return l.filter(function (x) { return VOZ_FEM.test(x.name) && !/\bmale\b/i.test(x.name); }).sort(function (a, b) { return nota(a) - nota(b); })[0] || null; };
+      var neutra = function (l) { return l.filter(function (x) { return !VOZ_MASC.test(x.name); })[0] || null; };
+      vozPt = fem(br) || fem(pt) || neutra(br) || neutra(pt) || br[0] || pt[0] || null;
+      vozFem = !!(vozPt && VOZ_FEM.test(vozPt.name) && !/\bmale\b/i.test(vozPt.name));
+    } catch (e) {}
+  }
+  var vozFem = false;
+  try { acharVoz(); speechSynthesis.addEventListener('voiceschanged', acharVoz); } catch (e) {}
   var ultimaFala = '';
   function falar(texto, guardar) {
     if (guardar !== false && texto) ultimaFala = texto;
     if (!som() || !texto || volume() === 0) return;
-    try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(texto); u.lang = 'pt-BR'; if (vozPt) u.voice = vozPt; u.volume = volume(); u.rate = lerBcl('vel', 0.95) || 0.95; u.pitch = 1.1; speechSynthesis.speak(u); } catch (e) {}
+    try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(texto); u.lang = 'pt-BR'; if (vozPt) u.voice = vozPt; u.volume = volume(); u.rate = lerBcl('vel', 0.95) || 0.95; u.pitch = vozFem ? 1.15 : 1.35; speechSynthesis.speak(u); } catch (e) {}
   }
 
   /* ---------- o que os mundos chamam ---------- */
