@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="O Reino dos Números: um parque de diversões com 10 atrações e 60 brincadeiras de matemática para crianças de 4 e 5 anos (Pré I e Pré II), alinhadas à BNCC. Coleção Mundo Encantado.">
+<meta name="author" content="Profa. Dra. Sandra Medina Benini">
+<title>O Reino dos Números · Coleção Mundo Encantado</title>
+<link rel="icon" href="/logo-mundo-encantado.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="/comum/mundo.css">
+<link rel="stylesheet" href="motor.css">
+<style>
+/* Página do mundo: o parque de diversões com as 10 atrações (desenhos em img/ e arte.js). */
+.topo{position:relative;text-align:center;padding:18px 16px 8px}
+.topo .logo{width:96px;height:96px;border-radius:26px;background:#fff;box-shadow:var(--sh)}
+.titulo{margin:8px 0 4px;font-family:var(--brand);font-weight:800;font-size:clamp(22px,3.4vw,34px)}
+.nums{display:flex;justify-content:center;gap:clamp(4px,1.2vw,12px);flex-wrap:wrap;margin:6px 0}
+.nums{flex-wrap:nowrap}.nums .tile{--ts:clamp(36px,10.5vw,84px);border-width:3px}
+.lema{font-weight:800;color:var(--muted)}
+.boas{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;max-width:820px;margin:10px auto 14px}
+.boas .masc{width:clamp(64px,13vw,120px)}
+@media (max-width:600px){.boas{grid-template-columns:64px 1fr;gap:8px}.boas .bubble{padding:10px 12px}.boas .bubble .sub{font-size:15px}.nivelbar button{font-size:15px;padding:4px 12px}.atr .placa small{display:none}.boas .mtip{display:none}}
+.boas .bubble h2{font-size:clamp(20px,3vw,28px)}
+.boas .hero-act{margin-top:8px}
+.parque{position:relative;border-radius:34px;overflow:hidden;border:6px solid #fff;box-shadow:var(--sh);background:#9BD96F}
+.parque svg.fundo{display:block;width:100%;height:auto}
+.atr{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-decoration:none;color:var(--ink);border-radius:24px}
+.atr:hover .placa,.atr:focus-visible .placa{transform:translateY(-3px) scale(1.04)}
+.atr .placa{background:#fff;border:4px solid var(--cc);border-radius:16px;padding:4px 12px 5px;font-family:var(--display);font-weight:900;font-size:clamp(12px,1.35vw,16px);text-transform:uppercase;line-height:1.1;text-align:center;box-shadow:0 4px 0 color-mix(in srgb,var(--cc) 60%,#000);transition:transform .15s;max-width:100%}
+.atr .placa small{display:block;font-size:.78em;font-weight:800;color:var(--muted);text-transform:none}
+.atr .est{display:flex;gap:1px;font-size:16px;margin-top:3px;background:rgba(255,255,255,.85);border-radius:999px;padding:1px 6px}
+.atr .est .off{filter:grayscale(1);opacity:.35}
+.atr .num{position:absolute;top:-6px;left:-12px;z-index:2;width:34px;height:34px;border-radius:50%;background:var(--cc);color:#fff;font:900 18px/34px var(--display);text-align:center;box-shadow:0 0 0 3px #fff}
+.ninoMapa{position:absolute;z-index:1;width:clamp(48px,6vw,76px);transform:translate(-50%,-100%);pointer-events:none;transition:left .6s,top .6s}
+.secao{margin-top:22px}
+.secao h2{font-size:clamp(24px,3.6vw,34px);margin-bottom:10px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.grade .ficha h3 .tw{font-size:34px}
+.grade .ficha a{font-weight:800}
+.nivelbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.nivelbar button{min-height:48px;padding:6px 18px;border-radius:999px;border:4px solid var(--line);background:#fff;font-family:var(--display);font-weight:900;font-size:17px}
+.nivelbar button[aria-pressed="true"]{background:var(--c2);border-color:#C47F12;color:var(--on-c2)}
+</style>
+</head>
+<body>
+<script src="/comum/mundo.js"></script>
+<script src="/comum/ajustes.js"></script>
+<script src="figuras.js"></script>
+<script src="arte.js"></script>
+<script src="atracoes.js"></script>
+<div id="fx" aria-hidden="true"></div>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="/" aria-label="Voltar para o mapa dos mundos"><img class="blogo" src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado"><span class="bname"><span>O Reino dos <span class="wm" id="wordmark"></span></span><small>Parque de diversões</small></span></a>
+  <div class="top-act">
+    <a class="chip" href="/">← Mundos</a>
+    <span class="starpill" title="Estrelas conquistadas"><span data-e="⭐"></span><b id="starN">0</b></span>
+    <button class="iconbtn" id="btnSom" type="button" aria-pressed="true" aria-label="Ligar ou desligar o som"><span id="somIc"></span></button>
+    <a class="chip" href="#educadores">Para educadores</a>
+  </div></div></header>
+<main class="wrap">
+  <section class="topo">
+    <img class="logo" src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado">
+    <p class="titulo">O Reino dos</p>
+    <div class="nums kid" id="nums" aria-label="Números"></div>
+    <p class="lema">Contar · Comparar · Ordenar · Brincar</p>
+  </section>
+  <div class="boas">
+    <div class="mcol"><div class="masc" id="nino" role="button" tabindex="0" aria-label="Nino, o coelhinho"></div><span class="mtip kid">Toque em mim!</span></div>
+    <div class="bubble kid"><h2 id="ola">Olá! Eu sou o Nino.</h2><p class="sub">Bem-vindo ao parque de diversões dos números! Escolha um brinquedo.</p>
+      <div class="hero-act"><button class="btn sm" id="ouvir" type="button"><span data-e="🔊"></span> Ouvir</button></div>
+      <div class="nivelbar" role="group" aria-label="Nível"><button type="button" data-n="1">Pré I · 4 anos</button><button type="button" data-n="2">Pré II · 5 anos</button></div>
+    </div>
+  </div>
+  <div class="parque" id="parque"></div>
+
+  <section class="secao prof" id="educadores">
+    <h2>Para educadores e famílias</h2>
+    <p class="lead">O Reino dos Números é um parque de diversões com 10 atrações. Cada atração tem 6 brincadeiras, com 3 rodadas cada uma, e trabalha uma ideia matemática da pré-escola. Todas seguem o campo de experiências “Espaços, tempos, quantidades, relações e transformações” da BNCC, principalmente o objetivo EI03ET07: relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência.</p>
+    <div class="grade">
+      <div class="ficha"><h3><span data-e="🎚"></span> Dois níveis</h3><p><b>Pré I (4 anos):</b> quantidades até 5, três alternativas, comandos curtos e mais apoio visual.</p><p><b>Pré II (5 anos):</b> quantidades até 10, quatro alternativas, sequências mais longas e situações-problema com duas etapas.</p></div>
+      <div class="ficha"><h3><span data-e="📚"></span> Práticas que funcionam</h3><p>Contar tocando um objeto de cada vez, responder “quantos” com o último número falado, reconhecer quantidades de relance (dados e dedos), usar o quadro de dez e jogar em tabuleiros com casas numeradas em linha. São práticas que a pesquisa em educação matemática infantil recomenda e que a sala de aula já conhece.</p></div>
+      <div class="ficha"><h3><span data-e="💡"></span> Sem perder nada</h3><p>Não há ranking, vidas nem pontos perdidos. Quando a criança erra, o Nino dá uma pista e ela tenta de novo. Depois de dois erros, a resposta certa pisca. Cada pergunta é falada em voz alta.</p></div>
+      <div class="ficha"><h3><span data-e="🔒"></span> Privacidade</h3><p>As estrelas e as figurinhas ficam guardadas só neste aparelho. Não há cadastro nem coleta de dados da criança.</p></div>
+    </div>
+    <h2 style="margin-top:18px">As 10 atrações</h2>
+    <div class="grade" id="lista"></div>
+  </section>
+  <div class="foot cred"><img class="flogo" src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado"><span class="fcred"><b>Coleção Mundo Encantado</b><span>Elaboração: Profa. Dra. Sandra Medina Benini</span><span>Contato: <a href="mailto:mundo.encantado.prof@gmail.com">mundo.encantado.prof@gmail.com</a></span></span></div>
+</main>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const A=window.ATRACOES,F=window.FIG||{},ART=window.ARTE;
+const MB=window.Mundo&&typeof Mundo.pre2==='function'?Mundo:null;
+if(MB)try{MB.iniciar('numeros');if(MB.botaoAjustes)MB.botaoAjustes()}catch(e){}
+const ek=s=>String(s).replace(/\uFE0F/g,'');
+const E=(ch)=>{const k=ek(ch);if(F[k]){const i=document.createElement('img');i.className='tw';i.alt='';i.src='data:image/webp;base64,'+F[k];return i}const s=document.createElement('span');s.textContent=ch;return s};
+$$('[data-e]').forEach(n=>n.replaceWith(E(n.dataset.e)));
+const COLS=['c1','c2','c3','c4','c5','c6'];
+const wm=$('#wordmark');[...'Números'].forEach((c,i)=>{const x=document.createElement('i');x.style.color=`var(--${COLS[i%6]})`;x.textContent=c;wm.append(x)});
+'NÚMEROS'.split('').forEach((c,i)=>{const t=document.createElement('span');t.className='tile';t.textContent=c;t.style.setProperty('--tc',`var(--${COLS[i%6]})`);t.style.setProperty('--rot',(i%2?3:-3)+'deg');$('#nums').append(t)});
+$('#nino').innerHTML=ART.NINO;
+/* som e voz */
+let som=MB?MB.som():(localStorage.getItem('rn:som')!=='false');
+function setSom(){$('#btnSom').setAttribute('aria-pressed',som);$('#somIc').replaceChildren(E(som?'🔊':'🔇'))}setSom();
+$('#btnSom').onclick=()=>{som=!som;try{localStorage.setItem('rn:som',JSON.stringify(som))}catch(e){}if(MB)MB.ajustar({som});setSom()};
+function falar(t){if(!som||!('speechSynthesis' in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';const v=speechSynthesis.getVoices().filter(v=>/^pt/i.test(v.lang));if(v[0])u.voice=v.find(x=>/pt[-_]BR/i.test(x.lang))||v[0];u.rate=.92;u.pitch=1.1;speechSynthesis.speak(u)}catch(e){}}
+let nome='';try{nome=JSON.parse(localStorage.getItem('bcl:nome')||'""')||''}catch(e){}
+const tc=s=>s.toLowerCase().replace(/(^|\s)\p{L}/gu,m=>m.toUpperCase());
+if(nome)$('#ola').textContent=`Olá, ${tc(nome)}! Eu sou o Nino.`;
+const FALA=`${nome?'Olá, '+tc(nome)+'! ':'Olá! '}Eu sou o Nino, o coelhinho dos números. Bem-vindo ao parque de diversões! Escolha um brinquedo para brincar.`;
+$('#ouvir').onclick=()=>falar(FALA);
+let fi=0;const FALAS=['Eu adoro contar cenouras: uma, duas, três!','Ai, que cócegas nas orelhas!','A roda-gigante tem dez cabines. Vamos contar?','Quantos anos você tem? Mostre nos dedinhos!'];
+$('#nino').onclick=e=>{const m=e.currentTarget;m.classList.remove('happy');void m.offsetWidth;m.classList.add('happy');setTimeout(()=>m.classList.remove('happy'),1400);falar(FALAS[fi++%FALAS.length])};
+/* nível */
+let nivel=MB?(MB.pre2()?2:1):(JSON.parse(localStorage.getItem('rn:nivel')||'1')===2?2:1);
+function setNivel(){$$('.nivelbar button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.n===nivel)))}setNivel();
+$$('.nivelbar button').forEach(b=>b.onclick=()=>{nivel=+b.dataset.n;try{localStorage.setItem('rn:nivel',JSON.stringify(nivel))}catch(e){}if(MB)MB.ajustar({nivel:nivel===2?'pre2':'pre1'});setNivel();falar(nivel===2?'Pré dois: números até dez e mais desafios.':'Pré um: números até cinco.')});
+addEventListener('mundo:mudou',e=>{if(MB&&e.detail&&(e.detail.tipo==='ajustes'||e.detail.tipo==='fora')){som=MB.som();nivel=MB.pre2()?2:1;setSom();setNivel()}});
+/* progresso */
+const prog=id=>{try{return Object.keys((JSON.parse(localStorage.getItem('rn:prog:'+id)||'{}').s)||{}).length}catch(e){return 0}};
+let total=0;A.forEach(a=>total+=prog(a.id));$('#starN').textContent=total;
+/* o parque */
+const LAY={largo:{W:1000,H:900,ent:[50,250],pts:[[170,250],[390,250],[630,250],[870,250],[800,500],[520,500],[240,500],[220,760],[500,760],[790,760]],esc:.7},
+           alto:{W:400,H:2020,ent:[200,150],pts:range(0,9).map(i=>[i%2?280:118,320+i*175]),esc:.6}};
+function range(a,b){const r=[];for(let i=a;i<=b;i++)r.push(i);return r}
+function spline(p){let d=`M${p[0][0]},${p[0][1]}`;for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c;d+=`C${(b[0]+(c[0]-a[0])/6).toFixed(1)},${(b[1]+(c[1]-a[1])/6).toFixed(1)} ${(c[0]-(e[0]-b[0])/6).toFixed(1)},${(c[1]-(e[1]-b[1])/6).toFixed(1)} ${c[0]},${c[1]}`}return d}
+const cloud=(x,y,s)=>`<g class="nuvem" transform="translate(${x} ${y}) scale(${s})"><ellipse rx="34" ry="14" fill="#fff"/><circle cx="-14" cy="-8" r="15" fill="#fff"/><circle cx="8" cy="-14" r="19" fill="#fff"/><circle cx="26" cy="-4" r="12" fill="#fff"/></g>`;
+function desenhar(){const alto=matchMedia('(max-width:700px)').matches,L=alto?LAY.alto:LAY.largo,W=L.W,H=L.H,par=$('#parque');
+  const pts=L.pts.map(p=>[p[0],p[1]+40]);
+  let s=`<svg class="fundo" viewBox="0 0 ${W} ${H}" aria-hidden="true"><defs><linearGradient id="ceuP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CCBFF"/><stop offset="1" stop-color="#D6F0FF"/></linearGradient></defs><rect width="${W}" height="${H}" fill="#9BD96F"/><rect width="${W}" height="${alto?120:150}" fill="url(#ceuP)"/>`;
+  const hz=alto?120:150;s+=`<path d="M0 ${hz} Q${W*.2} ${hz-50} ${W*.4} ${hz-8} T${W*.75} ${hz-20} T${W} ${hz-26} V${hz+40} H0z" fill="#B7E08F"/><path d="M0 ${hz+16} Q${W*.3} ${hz-14} ${W*.6} ${hz+10} T${W} ${hz+4} V${hz+50} H0z" fill="#9BD96F"/>`;
+  s+=cloud(W*.15,50,alto?.7:1)+cloud(W*.62,36,alto?.6:.9);
+  /* bandeirinhas */
+  s+=`<path d="M0 ${hz-6} Q${W/2} ${hz+30} ${W} ${hz-6}" stroke="#55628A" stroke-width="2" fill="none"/>`;for(let k=1;k<(alto?10:22);k++){const t=k/(alto?10:22),x=t*W,y=(hz-6)+Math.sin(t*Math.PI)*36*(1-Math.abs(t-.5))*1.2;s+=`<path d="M${x-9} ${y}l9 16 9-16z" fill="var(--${COLS[k%6]})"/>`}
+  const d=spline([[L.ent[0],L.ent[1]+40],...pts]);
+  s+=`<path d="${d}" fill="none" stroke="#D8A850" stroke-width="58" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#F8DFA0" stroke-width="46" stroke-linecap="round"/>`;
+  /* números no caminho */
+  const tmp=document.createElementNS('http://www.w3.org/2000/svg','path');tmp.setAttribute('d',d);const len=tmp.getTotalLength?0:0;
+  s+=`<path id="cam" d="${d}" fill="none"/>`;
+  pts.forEach((p,i)=>{s+=`<g transform="translate(${p[0]} ${p[1]-(alto?40:34)})">${ART.LAND[A[i].cena](0,0,L.esc)}</g>`});
+  s+=`<g transform="translate(${L.ent[0]} ${L.ent[1]+40})"><rect x="-34" y="-70" width="10" height="74" fill="#E5484D"/><rect x="24" y="-70" width="10" height="74" fill="#E5484D"/><rect x="-44" y="-92" width="88" height="26" rx="10" fill="#FFD25A" stroke="#F7A823" stroke-width="3"/><text y="-74" text-anchor="middle" font-family="Nunito,Arial" font-weight="900" font-size="14" fill="#8A5A00">ENTRADA</text></g>`;
+  s+='</svg>';par.innerHTML=s;
+  A.forEach((a,i)=>{const [x,y]=pts[i],n=prog(a.id),cc=COLS[i%6];
+    const el=document.createElement('a');el.className='atr';el.href=a.id+'.html';el.style.cssText=`left:${x/W*100}%;top:${(y+(alto?30:22))/H*100}%;width:${(alto?170:200)/W*100}%;height:${(alto?160:190)/H*100}%;--cc:var(--${cc})`;
+    el.setAttribute('aria-label',`${i+1}. ${a.titulo}. ${a.resumo} ${n} de ${a.jogos.length} brincadeiras feitas.`);
+    el.innerHTML=`<span class="num">${i+1}</span><span class="placa">${a.titulo}<small>${a.resumo}</small></span>`;
+    const est=document.createElement('span');est.className='est';a.jogos.forEach((g,k)=>{const im=E('⭐');if(k>=n)im.classList.add('off');est.append(im)});el.append(est);
+    el.addEventListener('click',ev=>{falar(a.titulo+'! '+a.resumo)});par.append(el)});
+  const prox=A.findIndex(a=>prog(a.id)<a.jogos.length);const k=prox<0?A.length-1:prox;
+  const n=document.createElement('div');n.className='ninoMapa masc';n.innerHTML=ART.NINO;n.style.left=((pts[k][0]+(alto?70:96))/W*100)+'%';n.style.top=((pts[k][1]+50)/H*100)+'%';par.append(n);
+}
+desenhar();let u=matchMedia('(max-width:700px)').matches;addEventListener('resize',()=>{const a=matchMedia('(max-width:700px)').matches;if(a!==u){u=a;desenhar()}});
+/* lista para educadores */
+A.forEach((a,i)=>{const f=document.createElement('div');f.className='ficha';const h=document.createElement('h3');h.append(E(a.fim[0]),` ${i+1}. ${a.titulo}`);const p=document.createElement('p');p.innerHTML=`<b>${a.resumo}</b> Objetivo: ${a.prof}`;const l=document.createElement('p');l.textContent='Brincadeiras: '+a.jogos.map(g=>g.t).join(', ')+'.';const lk=document.createElement('p');lk.innerHTML=`<a href="${a.id}.html">Brincar</a> · <a href="${a.id}.html#prof">Ficha completa (BNCC, dicas e atividades para a sala)</a>`;f.append(h,p,l,lk);$('#lista').append(f)});
+})();
+</script>
+</body>
+</html>
