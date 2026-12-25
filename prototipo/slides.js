@@ -5,7 +5,7 @@ const MUNDOS=[
  {id:'letras',placa:'Castelo das Letras',nome:'Brincando com as Letras',img:'img/castelo-letras.webp',cor:'#EE4F7B',href:'../letras/index.html',pose:'apontando',
   fala:'Este é o Castelo das Letras! A corujinha Lola adora ler. Aqui a gente brinca com o nosso nome e descobre as letras.',
   telas:['Escolha da trilha','Trilha do Meu Nome']},
- {id:'numeros',placa:'Parque dos Números',nome:'O Reino dos Números',img:'img/parque-numeros.webp',cor:'#2490D6',href:null,pose:'explicando',
+ {id:'numeros',placa:'Parque dos Números',nome:'O Reino dos Números',img:'img/parque-numeros-completo.webp',cor:'#2490D6',href:null,pose:'explicando',
   fala:'O Parque dos Números está quase pronto! O coelhinho Nino conta as cabines da roda-gigante, os vagões do trenzinho e os peixinhos da pescaria.',
   telas:['O coelhinho Nino','As atrações do parque']},
  {id:'tradicoes',placa:'Vila das Tradições',nome:'Baú das Tradições',img:'img/vila-tradicoes.webp',cor:'#8752C8',href:null,pose:'livro',
