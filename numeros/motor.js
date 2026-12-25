@@ -54,9 +54,15 @@ const oa=e=>gen(e)==='f'?'a':'o';
 const S={som:MB()?MB().som():store.get('som',true),total:0,stars:{},nivel:MB()?(MB().pre2()?2:1):(store.get('nivel',1)===2?2:1)};
 const TTS={ok:'speechSynthesis' in window,voice:null,t:0};
 function vscore(v){const n=v.name||'';let s=/pt[-_]BR/i.test(v.lang)?100:40;if(/natural|neural/i.test(n))s+=60;if(/online/i.test(n))s+=10;if(/google/i.test(n))s+=30;if(/francisca|thalita|luciana|maria|vitoria|camila/i.test(n))s+=25;return s}
-function loadVoice(){try{const l=speechSynthesis.getVoices().filter(v=>/^pt/i.test(v.lang)).sort((a,b)=>vscore(b)-vscore(a));const want=store.get('voz','');TTS.voice=l.find(v=>v.name===want)||l[0]||null;TTS.list=l}catch(e){}}
+/* Lumi é fada: fala sempre com voz feminina (mesma regra de acharVoz em /comum/mundo.js). */
+const VOZ_FEM=/francisca|thalita|maria|luciana|leila|yara|vit[oó]ria|brenda|elza|fernanda|giovanna|manuela|let[ií]cia|raquel|camila|joana|google portugu[eê]s|female|feminin|mulher/i,
+      VOZ_MASC=/daniel|ant[oô]nio|felipe|val[eé]rio|humberto|donato|f[aá]bio|julio|nicolau|male|masculin|homem/i;
+const ehFem=v=>!!v&&VOZ_FEM.test(v.name)&&!/\bmale\b/i.test(v.name),ehLumi=()=>T.guia==='lumi';
+function loadVoice(){try{const l=speechSynthesis.getVoices().filter(v=>/^pt/i.test(v.lang)).sort((a,b)=>vscore(b)-vscore(a));
+  if(ehLumi()){const f=l.filter(ehFem);TTS.voice=f[0]||l.find(v=>!VOZ_MASC.test(v.name))||l[0]||null;TTS.fem=ehFem(TTS.voice);TTS.list=f.length?f:l;const want=store.get('voz','');const w=TTS.list.find(v=>v.name===want);if(w&&ehFem(w))TTS.voice=w;return}
+  const want=store.get('voz','');TTS.voice=l.find(v=>v.name===want)||l[0]||null;TTS.list=l}catch(e){}}
 if(TTS.ok){loadVoice();try{speechSynthesis.onvoiceschanged=loadVoice}catch(e){}}
-function speak(text,queue){if(!TTS.ok||!S.som||!text)return;try{if(!queue)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(fmt(text,true).replace(/[🎉✨⭐]/gu,''));u.lang='pt-BR';if(TTS.voice)u.voice=TTS.voice;u.rate=store.get('vel',.92);u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
+function speak(text,queue){if(!TTS.ok||!S.som||!text)return;try{if(!queue)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(fmt(text,true).replace(/[🎉✨⭐]/gu,''));u.lang='pt-BR';if(TTS.voice)u.voice=TTS.voice;u.rate=store.get('vel',.92);u.pitch=ehLumi()?(TTS.fem?1.15:1.35):1.08;speechSynthesis.speak(u)}catch(e){}}
 function hush(){try{TTS.ok&&speechSynthesis.cancel()}catch(e){}}
 
 /* ---------- sons (feitos na hora, sem arquivos) ---------- */
