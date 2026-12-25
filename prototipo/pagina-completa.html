@@ -14,9 +14,22 @@
 body{margin:0;background:#FFF8EC}
 .pc-mapa{display:block;width:100%;height:56.25vw;min-height:320px;border:0;background:#8ED0FA}
 @media (orientation:portrait){.pc-mapa{height:calc(100svh - var(--pc-topo,96px))}}
-/* o menu encosta no céu do mapa: as ondinhas do menu ficam por cima do céu, sem faixa vazia */
-.lv-topo{position:relative;z-index:3;box-shadow:0 6px 18px rgba(27,42,94,.12)}
-#mapa{position:relative;z-index:1;margin-top:-16px;line-height:0}
+/* faixa bege reta (sem ondinhas) com os botões do mapa; o mapa começa logo abaixo */
+.lv-topo{position:relative;z-index:3}
+.lv-topo::after{display:none!important}
+.lv-topo #som{display:none}
+.pc-faixa{position:relative;z-index:2;background:var(--lv-papel,#FFF8EC);border-bottom:3px solid #EAD6AE;box-shadow:0 6px 14px rgba(27,42,94,.10)}
+.pc-controles{max-width:1240px;margin:0 auto;padding:6px 22px 10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;min-height:56px}
+.pc-controles:empty{display:none}
+.pc-controles .bt{width:48px;height:48px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;background:#fff;box-shadow:0 2px 0 rgba(27,42,94,.14),0 4px 10px rgba(27,42,94,.12)}
+.pc-controles .bt svg{width:58%;height:58%}
+.pc-controles .bt[aria-pressed="false"] .on,.pc-controles .bt[aria-pressed="true"] .off{display:none}
+.pc-controles .vol{display:flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:0 14px;height:48px;box-shadow:0 2px 0 rgba(27,42,94,.14)}
+.pc-controles .vol input{width:110px;accent-color:#2490D6}
+.pc-controles .adultos{height:48px;border-radius:999px;padding:0 18px;display:inline-flex;align-items:center;text-decoration:none;color:#1B2A5E;font:800 16px Nunito,sans-serif;background:#fff;box-shadow:0 2px 0 rgba(27,42,94,.14)}
+.pc-controles .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:600px){.pc-controles{gap:6px;padding:4px 10px 8px}.pc-controles .bt{width:42px;height:42px}.pc-controles .vol{display:none}.pc-controles .adultos{display:none}}
+#mapa{position:relative;z-index:1;line-height:0}
 [hidden]{display:none!important}
 </style>
 <script src="/config.js"></script>
@@ -45,6 +58,7 @@ body{margin:0;background:#FFF8EC}
  </div>
 </header>
 
+<div class="pc-faixa"><div class="pc-controles" id="pcControles" role="toolbar" aria-label="Botões do mapa"></div></div>
 <section id="mapa" aria-label="Mapa dos mundos"><iframe class="pc-mapa" src="index.html" title="Mapa dos mundos: toque num mundo para brincar" allow="fullscreen; autoplay"></iframe></section>
 
 <main class="lv-livro">
@@ -222,10 +236,19 @@ const OBJ={
  saude:{campos:['Corpo, gestos e movimentos'],metas:[['Adotar hábitos de higiene, alimentação e cuidado com o corpo.','EI03CG04'],['Controlar o corpo em brincadeiras, jogos e danças.','EI03CG02'],['Entender a importância do sono, da água e do movimento.','']]},
 };
 LV.iniciar();
+/* botões do mapa na faixa bege: cópias que acionam os botões de dentro do mapa */
+(function(){const fr=document.querySelector('.pc-mapa'),alvo=document.getElementById('pcControles');
+ function ligar(){let d;try{d=fr.contentDocument}catch(e){return}const barra=d&&d.querySelector('.barra');if(!barra||alvo.childElementCount)return;
+  [...barra.children].forEach(o=>{const c=o.cloneNode(true);c.removeAttribute('id');c.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));
+   if(o.classList.contains('vol')){const ci=c.querySelector('input'),oi=o.querySelector('input');ci.value=oi.value;ci.addEventListener('input',()=>{oi.value=ci.value;oi.dispatchEvent(new Event('input',{bubbles:true}));});}
+   else c.addEventListener('click',e=>{e.preventDefault();if(o.id==='bTela'){const f=document.fullscreenElement?document.exitFullscreen():fr.requestFullscreen&&fr.requestFullscreen();if(f&&f.catch)f.catch(()=>{});return;}o.click();setTimeout(()=>{['aria-pressed','aria-label','title'].forEach(a=>{if(o.hasAttribute(a))c.setAttribute(a,o.getAttribute(a));});},60);});
+   alvo.appendChild(c);});
+  pcTopo();}
+ fr.addEventListener('load',()=>setTimeout(ligar,300));setTimeout(ligar,1500);})();
 /* Portal do Educador: os links só aparecem quando a pasta educador/ existir no site (PR 15) */
 fetch('../educador/',{method:'HEAD'}).then(r=>{if(r.ok)document.querySelectorAll('.pc-educador').forEach(e=>e.hidden=false);}).catch(()=>{});
 /* o mapa ocupa a tela que sobra abaixo do menu */
-const pcTopo=()=>{const h=document.querySelector(".lv-topo");if(h)document.documentElement.style.setProperty("--pc-topo",h.offsetHeight+"px");};pcTopo();addEventListener("resize",pcTopo);
+const pcTopo=()=>{const h=document.querySelector(".lv-topo"),fx=document.querySelector(".pc-faixa");document.documentElement.style.setProperty("--pc-topo",((h?h.offsetHeight:0)+(fx?fx.offsetHeight:0))+"px");};pcTopo();addEventListener("resize",pcTopo);
 LV.objetivos(MUNDOS,OBJ);
 /* som do protótipo: só alterna o desenho (no index.html o botão já tem o seu código) */
 document.getElementById('som').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');};
