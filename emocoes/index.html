@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O Jardim das Emoções · Coleção Mundo Encantado</title>
+<meta name="description" content="O Jardim das Emoções: 10 atrações em dois níveis (Pré I e Pré II) para crianças de 4 e 5 anos reconhecerem, nomearem e cuidarem das emoções. Coleção Mundo Encantado.">
+<meta name="author" content="Profa. Dra. Sandra Medina Benini">
+<meta name="theme-color" content="#F28AB2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23F28AB2'/%3E%3Cpath d='M50 82C22 62 14 48 18 34c4-14 24-17 32-3c8-14 28-11 32 3c4 14-4 28-32 48z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="/comum/mundo.css">
+<link rel="stylesheet" href="jardim.css">
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <button class="brand" id="goHome" type="button" aria-label="Voltar para o início do Jardim das Emoções">
+      <img class="blogo" src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado">
+      <span class="bname"><span>O Jardim das <span class="wm">Emoções</span></span><small id="subTit">Coleção Mundo Encantado</small></span>
+    </button>
+    <div class="top-act">
+      <a class="chip" id="btnPortal" href="/" title="Voltar para o mapa dos mundos">← Mundos</a>
+      <button class="chip" id="btnVoltaJardim" type="button" hidden>← Jardim</button>
+      <span class="starpill" title="Estrelas conquistadas"><span class="ico-estrela" aria-hidden="true"></span><b id="starN">0</b></span>
+      <button class="chip" id="btnNome" type="button" title="Trocar o nome"><span class="adult">Nome:</span> <span id="chipNome">—</span></button>
+      <button class="iconbtn" id="btnSom" type="button" aria-pressed="true" aria-label="Ligar ou desligar o som"></button>
+      <button class="chip" id="btnProf" type="button">Para educadores</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- INÍCIO DO MUNDO: capa, Bento, nível e o mapa do jardim -->
+  <section id="v-inicio">
+    <div class="capa" id="capa"></div>
+    <div class="ola">
+      <div class="mcol"><div class="masc bento-m" id="bentoHome" role="button" tabindex="0" aria-label="Bento, o ursinho"></div><span class="mtip">Toque em mim!</span></div>
+      <div class="bubble">
+        <h1 id="hello">Olá!</h1>
+        <p class="sub">Eu sou o Bento, o ursinho do jardim. Aqui as flores sentem como a gente. Escolha um lugar para brincar!</p>
+        <div class="hero-act"><button class="btn sm" id="heroOuvir" type="button"><span class="ico-som" aria-hidden="true"></span> Ouvir</button></div>
+      </div>
+    </div>
+    <div class="niveis" role="group" aria-label="Escolha a turma">
+      <span class="nv-tit">Minha turma:</span>
+      <button class="nv" type="button" data-nv="1" aria-pressed="true"><b>PRÉ I</b><small>4 anos</small></button>
+      <button class="nv" type="button" data-nv="2" aria-pressed="false"><b>PRÉ II</b><small>5 anos</small></button>
+    </div>
+    <div class="mapa" id="mapa"><svg class="mapa-fundo" id="mapaFundo" aria-hidden="true"></svg></div>
+    <div class="meujardim" id="meuJardim"></div>
+    <section class="adultos">
+      <h2>Para famílias e educadores</h2>
+      <div class="ad-grid">
+        <article><h3>Nomear para entender</h3><p>Quando a criança dá nome ao que sente, fica mais fácil pedir ajuda e se acalmar. As flores ajudam: a Sol está alegre, a Gotinha está triste, a Brasa está com raiva, a Violeta está com medo.</p></article>
+        <article><h3>Todas as emoções valem</h3><p>Tristeza, raiva, medo e frustração também são importantes. O que aprendemos é o que fazer com elas, sem machucar ninguém.</p></article>
+        <article><h3>Dois níveis</h3><p>Cada uma das 10 atrações tem o Pré I (4 anos), com menos alternativas e mais apoio, e o Pré II (5 anos), com mais desafios.</p></article>
+        <article><h3>Converse depois</h3><p>Cada brincadeira tem uma dica para o adulto e atividades para casa ou sala em <button type="button" class="link" id="adProf">Para educadores</button>.</p></article>
+      </div>
+    </section>
+    <footer class="foot cred">
+      <img class="flogo" src="/logo-mundo-encantado.webp" alt="Coleção Mundo Encantado">
+      <span class="fcred"><b class="fcol">Coleção Mundo Encantado</b><span>Elaboração: Profa. Dra. Sandra Medina Benini</span><span>Contato: <a href="mailto:mundo.encantado.prof@gmail.com">mundo.encantado.prof@gmail.com</a></span></span>
+    </footer>
+  </section>
+
+  <!-- BRINCADEIRA -->
+  <section id="v-jogo" hidden>
+    <div class="gbar">
+      <button class="btn soft" id="back" type="button" aria-label="Voltar para o jardim">← Jardim</button>
+      <div class="gtit"><h2 id="gtitle"></h2><span class="gsub"><b id="gnivel"></b> <span id="gsub"></span></span></div>
+      <div class="prog" id="prog" aria-hidden="true"></div>
+      <button class="round" id="ouvir" type="button" aria-label="Ouvir de novo"><span class="ico-som" aria-hidden="true"></span></button>
+    </div>
+    <div class="talk">
+      <div class="mcol"><div class="masc bento-m" id="talkMasc" role="button" tabindex="0" aria-label="Pedir ajuda ao Bento"></div><button class="mtip" id="helpBtn" type="button">Ajuda</button></div>
+      <div class="bubble" aria-live="polite"><p id="ptext"></p><p id="pfb" hidden></p></div>
+    </div>
+    <div class="stagewrap"><div class="stage" id="stage"></div></div>
+    <div class="gfoot"><button class="btn go" id="next" type="button" hidden>Continuar ➜</button></div>
+    <details class="tip"><summary>Dica para o adulto</summary><p id="tipText"></p><p id="tipCodes"></p></details>
+  </section>
+
+  <!-- EDUCADORES -->
+  <section id="v-prof" class="prof" hidden>
+    <button class="btn sm soft" id="profBack" type="button">← Voltar</button>
+    <h1>Para educadores</h1>
+    <p class="lead">Proposta para crianças de 4 a 6 anos, organizada pelo campo de experiências “O eu, o outro e o nós” da BNCC. Os jogos da tela acompanham as conversas e as atividades de sala, que continuam sendo o centro do trabalho.</p>
+    <div id="profBody"></div>
+  </section>
+</main>
+
+<!-- nome da criança -->
+<div class="dlg" id="dlg" hidden>
+  <form id="nomeForm" autocomplete="off">
+    <div class="whead"><img class="wlogo" src="/logo-mundo-encantado.webp" alt=""><div class="wtitle">O Jardim das <span class="wm">Emoções</span></div></div>
+    <div class="wtalk"><div class="masc lumi" id="dlgMasc"></div><div class="bubble"><p>Oi! Eu sou a fadinha Lumi.</p><h2>Como você se chama?</h2></div></div>
+    <label class="wbadge" for="nomeInput"><span class="wlab">Meu nome</span><input id="nomeInput" type="text" maxlength="18" autocapitalize="characters" spellcheck="false" placeholder="?"></label>
+    <div class="wkeys" id="wKeys"></div>
+    <p class="err" id="nomeErr" role="alert"></p>
+    <div class="hero-act"><button class="btn go" type="submit">Vamos brincar! ➜</button><button class="btn soft" type="button" id="nomeCancel" hidden>Cancelar</button></div>
+    <p class="note">Toque nas letras ou digite. O nome fica guardado só neste aparelho.</p>
+  </form>
+</div>
+
+<!-- cadeado (usado só quando o mundo estiver à venda) -->
+<div class="dlg" id="dlgAdulto" hidden>
+  <div class="cx">
+    <div class="wtalk"><div class="masc lumi"></div><div class="bubble"><h2>Chame um adulto!</h2><p>Esta brincadeira faz parte das trilhas completas.</p></div></div>
+    <p class="note" id="adultoTxt"></p>
+    <div class="hero-act"><a class="btn go" id="adultoLoja" href="/#loja">Ver na loja</a><button class="btn soft" type="button" id="adultoFechar">Voltar</button></div>
+  </div>
+</div>
+
+<script src="/comum/mundo.js"></script>
+<script src="/comum/ajustes.js"></script>
+<script src="arte-lumi.js"></script>
+<script src="arte.js"></script>
+<script src="app.js"></script>
+<script src="jogos.js"></script>
+<script src="inicio.js"></script>
+</body>
+</html>
