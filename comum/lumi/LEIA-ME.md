@@ -42,6 +42,8 @@ Largura máxima do balão: `--lm-balao-largura`.
 Menos movimento (`html.me-calmo`, `bcl:acc.calmo` ou "reduzir movimento" do aparelho): tudo para.
 Baixa estimulação (`html.me-baixo`): somem os brilhos. Voz: usa `Mundo.falar`/`Mundo.orientar`
 quando a base comum (`/comum/mundo.js`) está na página; senão fala sozinha e respeita `bcl:som`.
+A voz é sempre feminina em português (a mesma escolha da base comum); se o aparelho só tiver voz
+masculina, o tom sobe.
 
 ## Trocar um desenho
 
